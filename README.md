@@ -291,7 +291,7 @@ referrer policy, HSTS and a restrictive permissions policy).
 - [ ] Set `EBOOK_DOWNLOAD_SECRET` and the private ebook file address, then test a paid download
 - [x] Real author portrait supplied and cropped from the 20 December 2026 launch photographs into `public/images/author-portrait.jpg`, with headroom kept above the face
 - [x] Real Hold the Little Hands cover supplied, cropped from the phone screenshot into `public/images/book-cover.jpg` and used on the bookshelf, book page and hero slideshow
-- [x] Supplied poster artwork cropped into `public/images/hero-poster.jpg` without launch dates and used as the opening front hero slide
+- [x] Supplied poster artwork cropped into `public/images/hero-poster.jpg` without launch dates and used as the full bleed homepage hero background
 - [ ] Add the ISBN when assigned (sheet `isbn` column or `NEXT_PUBLIC_BOOK_ISBN`)
 - [ ] Add reCAPTCHA v3 and v2 keys
 - [ ] Supply a sample chapter excerpt for `/resources` when ready (page currently shows a

@@ -11,7 +11,6 @@ import {
   pageMetadata,
 } from "@/lib/seo";
 import { BookCard } from "@/components/BookCard";
-import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { OrderSection } from "@/components/OrderSection";
 import { InquirySection } from "@/components/InquirySection";
 import { LaunchGallery } from "@/components/LaunchGallery";
@@ -123,11 +122,27 @@ export default async function HomePage({
         }}
       />
 
-      {/* Template hero: orange band, white heading, featured book on the right. */}
-      <section className="bg-accent">
-        <div className="container-site grid items-center gap-12 pt-20 pb-24 lg:grid-cols-2 lg:pt-28 lg:pb-28">
+      {/* Full bleed hero: the supplied poster artwork covers the entire hero background. */}
+      <section className="relative overflow-hidden bg-[#ededed]">
+        <Image
+          src="/images/hero-poster.jpg"
+          alt={tAuthor("heroPosterAlt")}
+          fill
+          priority
+          sizes="100vw"
+          className="object-contain object-[50%_36%] sm:object-cover sm:object-[48%_10%] lg:object-[50%_8%]"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 to-black/5"
+          aria-hidden="true"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="container-site relative flex min-h-[620px] items-end pt-36 pb-16 lg:min-h-[700px] lg:pb-24">
           <Reveal>
-            <div>
+            <div className="max-w-2xl">
               <p className="text-xs font-bold tracking-[0.22em] text-[#f8f8f8] uppercase">
                 {tAuthor("heroEyebrow")}
               </p>
@@ -151,12 +166,6 @@ export default async function HomePage({
                 </a>
               </div>
               <span className="mt-2.5 block text-sm text-[#f8f8f8]">{tAuthor("heroNote")}</span>
-            </div>
-          </Reveal>
-
-          <Reveal>
-            <div className="mx-auto w-full max-w-[340px] sm:max-w-[400px] lg:max-w-[460px]">
-              <HeroSlideshow />
             </div>
           </Reveal>
         </div>
