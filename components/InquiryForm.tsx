@@ -157,7 +157,7 @@ export function InquiryForm() {
 
       <button
         type="submit"
-        className="btn-accent mt-5 w-full sm:w-auto"
+        className="btn-primary mt-5 w-full sm:w-auto"
         disabled={status === "sending"}
       >
         {status === "sending" ? t("sending") : t("submit")}

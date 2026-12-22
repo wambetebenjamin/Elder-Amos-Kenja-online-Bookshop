@@ -4,6 +4,16 @@ Official website for **Hold the Little Hands** by **Amos Kenja**: a Christian pa
 walks with Hagar and Ishmael through the wilderness and invites parents to hold God's hand first,
 so they can faithfully hold their children's hands.
 
+Styling follows the supplied `kindle-master.zip` template (Kindle by MarkUps): its `style.css` and
+`default-theme.css` system (Lato headings, Open Sans body, solid hero band, centered heading areas
+with 100x3 accent dot bars, white icon overview cards, pricing style order card, 20px radius pill
+form inputs, centered footer with circled social buttons) mapped onto the brand tokens in
+`app/globals.css`. The template orange accent role is played by brand amber `#E5A93B`, the hero and
+dark bands use brand navy `#0F1D3A`, alt sections use `#f8f8f8`, and the M-Pesa green stays reserved
+for payment actions. Template placeholder sections with invented content (counters, video review,
+reader testimonials, pricing tiers) were replaced with truthful site content: the wilderness quote
+band uses the template fixed image band pattern with our Kenyan savanna photograph.
+
 Tagline: Raising children through the wilderness, one hand in God's.
 
 ## Stack
@@ -13,7 +23,7 @@ Tagline: Raising children through the wilderness, one hand in God's.
 - next-intl 4 for ten locales with locale prefixed URLs, hreflang and RTL support for Arabic
 - Lenis smooth scrolling, js-cookie for consent and locale preferences
 - next-auth 5 (scaffold only, the public site needs no sign in)
-- Fonts served locally from Fontsource packages: Merriweather (headings) and Inter (body)
+- Fonts served locally from Fontsource packages: Lato (headings) and Open Sans (body), exactly as in the Kindle template
 - Real Pexels photography only, see `image-credits.md`. No AI generated images.
 
 ## Run locally

@@ -45,15 +45,13 @@ export default async function ContactPage({
       />
 
       <section className="bg-white">
-        <div className="container-site py-14 lg:py-20">
+        <div className="container-site py-20 lg:py-24">
           <Reveal>
-            <p className="eyebrow">{t("eyebrow")}</p>
-            <h1 className="mt-2 max-w-2xl font-serif text-4xl font-black text-primary sm:text-5xl">
-              {t("title")}
-            </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink">
-              {t("intro")}
-            </p>
+            <div className="section-heading">
+              <h1>{t("title")}</h1>
+              <span className="section-dot" aria-hidden="true" />
+              <p className="text-base leading-relaxed text-ink">{t("intro")}</p>
+            </div>
           </Reveal>
 
           <div className="mt-10">
@@ -62,16 +60,22 @@ export default async function ContactPage({
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             <Reveal>
-              <div className="card-soft h-full p-6">
-                <h2 className="font-serif text-xl font-bold text-primary">
+              <div className="card-template h-full px-5 py-8">
+                <span className="icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                </span>
+                <h2 className="font-serif text-[22px] font-bold text-primary">
                   {t("basedTitle")}
                 </h2>
                 <p className="mt-3 leading-relaxed text-ink-soft">{t("basedText")}</p>
               </div>
             </Reveal>
             <Reveal>
-              <div className="card-soft h-full p-6">
-                <h2 className="font-serif text-xl font-bold text-primary">
+              <div className="card-template h-full px-5 py-8">
+                <span className="icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                </span>
+                <h2 className="font-serif text-[22px] font-bold text-primary">
                   {t("emailLabel")}
                 </h2>
                 <p className="mt-3">
@@ -82,7 +86,7 @@ export default async function ContactPage({
                     {CONTACT_EMAIL}
                   </a>
                 </p>
-                <h3 className="mt-5 font-serif text-xl font-bold text-primary">
+                <h3 className="mt-5 font-serif text-[22px] font-bold text-primary">
                   {t("whatsappLabel")}
                 </h3>
                 <p className="mt-3">
@@ -98,8 +102,11 @@ export default async function ContactPage({
               </div>
             </Reveal>
             <Reveal>
-              <div className="card-soft h-full p-6">
-                <h2 className="font-serif text-xl font-bold text-primary">
+              <div className="card-template h-full px-5 py-8">
+                <span className="icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                </span>
+                <h2 className="font-serif text-[22px] font-bold text-primary">
                   {t("hoursTitle")}
                 </h2>
                 <p className="mt-3 leading-relaxed text-ink-soft">{t("hoursText")}</p>

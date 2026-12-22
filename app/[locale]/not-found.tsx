@@ -9,7 +9,7 @@ export default async function NotFound() {
   return (
     <section className="container-site py-24 text-center">
       <p className="eyebrow">404</p>
-      <h1 className="mt-3 font-serif text-4xl font-black text-primary">
+      <h1 className="mt-3 font-serif text-4xl font-bold text-primary">
         {t("backHome")}
       </h1>
       <p className="mx-auto mt-4 max-w-md text-ink-soft">{tm("tagline")}</p>

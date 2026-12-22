@@ -11,10 +11,14 @@ interface FooterProps {
   locale: string;
 }
 
+const circleClass =
+  "inline-flex h-9 w-9 items-center justify-center rounded-full border border-accent text-accent-deep transition-colors duration-500 hover:bg-accent hover:text-white";
+
 export async function Footer({ locale }: FooterProps) {
   const t = await getTranslations({ locale, namespace: "nav" });
   const tf = await getTranslations({ locale, namespace: "footer" });
   const tm = await getTranslations({ locale, namespace: "meta" });
+  const tc = await getTranslations({ locale, namespace: "common" });
   const year = new Date().getFullYear();
 
   const shortTitle = (title: string) => title.split("|")[0]?.trim() ?? title;
@@ -29,71 +33,79 @@ export async function Footer({ locale }: FooterProps) {
   ];
 
   return (
-    <footer className="bg-primary text-bg">
-      <div className="container-site py-14">
-        <div className="grid gap-10 md:grid-cols-3">
-          <div>
-            <p className="font-serif text-2xl font-black">
-              Hold the Little Hands
-            </p>
-            <p className="mt-3 max-w-sm text-sm leading-relaxed text-bg/85">
-              {tf("closing")}
-            </p>
-          </div>
+    <footer className="border-t border-line bg-white">
+      <div className="container-site py-10 text-center">
+        <p className="font-serif text-2xl font-bold text-primary">
+          Hold the Little Hands
+        </p>
+        <p className="mx-auto mt-3 max-w-xl leading-relaxed text-ink-soft">
+          {tf("closing")}
+        </p>
 
-          <nav aria-label="Footer">
-            <p className="text-xs font-bold tracking-[0.22em] uppercase text-accent">
-              {t("home")}
-            </p>
-            <ul className="mt-4 space-y-1">
-              {links.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="inline-flex min-h-11 items-center font-semibold text-bg hover:text-accent"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <div>
-            <p className="text-xs font-bold tracking-[0.22em] uppercase text-accent">
-              {t("contact")}
-            </p>
-            <ul className="mt-4 space-y-1 text-sm">
-              <li>
-                <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  className="inline-flex min-h-11 items-center font-semibold break-all text-bg hover:text-accent"
-                >
-                  {CONTACT_EMAIL}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={whatsappLink()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center font-semibold text-bg hover:text-accent"
-                >
-                  WhatsApp
-                </a>
-              </li>
-            </ul>
-          </div>
+        <div className="mt-6 flex items-center justify-center gap-2">
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={circleClass}
+            aria-label={tc("whatsappAria")}
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.1Z" />
+            </svg>
+          </a>
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className={circleClass}
+            aria-label={CONTACT_EMAIL}
+          >
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </a>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-bg/20 pt-6 text-sm text-bg/80 sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {year} {AUTHOR_NAME}. {tf("rights")}
-          </p>
-          <p>
-            {tf("isbn").replace("pending", BOOK_ISBN)} · {tf("madeIn")}
-          </p>
-        </div>
+        <nav aria-label="Footer" className="mt-6">
+          <ul className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+            {links.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className="inline-flex min-h-11 items-center px-2 font-semibold text-primary transition-colors hover:text-accent-deep"
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <p className="mt-2">
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="inline-flex min-h-11 items-center font-semibold break-all text-primary underline decoration-accent decoration-2 underline-offset-4"
+          >
+            {CONTACT_EMAIL}
+          </a>
+        </p>
+
+        <p className="mt-5 text-sm text-ink-soft">
+          © {year} {AUTHOR_NAME}. {tf("rights")}
+        </p>
+        <p className="mt-1 text-sm text-ink-soft">
+          {tf("isbn").replace("pending", BOOK_ISBN)} · {tf("madeIn")}
+        </p>
       </div>
     </footer>
   );

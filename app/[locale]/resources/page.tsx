@@ -40,28 +40,29 @@ export default async function ResourcesPage({
         }}
       />
 
-      <section className="bg-bg">
-        <div className="container-site py-14 lg:py-20">
+      <section className="bg-white">
+        <div className="container-site py-20 lg:py-24">
           <Reveal>
-            <p className="eyebrow">{t("eyebrow")}</p>
-            <h1 className="mt-2 max-w-2xl font-serif text-4xl font-black text-primary sm:text-5xl">
-              {t("title")}
-            </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink">
-              {t("intro")}
-            </p>
+            <div className="section-heading">
+              <h1>{t("title")}</h1>
+              <span className="section-dot" aria-hidden="true" />
+              <p className="text-base leading-relaxed text-ink">{t("intro")}</p>
+            </div>
           </Reveal>
 
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             <Reveal>
-              <div className="card-soft h-full border-t-4 border-t-accent p-7">
-                <h2 className="font-serif text-2xl font-bold text-primary">
+              <div className="card-template h-full px-6 py-10">
+                <span className="icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" /></svg>
+                </span>
+                <h2 className="font-serif text-[22px] font-bold text-primary">
                   {t("comingTitle")}
                 </h2>
                 <p className="mt-3 leading-relaxed text-ink-soft">
                   {t("comingText")}
                 </p>
-                <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
                   <Link href="/order" className="btn-primary">
                     {tn("order")}
                   </Link>
@@ -78,11 +79,11 @@ export default async function ResourcesPage({
             </Reveal>
 
             <Reveal>
-              <div className="h-full rounded-3xl bg-primary p-7">
+              <div className="flex h-full flex-col justify-center bg-primary px-6 py-10 text-center">
                 <h2 className="text-xs font-bold tracking-[0.22em] text-accent uppercase">
                   {t("verseTitle")}
                 </h2>
-                <p className="mt-4 font-serif text-2xl leading-relaxed font-bold text-bg italic">
+                <p className="mt-4 font-serif text-2xl leading-relaxed font-bold text-white italic">
                   {t("verseText")}
                 </p>
               </div>
