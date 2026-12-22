@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { bookSchema, breadcrumbSchema, pageMetadata } from "@/lib/seo";
+import { getFeaturedBook } from "@/lib/books";
+import {
+  bookSchemaForBook,
+  breadcrumbSchema,
+  pageMetadata,
+} from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { OrderSection } from "@/components/OrderSection";
 import { InquirySection } from "@/components/InquirySection";
@@ -24,6 +29,7 @@ export default async function OrderPage({
   setRequestLocale(locale);
   const tm = await getTranslations({ locale, namespace: "meta" });
   const tn = await getTranslations({ locale, namespace: "nav" });
+  const featuredBook = await getFeaturedBook();
 
   return (
     <>
@@ -31,9 +37,10 @@ export default async function OrderPage({
         data={{
           "@context": "https://schema.org",
           "@graph": [
-            bookSchema(locale, tm("orderDescription")),
+            bookSchemaForBook(locale, featuredBook),
             breadcrumbSchema(locale, [
               { name: tn("home"), path: "" },
+              { name: tn("books"), path: "/books" },
               { name: tn("order"), path: "/order" },
             ]),
           ],
@@ -41,14 +48,19 @@ export default async function OrderPage({
       />
 
       <section className="bg-bg-alt">
-        <div className="container-site py-20 lg:py-24">
+        <div className="container-site py-[100px]">
           <h1 className="sr-only">{tm("orderTitle")}</h1>
-          <OrderSection />
+          <OrderSection
+            slug={featuredBook.slug}
+            title={featuredBook.title}
+            priceKes={featuredBook.priceKes}
+            ebookAvailable={featuredBook.ebookAvailable}
+          />
         </div>
       </section>
 
       <section className="bg-white">
-        <div className="container-site py-20 lg:py-24">
+        <div className="container-site py-[100px]">
           <InquirySection locale={locale} />
         </div>
       </section>

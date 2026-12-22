@@ -18,7 +18,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  themeColor: "#0f1d3a",
+  themeColor: "#ff871c",
 };
 
 export function generateStaticParams() {
@@ -33,7 +33,7 @@ export async function generateMetadata({
   void _params;
   return {
     metadataBase: new URL(SITE_URL),
-    applicationName: "Hold the Little Hands",
+    applicationName: "Amos Kenja Books",
     authors: [{ name: "Amos Kenja" }],
     creator: "Amos Kenja",
     publisher: "Amos Kenja",

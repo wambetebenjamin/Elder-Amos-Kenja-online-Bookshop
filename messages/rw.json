@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Igitabo bya Amos Kenja",
     "tagline": "Kurera abana unyuzwa mu butayu, ukuboko kimwe mu kwa Mana.",
-    "homeTitle": "Hold the Little Hands na Amos Kenja | Kurera mu buryo bwa gikristo mu butayu bw'ubuzima",
-    "homeDescription": "Hold the Little Hands na Amos Kenja ikoresha inkuru ya Hagari na Ishimaheli kugira ngo yigish ababyeyi gufata mbere ukuboko kwa Mana, noneho bakafata mu bwigenge amaboko y'abana babo. Tangiza kopi yawe ukoresheje M-Pesa, cyangwa ha Amos ubutumwa kuri WhatsApp.",
+    "homeTitle": "Amos Kenja | Umwanditsi wa Hold the Little Hands",
+    "homeDescription": "Amos Kenja is a Kenyan author, father of three, school chaplain and youth minister. Explore his books, start with Hold the Little Hands, order with M-Pesa or send an inquiry.",
     "aboutTitle": "Ibyerekeye Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Menya Amos Kenja, umubyeyi wo muri Kenya ufite abana batatu, umushumba w'ishuri, umukristo ukora mu muryango wa urubyiruko rw'itorero n'uhagarariye ababyeyi mu ishuri ebyiri za Cluster 1 muri Kenya. Soma umutima uri inyuma ya Hold the Little Hands.",
     "orderTitle": "Tangiza Hold the Little Hands | Kwishyura ukoresheje M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Itegeko ry'Ibanga | Hold the Little Hands",
     "privacyDescription": "Uko Hold the Little Hands ifata amazina yawe yo kubana, inyandiko z'emezo ry'ishyurwa n'ibyo uhitamo kuri cookies.",
     "termsTitle": "Amasezerano yo Gukoresha | Hold the Little Hands",
-    "termsDescription": "Amasezerano agenga gukoresha uru rubuga, gutangiza ibitabo, kwishyura n'amakuru y'iherezo."
+    "termsDescription": "Amasezerano agenga gukoresha uru rubuga, gutangiza ibitabo, kwishyura n'amakuru y'iherezo.",
+    "booksTitle": "Igitabo bya Amos Kenja | Urutonde rw ibitabo",
+    "booksDescription": "Reba ibitabo byanditswe na Amos Kenja. Tangira na Hold the Little Hands, urebe igiciro, gutumiza igitabo cya electronike nyuma yo kwishyura."
   },
   "nav": {
     "home": "Ahabanza",
@@ -25,7 +27,8 @@
     "resources": "Ibikoresho",
     "contact": "Twandikire",
     "inquire": "Baza",
-    "faq": "Ibibazo"
+    "faq": "Ibibazo",
+    "books": "Igitabo"
   },
   "hero": {
     "eyebrow": "Igitabo cya Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "Umushumba w'ishuri",
     "roleYouth": "Ukora mu muryango wa urubyiruko rw'itorero",
     "roleParents": "Uhagarariye ababyeyi, amashuri za Cluster 1",
-    "ctaAbout": "Soma inkuru yuzuye"
+    "ctaAbout": "Soma inkuru yuzuye",
+    "heroEyebrow": "Umwanditsi, umusaperesi w ishuri n umurimo w urubyiruko",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
+    "heroCtaBooks": "Reba ibitabo bye",
+    "heroCtaAbout": "Menya umwanditsi",
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
   },
   "order": {
     "eyebrow": "Tangiza kopi yawe",
@@ -100,12 +109,17 @@
     "codeError": "Nyamuneka shyiramo kode y'emezo ivuye mu butumwa bwawe bwa M-Pesa.",
     "submitCode": "Ohereza kode y'emezo",
     "codeSuccess": "Murakoze. Yakiriye kode yawe y'emezo tuzakuvugana kugira ngo tumenye igihe tw'iherezo.",
-    "disclaimer": "Gutangiza amafaranga yishyurwa bikorwa na M-Pesa. Ibihe by'iherezo by'igitabo bitandukana n'uburyo. Twandikire kuri WhatsApp niba ufite ikibazo icyo aricyo cyose."
+    "disclaimer": "Gutangiza amafaranga yishyurwa bikorwa na M-Pesa. Ibihe by'iherezo by'igitabo bitandukana n'uburyo. Twandikire kuri WhatsApp niba ufite ikibazo icyo aricyo cyose.",
+    "formatLabel": "Hitamo uburyo",
+    "formatPaperback": "Igitabo cy impapuro",
+    "formatEbook": "Igitabo cya electronike",
+    "ebookNote": "For the ebook, no delivery option is needed. After payment is confirmed, you will get a private download link for the ebook file.",
+    "downloadHint": "Ebook download"
   },
   "inquiry": {
     "eyebrow": "Ibibazo n'ubutumire bwo kuvuga",
     "heading": "Vugana na Amos",
-    "intro": "Ibibazo ku gitabo, amabwiriza y'umugende wele amatorero cyangwa ishuri ryawe, imirimo y'umushumba cyangwa ubutumire bwo kuvuga byose birakirwa.",
+    "intro": "Questions about the books, bulk orders for your church or school, chaplaincy engagements or a speaking invitation are all welcome.",
     "directTitle": "Hamaganira Amos ku giti cye",
     "directText": "Inzira byihuta yo hamaganira Amos ni WhatsApp. Ushobora kandi kwandika imeyili, naye akakwishyurwa ashobora.",
     "whatsappButton": "Vugana kuri WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "Ndatumira nte Amos kuvuga cyangwa gukora nk'umushumba?",
     "a5": "Amos ni umushumba w'ishuri kandi akora mu muryango wa urubyiruko rw'itorero. Ohereza ubutumire bwo kuvuga cyangwa bw'umushumba ukoresheje urupapuro rw'ibibazo, naye akakwishyurwa bwite kugira ngo bavugane ku itariki n'amategeko.",
     "q6": "Ni iki mbaho niba wamaze kwishyura ariko ntarahamagarwa?",
-    "a6": "Nyamuneka ohereze kode yawe y'emezo ya M-Pesa ukoresheje urupapuro mu gice cyo gutangiza, noneho andikira Amos kuri WhatsApp ukoresheje iyo kode niba utabonye igihe kirekire. Bika SMS yawe ya M-Pesa kugeza igitabo cyawe cyerejwe."
+    "a6": "Nyamuneka ohereze kode yawe y'emezo ya M-Pesa ukoresheje urupapuro mu gice cyo gutangiza, noneho andikira Amos kuri WhatsApp ukoresheje iyo kode niba utabonye igihe kirekire. Bika SMS yawe ya M-Pesa kugeza igitabo cyawe cyerejwe.",
+    "q7": "How do I get the ebook after paying?",
+    "a7": "Choose the ebook format when you order, then complete payment with M-Pesa. The ebook file is not offered through a public download link. After payment is confirmed, use the ebook download section on the book page with your checkout details or confirmation code to receive a private link that expires after sixty minutes."
   },
   "footer": {
-    "closing": "Ukuboko kimwe mu kwa Mana, ikindi gifate ukuboko kw'umwana wawe. Genda buhoro, ukomeze gushakisha Umugabira.",
+    "closing": "Amos Kenja writes honest books for families, schools and churches. One hand in God's, the other holding your child's.",
     "isbn": "ISBN: birindirwa",
     "rights": "Uburenganzira bwose burakingwa.",
     "madeIn": "Yanditswe kandi yacapwe muri Kenya."
@@ -250,5 +266,51 @@
     "altAuthor": "Ishusho y'umugabo wo muri Kenya aseka neza",
     "altMauNarok": "Umuhanda wo mu cyaro hagati y'umurima w'icyatsi na zahabu muri Mau Narok, Kenya",
     "altCoverArt": "Umubyeyi afate ukuboko kw'umukobwa we mu gihe bazenguruka ku mugoroba"
+  },
+  "books": {
+    "eyebrow": "Agaciro k ibitabo",
+    "heading": "Ibitabo bya Amos Kenja",
+    "intro": "Every book on this shelf is written to encourage families and strengthen faith at home, at school and in church. Choose a book to read more, see its price and order your copy.",
+    "viewBook": "Reba igitabo",
+    "orderBook": "Tumiza iki gitabo",
+    "featured": "Igitabo cy ingenzi",
+    "availableNow": "Kiraboneka ubu",
+    "comingSoon": "Kizaza vuba",
+    "ebookAfterPayment": "Igitabo cya electronike nyuma yo kwishyura",
+    "paperbackFormat": "Igitabo cy impapuro",
+    "priceLabel": "Igiciro",
+    "byAuthor": "cyanditswe na {author}",
+    "emptyText": "Books will appear here as Amos adds them.",
+    "newBooksNote": "New books by Amos Kenja will be added here as they are published."
+  },
+  "bookDetail": {
+    "aboutHeading": "Ibyerekeye iki gitabo",
+    "formatsHeading": "Formats",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Author",
+    "statusLabel": "Status",
+    "backToBooks": "Subira ku bitabo byose",
+    "orderHeading": "Order this book",
+    "otherBooksHeading": "More books by Amos",
+    "whatsappAbout": "Ask about this book on WhatsApp"
+  },
+  "ebook": {
+    "title": "Ebook download after payment",
+    "intro": "The ebook file is never posted as a public link. Pay for the book first, then use your M-Pesa checkout details or your confirmation code here. When payment is confirmed, this page gives you a private download link that expires after sixty minutes.",
+    "chooseMethod": "How did you pay?",
+    "methodCheckout": "STK Push payment",
+    "methodCode": "Paybill or Till payment",
+    "checkoutLabel": "M-Pesa checkout request ID",
+    "checkoutHelp": "This ID was returned when you paid with STK Push. Keep it from your payment step.",
+    "codeLabel": "M-Pesa confirmation code",
+    "codeHelp": "Paste the code from your M-Pesa SMS if you paid by Paybill or Till.",
+    "getButton": "Get my ebook",
+    "sending": "Checking payment",
+    "readyText": "Payment confirmed. Your private download link is ready.",
+    "downloadButton": "Download ebook",
+    "pending": "Payment is not confirmed yet. If you paid by Paybill or Till, Amos confirms your code in the orders sheet first, and then this link will work. You can also message Amos on WhatsApp for help.",
+    "notConfigured": "Ebook download is being connected. Please message Amos on WhatsApp after payment and the ebook file will be sent to you safely.",
+    "error": "We could not check that payment just now. Please try again or message Amos on WhatsApp.",
+    "expiresNote": "Keep this link private. It stops working after sixty minutes."
   }
 }

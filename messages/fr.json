@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Livres de Amos Kenja",
     "tagline": "Élever les enfants à travers le désert, une main dans celle de Dieu.",
-    "homeTitle": "Hold the Little Hands par Amos Kenja | Éducation chrétienne dans le désert de la vie",
-    "homeDescription": "Hold the Little Hands par Amos Kenja s'inspire de l'histoire d'Agar et d'Ismaël pour enseigner aux parents à tenir d'abord la main de Dieu, afin de tenir fidèlement celle de leurs enfants. Commandez votre exemplaire par M-Pesa, ou écrivez à Amos sur WhatsApp.",
+    "homeTitle": "Amos Kenja | Auteur de Hold the Little Hands",
+    "homeDescription": "Amos Kenja est un auteur kenyan, père de trois enfants, chapelain et ministre des jeunes. Découvrez ses livres, commencez par Hold the Little Hands, commandez avec M-Pesa ou envoyez un message.",
     "aboutTitle": "À propos d'Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Découvrez Amos Kenja, père kenyan de trois enfants, aumônier d'école, ministre des jeunes à l'église et représentant des parents dans deux écoles Cluster 1 au Kenya. Lisez le cœur derrière Hold the Little Hands.",
     "orderTitle": "Commander Hold the Little Hands | Payer par M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Politique de confidentialité | Hold the Little Hands",
     "privacyDescription": "Comment Hold the Little Hands traite vos coordonnées, vos références de confirmation de paiement et vos préférences en matière de cookies.",
     "termsTitle": "Conditions d'utilisation | Hold the Little Hands",
-    "termsDescription": "Les conditions qui régissent l'utilisation de ce site, les commandes de livres, les paiements et les informations de livraison."
+    "termsDescription": "Les conditions qui régissent l'utilisation de ce site, les commandes de livres, les paiements et les informations de livraison.",
+    "booksTitle": "Livres de Amos Kenja | Livres papier et ebook",
+    "booksDescription": "Découvrez les livres écrits par Amos Kenja. Commencez par Hold the Little Hands, voyez les prix, commandez un livre papier avec M-Pesa, ou recevez le ebook par un lien privé après confirmation du paiement."
   },
   "nav": {
     "home": "Accueil",
@@ -25,7 +27,8 @@
     "resources": "Ressources",
     "contact": "Contact",
     "inquire": "Question",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "books": "Livres"
   },
   "hero": {
     "eyebrow": "Un livre d'Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "Aumônier d'école",
     "roleYouth": "Ministre des jeunes à l'église",
     "roleParents": "Représentant des parents, écoles Cluster 1",
-    "ctaAbout": "Lire l'histoire complète"
+    "ctaAbout": "Lire l'histoire complète",
+    "heroEyebrow": "Auteur, chapelain scolaire et ministre des jeunes",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja écrit pour les parents, les familles, les écoles et les églises. Père kenyan de trois enfants, chapelain scolaire et ministre des jeunes, il partage des leçons honnêtes pour élever les enfants dans la foi à travers chaque saison de désert de la vie.",
+    "heroCtaBooks": "Découvrir ses livres",
+    "heroCtaAbout": "Rencontrer l auteur",
+    "heroNote": "Commencez par Hold the Little Hands, le premier livre présenté ici. Les nouveaux livres de Amos seront ajoutés à cette étagère quand ils seront prêts."
   },
   "order": {
     "eyebrow": "Commandez votre exemplaire",
@@ -100,12 +109,17 @@
     "codeError": "Veuillez saisir le code de confirmation de votre message M-Pesa.",
     "submitCode": "Envoyer le code de confirmation",
     "codeSuccess": "Merci. Nous avons reçu votre code de confirmation et nous vous contacterons pour organiser la livraison.",
-    "disclaimer": "Le traitement des paiements est assuré par M-Pesa. Les délais de livraison varient selon l'option choisie. Contactez-nous sur WhatsApp en cas de problème."
+    "disclaimer": "Le traitement des paiements est assuré par M-Pesa. Les délais de livraison varient selon l'option choisie. Contactez-nous sur WhatsApp en cas de problème.",
+    "formatLabel": "Choisir le format",
+    "formatPaperback": "Exemplaire papier",
+    "formatEbook": "Exemplaire ebook",
+    "ebookNote": "Pour le ebook, aucune option de livraison est nécessaire. Après confirmation du paiement, vous recevrez un lien de téléchargement privé pour le fichier ebook.",
+    "downloadHint": "Téléchargement ebook"
   },
   "inquiry": {
     "eyebrow": "Questions et invitations à prendre la parole",
     "heading": "Parlez avec Amos",
-    "intro": "Les questions sur le livre, les commandes groupées pour votre église ou école, les engagements d'aumônerie ou une invitation à prendre la parole sont toutes bienvenues.",
+    "intro": "Les questions sur les livres, les commandes groupées pour votre église ou votre école, les invitations de chapelain ou de prédication sont toutes les bienvenues.",
     "directTitle": "Joindre Amos directement",
     "directText": "Le moyen le plus rapide de joindre Amos est WhatsApp. Vous pouvez aussi envoyer un courriel, et il répondra dès qu'il le pourra.",
     "whatsappButton": "Discuter sur WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "Comment inviter Amos à parler ou servir comme aumônier ?",
     "a5": "Amos est aumônier d'école et ministre des jeunes à l'église. Envoyez une invitation à prendre la parole ou d'aumônerie via le formulaire de demande, et il répondra personnellement pour discuter des dates et des arrangements.",
     "q6": "Et si mon paiement a été envoyé mais que je n'ai pas été contacté ?",
-    "a6": "Veuillez envoyer votre code de confirmation M-Pesa via le formulaire dans la section commander, puis écrivez à Amos sur WhatsApp avec le même code si vous n'avez pas de nouvelles après un délai raisonnable. Gardez votre SMS M-Pesa jusqu'à la livraison de votre livre."
+    "a6": "Veuillez envoyer votre code de confirmation M-Pesa via le formulaire dans la section commander, puis écrivez à Amos sur WhatsApp avec le même code si vous n'avez pas de nouvelles après un délai raisonnable. Gardez votre SMS M-Pesa jusqu'à la livraison de votre livre.",
+    "q7": "Comment recevoir le ebook après le paiement ?",
+    "a7": "Choisissez le format ebook quand vous commandez, puis terminez le paiement avec M-Pesa. Le fichier ebook n est pas offert par un lien de téléchargement public. Après confirmation du paiement, utilisez la section de téléchargement ebook sur la page du livre avec vos informations de paiement ou votre code de confirmation pour recevoir un lien privé qui expire après soixante minutes."
   },
   "footer": {
-    "closing": "Une main dans celle de Dieu, l'autre tenant celle de votre enfant. Marchez doucement, et continuez à chercher le Donateur.",
+    "closing": "Amos Kenja écrit des livres honnêtes pour les familles, les écoles et les églises. Une main dans celle de Dieu, l autre tient la main de votre enfant.",
     "isbn": "ISBN : en attente",
     "rights": "Tous droits réservés.",
     "madeIn": "Écrit et publié au Kenya."
@@ -250,5 +266,51 @@
     "altAuthor": "Portrait d'un homme kenyan souriant chaleureusement",
     "altMauNarok": "Une route rurale entre des champs verts et dorés à Mau Narok, au Kenya",
     "altCoverArt": "Un père tenant la main de sa fille lors d'une promenade au coucher du soleil"
+  },
+  "books": {
+    "eyebrow": "L étagère",
+    "heading": "Livres de Amos Kenja",
+    "intro": "Chaque livre sur cette étagère encourage les familles et renforce la foi à la maison, à l école et à l église. Choisissez un livre pour en savoir plus, voir son prix et commander votre exemplaire.",
+    "viewBook": "Voir le livre",
+    "orderBook": "Commander ce livre",
+    "featured": "Livre à la une",
+    "availableNow": "Disponible maintenant",
+    "comingSoon": "Bientôt disponible",
+    "ebookAfterPayment": "Ebook après paiement",
+    "paperbackFormat": "Livre papier",
+    "priceLabel": "Prix",
+    "byAuthor": "par {author}",
+    "emptyText": "Les livres apparaîtront ici quand Amos les ajoutera.",
+    "newBooksNote": "Les nouveaux livres de Amos Kenja seront ajoutés ici quand ils seront publiés."
+  },
+  "bookDetail": {
+    "aboutHeading": "À propos de ce livre",
+    "formatsHeading": "Formats",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Auteur",
+    "statusLabel": "Statut",
+    "backToBooks": "Retour à tous les livres",
+    "orderHeading": "Commander ce livre",
+    "otherBooksHeading": "Plus de livres de Amos",
+    "whatsappAbout": "Demander ce livre sur WhatsApp"
+  },
+  "ebook": {
+    "title": "Téléchargement du ebook après paiement",
+    "intro": "Le fichier ebook n est jamais publié comme un lien public. Payez le livre dabord, puis utilisez vos informations de paiement M-Pesa ou votre code de confirmation ici. Quand le paiement est confirmé, cette page vous donne un lien de téléchargement privé qui expire après soixante minutes.",
+    "chooseMethod": "Comment avez vous payé ?",
+    "methodCheckout": "Paiement STK Push",
+    "methodCode": "Paiement Paybill ou Till",
+    "checkoutLabel": "ID de demande de paiement M-Pesa",
+    "checkoutHelp": "Cet ID a été renvoyé quand vous avez payé avec STK Push. Gardez le depuis votre étape de paiement.",
+    "codeLabel": "Code de confirmation M-Pesa",
+    "codeHelp": "Collez le code de votre SMS M-Pesa si vous avez payé par Paybill ou Till.",
+    "getButton": "Recevoir mon ebook",
+    "sending": "Vérification du paiement",
+    "readyText": "Paiement confirmé. Votre lien de téléchargement privé est prêt.",
+    "downloadButton": "Télécharger le ebook",
+    "pending": "Le paiement n est pas encore confirmé. Si vous avez payé par Paybill ou Till, Amos confirme dabord votre code dans la feuille de commandes, puis ce lien fonctionnera. Vous pouvez aussi écrire à Amos sur WhatsApp.",
+    "notConfigured": "Le téléchargement du ebook est en connexion. Veuillez écrire à Amos sur WhatsApp après le paiement et le fichier ebook vous sera envoyé en sécurité.",
+    "error": "Nous ne pouvons pas vérifier ce paiement pour le moment. Veuillez réessayer ou écrire à Amos sur WhatsApp.",
+    "expiresNote": "Gardez ce lien en privé. Il cesse de fonctionner après soixante minutes."
   }
 }

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Vitabu vya Amos Kenja",
     "tagline": "Kuwalea watoto kupitia nyika, mkono mmoja mikononi mwa Mungu.",
-    "homeTitle": "Hold the Little Hands na Amos Kenja | Malezi ya Kikristo katika nyika za maisha",
-    "homeDescription": "Hold the Little Hands na Amos Kenja huchota mafundisho kutoka hadithi ya Hagari na Ishmaeli, na kuwafundisha wazazi kumshikilia Mungu kwanza ili waweze kuwashikilia watoto wao kwa uaminifu. Agiza nakala yako kwa M-Pesa, au wasiliana na Amos kupitia WhatsApp.",
+    "homeTitle": "Amos Kenja | Mwandishi wa Hold the Little Hands",
+    "homeDescription": "Amos Kenja ni mwandishi wa Kenya, baba wa watoto watatu, mchungaji wa shule na mhudumu wa vijana. Chunguza vitabu vyake, anza na Hold the Little Hands, agiza kwa M-Pesa au tuma swali.",
     "aboutTitle": "Kuhusu Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Mtambue Amos Kenja, baba wa watoto watatu wa Kenya, mchungaji wa shule, mtumishi wa vijana wa kanisa na mwakilishi wa wazazi katika shule mbili za Cluster 1. Soma moyo ulio nyuma ya Hold the Little Hands.",
     "orderTitle": "Agiza Hold the Little Hands | Lipa kwa M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Sera ya Faragha | Hold the Little Hands",
     "privacyDescription": "Jinsi Hold the Little Hands inavyoshughulikia maelezo yako ya mawasiliano, marejeleo ya uthibitisho wa malipo na mapendeleo yako ya vidakuzi.",
     "termsTitle": "Masharti ya Matumizi | Hold the Little Hands",
-    "termsDescription": "Masharti yanayosimamia matumizi ya tovuti hii, maagizo ya vitabu, malipo na taarifa za uwasilishaji."
+    "termsDescription": "Masharti yanayosimamia matumizi ya tovuti hii, maagizo ya vitabu, malipo na taarifa za uwasilishaji.",
+    "booksTitle": "Vitabu vya Amos Kenja | Nakala za karatasi na vitabu pepe",
+    "booksDescription": "Chunguza vitabu vilivyoandikwa na Amos Kenja. Anza na Hold the Little Hands, tazama bei, agiza nakala ya karatasi kwa M-Pesa, au pata kitabu pepe kupitia kiungo cha faragha baada ya malipo kuthibitishwa."
   },
   "nav": {
     "home": "Nyumbani",
@@ -25,7 +27,8 @@
     "resources": "Rasilimali",
     "contact": "Wasiliana",
     "inquire": "Uliza",
-    "faq": "Maswali"
+    "faq": "Maswali",
+    "books": "Vitabu"
   },
   "hero": {
     "eyebrow": "Kitabu na Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "Mchungaji wa shule",
     "roleYouth": "Mtumishi wa vijana wa kanisa",
     "roleParents": "Mwakilishi wa wazazi, shule za Cluster 1",
-    "ctaAbout": "Soma hadithi kamili"
+    "ctaAbout": "Soma hadithi kamili",
+    "heroEyebrow": "Mwandishi, mchungaji wa shule na mhudumu wa vijana",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja anaandika kwa wazazi, familia, shule na makanisa. Ni baba wa watoto watatu, mchungaji wa shule na mhudumu wa vijana kanisani. Anashiriki masomo ya kweli kuhusu kulea watoto kwa imani katika kila msimu mgumu wa maisha.",
+    "heroCtaBooks": "Chunguza vitabu vyake",
+    "heroCtaAbout": "Kutana na mwandishi",
+    "heroNote": "Anza na Hold the Little Hands, kitabu cha kwanza kilichowasilishwa hapa. Vitabu vipya vya Amos vitaongezwa kwenye rafu hii vitakapokuwa tayari."
   },
   "order": {
     "eyebrow": "Agiza nakala yako",
@@ -100,12 +109,17 @@
     "codeError": "Tafadhali ingiza nambari ya uthibitisho kutoka ujumbe wako wa M-Pesa.",
     "submitCode": "Wasilisha nambari ya uthibitisho",
     "codeSuccess": "Asante. Tumepokea nambari yako ya uthibitisho na tutawasiliana nawe kupanga uwasilishaji.",
-    "disclaimer": "Uchakataji wa malipo unashughulikiwa na M-Pesa. Muda wa uwasilishaji wa vitabu hutegemea chaguo. Wasiliana nasi kwa WhatsApp ukipata tatizo lolote."
+    "disclaimer": "Uchakataji wa malipo unashughulikiwa na M-Pesa. Muda wa uwasilishaji wa vitabu hutegemea chaguo. Wasiliana nasi kwa WhatsApp ukipata tatizo lolote.",
+    "formatLabel": "Chagua aina",
+    "formatPaperback": "Nakala ya karatasi",
+    "formatEbook": "Nakala ya kitabu pepe",
+    "ebookNote": "Kwa kitabu pepe, hakuna chaguo la uwasilishaji linalohitajika. Baada ya malipo kuthibitishwa, utapata kiungo cha faragha cha kupakua faili ya kitabu pepe.",
+    "downloadHint": "Upakuaji wa kitabu pepe"
   },
   "inquiry": {
     "eyebrow": "Maswali na mialiko ya kuzungumza",
     "heading": "Zungumza na Amos",
-    "intro": "Maswali kuhusu kitabu, maagizo ya wingi kwa kanisa au shule yako, majukumu ya uchungaji au mwaliko wa kuzungumza yanakaribishwa yote.",
+    "intro": "Maswali kuhusu vitabu, maagizo ya wingi kwa kanisa au shule yako, amira za uchungaji au mwaliko wa kuzungumza vyote vinakaribishwa.",
     "directTitle": "Mfikie Amos moja kwa moja",
     "directText": "Njia ya haraka zaidi ya kumfikia Amos ni WhatsApp. Unaweza pia kuandika barua pepe, naye atajibu atakapoweza.",
     "whatsappButton": "Zungumza kwa WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "Ninamlika vipi Amos azungumze au ahudumu kama mchungaji?",
     "a5": "Amos ni mchungaji wa shule na mtumishi wa vijana wa kanisa. Tuma mwaliko wa kuzungumza au uchungaji kupitia fomu ya maswali, naye atajibu binafsi kujadili tarehe na mipango.",
     "q6": "Je, ikiwa nilituma malipo lakini sijawasiliwa?",
-    "a6": "Tafadhali wasilisha nambari yako ya uthibitisho ya M-Pesa ukitumia fomu katika sehemu ya kuagiza, kisha mtumie Amos ujumbe kwa WhatsApp ukitumia nambari ile ile ikiwa hutasikia habari baada ya muda unaofaa. Weka SMS yako ya M-Pesa hadi kitabu chako kiwasilishwe."
+    "a6": "Tafadhali wasilisha nambari yako ya uthibitisho ya M-Pesa ukitumia fomu katika sehemu ya kuagiza, kisha mtumie Amos ujumbe kwa WhatsApp ukitumia nambari ile ile ikiwa hutasikia habari baada ya muda unaofaa. Weka SMS yako ya M-Pesa hadi kitabu chako kiwasilishwe.",
+    "q7": "Nitapataje kitabu pepe baada ya kulipa?",
+    "a7": "Chagua aina ya kitabu pepe unapoagiza, kisha kamilisha malipo kwa M-Pesa. Faili ya kitabu pepe haitolewi kupitia kiungo cha umma cha kupakua. Baada ya malipo kuthibitishwa, tumia sehemu ya upakuaji wa kitabu pepe kwenye ukurasa wa kitabu na maelezo yako ya kulipa au nambari ya uthibitisho kupata kiungo cha faragha kinachoisha baada ya dakika sitini."
   },
   "footer": {
-    "closing": "Mkono mmoja mikononi mwa Mungu, mwingine ukimshikilia mtoto wako. Tembea kwa upole, na uendelee kumtafuta Mtoaji.",
+    "closing": "Amos Kenja anaandika vitabu vya kweli kwa familia, shule na makanisa. Mkono mmoja katika mkono wa Mungu, na mwingine ukiushika mkono wa mtoto wako.",
     "isbn": "ISBN: inasubiri",
     "rights": "Haki zote zimehifadhiwa.",
     "madeIn": "Imeandikwa na kuchapishwa nchini Kenya."
@@ -193,7 +209,7 @@
       "p1t": "Tunachokusanya",
       "p1": "Unapotuma swali au kuwasilisha nambari ya uthibitisho ya M-Pesa, tunapokea maelezo unayochagua kushiriki, kama vile jina lako, nambari ya simu, aina ya swali na ujumbe. Malipo yenyewe huchakatwa na M-Pesa, na hatupokei wala kuhifadhi PIN yako ya M-Pesa.",
       "p2t": "Jinsi tunavyoyatumia",
-      "p2": "Tunatumia maelezo yako tu kujibu swali lako, kupanga agizo lako na uwasilishaji, na kutuma habari uliyoiomba kuhusu kitabu, maagizo ya wingi, kuzungumza au uchungaji. Hatuyauzi maelezo yako binafsi.",
+      "p2": "Tunatumia maelezo yako tu kujibu swali lako, kupanga agizo lako na uwasilishaji, na kukutumia habari ulizoomba kuhusu vitabu, maagizo ya wingi, kuzungumza au uchungaji. Ikiwa unanunua kitabu pepe, pia tunatumia rejea yako ya malipo tu kuthibitisha malipo na kutoa kiungo chako cha faragha cha kupakua. Hatujui maelezo yako binafsi.",
       "p3t": "Vidakuzi",
       "p3": "Tunatumia idadi ndogo ya vidakuzi muhimu, ikijumuisha mapendeleo yako ya lugha na chaguo lako la kukubali vidakuzi. Bango la vidakuzi huonekana tu hadi ufanye chaguo, na chaguo lako hukumbukwa kwenye kifaa hiki.",
       "p4t": "Chaguzi zako",
@@ -203,9 +219,9 @@
       "title": "Masharti ya Matumizi",
       "updated": "Ilisasishwa mwisho: Desemba 2026",
       "p1t": "Kutumia tovuti hii",
-      "p1": "Tovuti hii inawasilisha kitabu Hold the Little Hands na Amos Kenja na hutoa njia za kuagiza nakala, kutuma maswali na kuomba majukumu ya kuzungumza au uchungaji. Kwa kutumia tovuti hii unakubali masharti haya.",
+      "p1": "Tovuti hii ni nyumba ya Amos Kenja na inawasilisha vitabu vyake. Inatoa njia za kuagiza nakala, kupakua kitabu pepe kilichonunuliwa kupitia kiungo cha faragha baada ya malipo kuthibitishwa, kutuma maswali na kuomba amira za kuzungumza au uchungaji. Kwa kutumia tovuti hii unakubali masharti haya.",
       "p2t": "Maagizo na malipo",
-      "p2": "Bei za vitabu, nambari za Paybill au Till na chaguo za uwasilishaji huthibitishwa katika tovuti hii na zinaweza kusasishwa mara kwa mara. Malipo huchakatwa kupitia M-Pesa. Tafadhali weka SMS yako ya uthibitisho hadi agizo lako likamilike.",
+      "p2": "Bei za vitabu, nambari za Paybill au Till na chaguo za uwasilishaji zinathibitishwa kwenye tovuti hii na zinaweza kusasishwa mara kwa mara. Malipo yanachakatwa kupitia M-Pesa. Tafadhali hifadhi SMS yako ya uthibitisho hadi agizo lako likamilike. Faili za vitabu pepe zinatolewa kupitia kiungo cha faragha cha kupakua kinachotolewa baada ya uthibitisho wa malipo na hazistahili kushirikiwa hadharani.",
       "p3t": "Uwasilishaji",
       "p3": "Muda wa uwasilishaji hutegemea chaguo unalochagua, uwasilishaji wa Nairobi, usafirishaji wa mikoani au kuchukua mwenyewe. Amos atathibitisha mipango nawe baada ya malipo, na maelezo ya kuchukua hushirikiwa binafsi.",
       "p4t": "Maudhui na mawasiliano",
@@ -216,10 +232,10 @@
     "buttonLabel": "Sikiliza ziara iliyoongozwa",
     "stopLabel": "Simamisha ziara",
     "playing": "Ziara iliyoongozwa inacheza",
-    "line1": "Karibu. Hiki ni Hold the Little Hands, kitabu na Amos Kenja kuhusu kuwalea watoto kupitia nyika ya maisha huku mikono yetu ikiwa imeshikiliwa imara mikononi mwa Mungu.",
-    "line2": "Kitabu hutembea na Hagari na Ishmaeli na kuwafundisha wazazi kumtafuta Mtoaji, si zawadi tu, na kumshikilia Mungu kwanza ili waweze kuwashikilia watoto wao kwa uaminifu.",
-    "line3": "Unaweza kuagiza nakala yako kwa usalama kwa M-Pesa katika ukurasa huu, ukichagua uwasilishaji wa Nairobi, usafirishaji wa mikoani au kuchukua mwenyewe. Unaweza pia kutuma swali au mwaliko wa kuzungumza kupitia fomu.",
-    "line4": "Asante kwa kutembelea. Tumia kitufe cha WhatsApp wakati wowote, na tutafurahia kusikia kutoka kwako."
+    "line1": "Karibu kwenye nyumba ya Amos Kenja, mwandishi wa Kenya, baba wa watoto watatu, mchungaji wa shule na mhudumu wa vijana.",
+    "line2": "Chunguza vitabu vyake kwenye ukurasa huu. Hold the Little Hands inatembea na Hagari na Ishmaeli na inawafundisha wazazi kumshika mkono wa Mungu kwanza ili kuweza kuwashika mikono ya watoto wao kwa uaminifu.",
+    "line3": "Unaweza kuagiza nakala ya karatasi kwa M-Pesa au kuchagua aina ya kitabu pepe. Kiungo cha kupakua kitabu pepe kinatolewa baada ya malipo kuthibitishwa tu.",
+    "line4": "Asante kwa kutembelea. Tumia kitufe cha WhatsApp wakati wowote, na tutafurahi kusikia kutoka kwako."
   },
   "cookie": {
     "title": "Dokezo fupi kuhusu vidakuzi",
@@ -250,5 +266,51 @@
     "altAuthor": "Picha ya mwanaume wa Kenya akitabasamu kwa upendo",
     "altMauNarok": "Barabara vijijini kati ya mashamba ya kijani na dhahabu huko Mau Narok, Kenya",
     "altCoverArt": "Baba akimshikilia binti yake mkono wakati wanatembea jioni"
+  },
+  "books": {
+    "eyebrow": "Rafu ya vitabu",
+    "heading": "Vitabu vya Amos Kenja",
+    "intro": "Kila kitabu kwenye rafu hii kimeandikwa kuhimiza familia na kuimarisha imani nyumbani, shuleni na kanisani. Chagua kitabu kusoma zaidi, kuona bei yake na kuagiza nakala yako.",
+    "viewBook": "Tazama kitabu",
+    "orderBook": "Agiza kitabu hiki",
+    "featured": "Kitabu kilichoangaziwa",
+    "availableNow": "Kinapatikana sasa",
+    "comingSoon": "Kinakuja hivi karibuni",
+    "ebookAfterPayment": "Kitabu pepe baada ya malipo",
+    "paperbackFormat": "Nakala ya karatasi",
+    "priceLabel": "Bei",
+    "byAuthor": "na {author}",
+    "emptyText": "Vitabu vitaonekana hapa Amos atakapoiongeza.",
+    "newBooksNote": "Vitabu vipya vya Amos Kenja vitaongezwa hapa vitakapochapishwa."
+  },
+  "bookDetail": {
+    "aboutHeading": "Kuhusu kitabu hiki",
+    "formatsHeading": "Aina zinazopatikana",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Mwandishi",
+    "statusLabel": "Hali",
+    "backToBooks": "Rudi kwenye vitabu vyote",
+    "orderHeading": "Agiza kitabu hiki",
+    "otherBooksHeading": "Vitabu zaidi vya Amos",
+    "whatsappAbout": "Uliza kuhusu kitabu hiki kwa WhatsApp"
+  },
+  "ebook": {
+    "title": "Upakuaji wa kitabu pepe baada ya malipo",
+    "intro": "Faili ya kitabu pepe haiwekwi kamwe kama kiungo cha umma. Lipia kitabu kwanza, kisha tumia maelezo yako ya kulipa ya M-Pesa au nambari ya uthibitisho hapa. Malipo yakithibitishwa, ukurasa huu unakupa kiungo cha faragha cha kupakua kinachoisha baada ya dakika sitini.",
+    "chooseMethod": "Umelipa vipi?",
+    "methodCheckout": "Malipo ya STK Push",
+    "methodCode": "Malipo ya Paybill au Till",
+    "checkoutLabel": "Kitambulisho cha ombi la kulipa la M-Pesa",
+    "checkoutHelp": "Kitambulisho hiki kilirudishwa ulipolipa kwa STK Push. Kihifadhi kutoka hatua yako ya malipo.",
+    "codeLabel": "Nambari ya uthibitisho ya M-Pesa",
+    "codeHelp": "Bandika nambari kutoka SMS yako ya M-Pesa ikiwa umelipa kwa Paybill au Till.",
+    "getButton": "Pata kitabu changu pepe",
+    "sending": "Tunathibitisha malipo",
+    "readyText": "Malipo yamethibitishwa. Kiungo chako cha faragha cha kupakua kiko tayari.",
+    "downloadButton": "Pakua kitabu pepe",
+    "pending": "Malipo bado hayajathibitishwa. Ikiwa umelipa kwa Paybill au Till, Amos anathibitisha nambari yako kwenye karatasi ya maagizo kwanza, kisha kiungo hiki kitafanya kazi. Unaweza pia kumtumia Amos ujumbe kwa WhatsApp kwa msaada.",
+    "notConfigured": "Upakuaji wa kitabu pepe unaunganishwa. Tafadhali mtumie Amos ujumbe kwa WhatsApp baada ya kulipa na faili ya kitabu pepe itatumwa kwako kwa usalama.",
+    "error": "Tukushindwa kuangalia malipo hayo sasa hivi. Tafadhali jaribu tena au mtumie Amos ujumbe kwa WhatsApp.",
+    "expiresNote": "Hifadhi kiungo hiki faragha. Kinaacha kufanya kazi baada ya dakika sitini."
   }
 }

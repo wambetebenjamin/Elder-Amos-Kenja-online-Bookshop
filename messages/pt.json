@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Livros de Amos Kenja",
     "tagline": "Criar filhos através do deserto, uma mão na mão de Deus.",
-    "homeTitle": "Hold the Little Hands de Amos Kenja | Criação cristã no deserto da vida",
-    "homeDescription": "Hold the Little Hands de Amos Kenja inspira-se na história de Agar e Ismael para ensinar os pais a segurar primeiro a mão de Deus e assim segurar fielmente a mão dos seus filhos. Peça o seu exemplar com M-Pesa ou fale com Amos no WhatsApp.",
+    "homeTitle": "Amos Kenja | Autor de Hold the Little Hands",
+    "homeDescription": "Amos Kenja é um autor queniano, pai de três filhos, capelão escolar e ministro dos jovens. Explore os seus livros, comece com Hold the Little Hands, encomende com M-Pesa ou envie uma consulta.",
     "aboutTitle": "Sobre Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Conheça Amos Kenja, pai queniano de três filhos, capelão escolar, ministro de jovens da igreja e representante dos pais em duas escolas Cluster 1 no Quénia. Leia o coração por trás de Hold the Little Hands.",
     "orderTitle": "Peça Hold the Little Hands | Pague com M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Política de Privacidade | Hold the Little Hands",
     "privacyDescription": "Como o Hold the Little Hands trata os seus dados de contacto, as referências de confirmação de pagamento e as suas preferências de cookies.",
     "termsTitle": "Termos de Utilização | Hold the Little Hands",
-    "termsDescription": "Os termos que regem a utilização deste site, encomendas de livros, pagamentos e informações de entrega."
+    "termsDescription": "Os termos que regem a utilização deste site, encomendas de livros, pagamentos e informações de entrega.",
+    "booksTitle": "Livros de Amos Kenja | Livros em papel e ebook",
+    "booksDescription": "Explore os livros escritos por Amos Kenja. Comece com Hold the Little Hands, veja os preços, encomende um livro em papel com M-Pesa, ou receba o ebook por uma ligação privada após a confirmação do pagamento."
   },
   "nav": {
     "home": "Início",
@@ -25,7 +27,8 @@
     "resources": "Recursos",
     "contact": "Contacto",
     "inquire": "Perguntar",
-    "faq": "Perguntas"
+    "faq": "Perguntas",
+    "books": "Livros"
   },
   "hero": {
     "eyebrow": "Um livro de Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "Capelão escolar",
     "roleYouth": "Ministro de jovens da igreja",
     "roleParents": "Representante dos pais, escolas Cluster 1",
-    "ctaAbout": "Ler a história completa"
+    "ctaAbout": "Ler a história completa",
+    "heroEyebrow": "Autor, capelão escolar e ministro dos jovens",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja escreve para pais, famílias, escolas e igrejas. Pai queniano de três filhos, capelão escolar e ministro dos jovens, ele partilha lições honestas para criar os filhos com fé em cada estação difícil da vida.",
+    "heroCtaBooks": "Explorar os seus livros",
+    "heroCtaAbout": "Conhecer o autor",
+    "heroNote": "Comece com Hold the Little Hands, o primeiro livro aqui apresentado. Novos livros de Amos serão adicionados a esta prateleira quando estiverem prontos."
   },
   "order": {
     "eyebrow": "Peça o seu exemplar",
@@ -100,12 +109,17 @@
     "codeError": "Introduza o código de confirmação da sua mensagem M-Pesa.",
     "submitCode": "Enviar código de confirmação",
     "codeSuccess": "Obrigado. Recebemos o seu código de confirmação e entraremos em contacto para combinar a entrega.",
-    "disclaimer": "O processamento de pagamentos é feito através do M-Pesa. Os prazos de entrega variam consoante a opção. Contacte-nos no WhatsApp se tiver algum problema."
+    "disclaimer": "O processamento de pagamentos é feito através do M-Pesa. Os prazos de entrega variam consoante a opção. Contacte-nos no WhatsApp se tiver algum problema.",
+    "formatLabel": "Escolha o formato",
+    "formatPaperback": "Cópia em papel",
+    "formatEbook": "Cópia ebook",
+    "ebookNote": "Para o ebook não é necessária nenhuma opção de entrega. Após a confirmação do pagamento receberá uma ligação privada de transferência para o ficheiro do ebook.",
+    "downloadHint": "Transferência do ebook"
   },
   "inquiry": {
     "eyebrow": "Perguntas e convites para falar",
     "heading": "Fale com Amos",
-    "intro": "Perguntas sobre o livro, encomendas em massa para a sua igreja ou escola, compromissos de capelania ou um convite para falar são todas bem-vindas.",
+    "intro": "Perguntas sobre os livros, encomendas em quantidade para a sua igreja ou escola, convites de capelania ou pregação são todas bem vindas.",
     "directTitle": "Contacte Amos diretamente",
     "directText": "A forma mais rápida de contactar Amos é o WhatsApp. Também pode enviar um email, e ele responderá assim que puder.",
     "whatsappButton": "Conversar no WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "Como convido Amos para falar ou servir como capelão?",
     "a5": "Amos é capelão escolar e ministro de jovens da igreja. Envie um convite para falar ou de capelania através do formulário de perguntas, e ele responderá pessoalmente para discutir datas e acordos.",
     "q6": "E se o meu pagamento foi enviado mas não fui contactado?",
-    "a6": "Envie o seu código de confirmação M-Pesa usando o formulário na secção de encomendas e depois envie uma mensagem a Amos no WhatsApp com o mesmo código se não receber resposta num prazo razoável. Guarde o seu SMS M-Pesa até receber o seu livro."
+    "a6": "Envie o seu código de confirmação M-Pesa usando o formulário na secção de encomendas e depois envie uma mensagem a Amos no WhatsApp com o mesmo código se não receber resposta num prazo razoável. Guarde o seu SMS M-Pesa até receber o seu livro.",
+    "q7": "Como recebo o ebook depois de pagar?",
+    "a7": "Escolha o formato ebook ao encomendar e conclua o pagamento com M-Pesa. O ficheiro do ebook não é oferecido por uma ligação pública de transferência. Após a confirmação do pagamento, use a secção de transferência do ebook na página do livro com os dados do pagamento ou o código de confirmação para receber uma ligação privada que expira após sessenta minutos."
   },
   "footer": {
-    "closing": "Uma mão na mão de Deus, a outra a segurar a mão do seu filho. Caminhe com mansidão e continue a buscar o Dador.",
+    "closing": "Amos Kenja escreve livros honestos para famílias, escolas e igrejas. Uma mão na de Deus, a outra a segurar a mão do seu filho.",
     "isbn": "ISBN: pendente",
     "rights": "Todos os direitos reservados.",
     "madeIn": "Escrito e publicado no Quénia."
@@ -250,5 +266,51 @@
     "altAuthor": "Retrato de um homem queniano a sorrir com calor",
     "altMauNarok": "Uma estrada rural entre campos verdes e dourados em Mau Narok, Quénia",
     "altCoverArt": "Um pai a segurar a mão da filha enquanto caminham ao pôr do sol"
+  },
+  "books": {
+    "eyebrow": "A prateleira",
+    "heading": "Livros de Amos Kenja",
+    "intro": "Cada livro nesta prateleira encoraja as famílias e fortalece a fé em casa, na escola e na igreja. Escolha um livro para ler mais, ver o preço e encomendar a sua cópia.",
+    "viewBook": "Ver livro",
+    "orderBook": "Encomendar este livro",
+    "featured": "Livro em destaque",
+    "availableNow": "Disponível agora",
+    "comingSoon": "Em breve",
+    "ebookAfterPayment": "Ebook após o pagamento",
+    "paperbackFormat": "Livro em papel",
+    "priceLabel": "Preço",
+    "byAuthor": "por {author}",
+    "emptyText": "Os livros aparecerão aqui quando Amos os adicionar.",
+    "newBooksNote": "Novos livros de Amos Kenja serão adicionados aqui quando forem publicados."
+  },
+  "bookDetail": {
+    "aboutHeading": "Sobre este livro",
+    "formatsHeading": "Formatos",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Autor",
+    "statusLabel": "Estado",
+    "backToBooks": "Voltar a todos os livros",
+    "orderHeading": "Encomendar este livro",
+    "otherBooksHeading": "Mais livros de Amos",
+    "whatsappAbout": "Perguntar sobre este livro no WhatsApp"
+  },
+  "ebook": {
+    "title": "Transferência do ebook após o pagamento",
+    "intro": "O ficheiro do ebook nunca é publicado como uma ligação pública. Pague primeiro o livro e depois use aqui os dados do seu pagamento M-Pesa ou o seu código de confirmação. Quando o pagamento estiver confirmado, esta página dá lhe uma ligação privada de transferência que expira após sessenta minutos.",
+    "chooseMethod": "Como pagou?",
+    "methodCheckout": "Pagamento STK Push",
+    "methodCode": "Pagamento Paybill ou Till",
+    "checkoutLabel": "ID do pedido de pagamento M-Pesa",
+    "checkoutHelp": "Este ID foi devolvido quando pagou com STK Push. Guarde o da sua etapa de pagamento.",
+    "codeLabel": "Código de confirmação M-Pesa",
+    "codeHelp": "Cole o código do seu SMS M-Pesa se pagou com Paybill ou Till.",
+    "getButton": "Receber o meu ebook",
+    "sending": "A verificar o pagamento",
+    "readyText": "Pagamento confirmado. A sua ligação privada de transferência está pronta.",
+    "downloadButton": "Transferir ebook",
+    "pending": "O pagamento ainda não está confirmado. Se pagou com Paybill ou Till, Amos confirma primeiro o seu código na folha de encomendas e depois esta ligação funcionará. Também pode escrever a Amos no WhatsApp.",
+    "notConfigured": "A transferência do ebook está a ser ligada. Escreva a Amos no WhatsApp após o pagamento e o ficheiro do ebook será enviado com segurança.",
+    "error": "Não conseguimos verificar esse pagamento agora. Tente outra vez ou escreva a Amos no WhatsApp.",
+    "expiresNote": "Guarde esta ligação em privado. Ela deixa de funcionar após sessenta minutos."
   }
 }

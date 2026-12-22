@@ -11,24 +11,24 @@
 @import "tailwindcss";
 
 /*
- * Design tokens mapped from the Kindle template (kindle-master.zip)
- * onto the Hold the Little Hands brand palette.
- * Template roles: hero band and headings, white sections, #f8f8f8 alt
- * sections, accent #ff871c replaced by brand amber, Lato headings,
- * Open Sans body. No tokens outside this variable system.
+ * Kindle template values used exactly as supplied in kindle-master.zip.
+ * Accent orange ff871c comes from assets/css/theme-color/default-theme.css.
+ * The style.css rules for hero, headings, overview cards, author,
+ * pricing, contact form and footer are mirrored here as tokens.
+ * No navy, gold or cream colours from the earlier version remain.
  */
 @theme {
-  --color-primary: #0f1d3a;
-  --color-primary-deep: #0a152c;
-  --color-accent: #e5a93b;
-  --color-accent-deep: #b97e14;
-  --color-bg: #fdf8f0;
+  --color-primary: #1c1b1b;
+  --color-primary-deep: #000000;
+  --color-accent: #ff871c;
+  --color-accent-deep: #ff871c;
+  --color-bg: #ffffff;
   --color-bg-alt: #f8f8f8;
-  --color-cta-alt: #43b02a;
-  --color-cta-alt-deep: #358c20;
+  --color-cta-alt: #ff871c;
+  --color-cta-alt-deep: #ff871c;
   --color-ink: #1c1b1b;
-  --color-ink-soft: #55617a;
-  --color-line: #e3ddd2;
+  --color-ink-soft: #555555;
+  --color-line: #dddddd;
   --color-card: #ffffff;
 
   --font-serif: "Lato", "Open Sans", ui-sans-system, system-ui, sans-serif;
@@ -52,7 +52,7 @@
 
   ::selection {
     background-color: var(--color-accent);
-    color: var(--color-primary);
+    color: #ffffff;
   }
 
   :focus-visible {
@@ -71,7 +71,6 @@
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
-  /* Kindle template: centered heading area with 100x3 accent dot bar. */
   .section-heading {
     @apply mx-auto max-w-2xl px-2 text-center;
   }
@@ -80,6 +79,7 @@
   .section-heading h1 {
     @apply font-serif text-3xl font-bold text-primary sm:text-[2rem];
     line-height: 1.13;
+    margin-bottom: 15px;
   }
 
   .section-dot {
@@ -88,7 +88,6 @@
     height: 3px;
     border-radius: 0;
     background-color: var(--color-accent);
-    margin-top: 15px;
     margin-bottom: 20px;
   }
 
@@ -97,53 +96,72 @@
   }
 
   .eyebrow {
-    @apply text-xs font-bold tracking-[0.22em] uppercase text-accent-deep;
+    @apply text-xs font-bold tracking-[0.22em] uppercase text-primary;
   }
 
-  /* Kindle template buttons: pill radius, uppercase, wide tracking. */
+  /* Template mu-primary-btn in the hero: white pill with accent text. */
+  .btn-hero {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      border border-white bg-white px-6 py-3 text-[15px] font-semibold
+      tracking-[1px] text-accent transition-colors duration-500
+      hover:bg-transparent hover:text-white;
+  }
+
+  /* Template mu-primary-btn outline form used on dark bands. */
+  .btn-outline-light {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      border border-white bg-transparent px-6 py-3 text-[15px] font-semibold
+      tracking-[1px] text-white transition-colors duration-500
+      hover:bg-white hover:text-accent;
+  }
+
+  /* Template mu-send-msg-btn: accent background, 20px radius. */
+  .btn-send {
+    @apply inline-flex min-h-12 items-center justify-center gap-2
+      rounded-[20px] border border-accent bg-accent px-6 py-3.5 text-[13px]
+      font-bold tracking-[1.5px] text-white uppercase transition-colors
+      duration-500 hover:bg-white hover:text-accent;
+  }
+
+  /* Template mu-order-btn: pill outline in grey, accent on hover. */
+  .btn-outline {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      border border-[#555555] bg-transparent px-6 py-3 text-[15px] font-medium
+      tracking-[1.5px] text-[#555555] uppercase transition-colors duration-500
+      hover:border-accent hover:text-accent;
+  }
+
   .btn-primary {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      bg-accent px-6 py-3 text-[13px] font-bold tracking-[0.15em] text-white
-      uppercase shadow-sm transition-colors duration-200 hover:bg-primary
-      sm:text-sm;
+      border border-accent bg-accent px-6 py-3 text-[15px] font-semibold
+      tracking-[1px] text-white transition-colors duration-500
+      hover:bg-white hover:text-accent;
   }
 
   .btn-accent {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      bg-white px-6 py-3 text-sm font-bold tracking-[0.05em] text-primary
-      shadow-sm transition-colors duration-200 hover:bg-bg sm:text-base;
+      border border-white bg-white px-6 py-3 text-[15px] font-semibold
+      tracking-[1px] text-accent transition-colors duration-500
+      hover:bg-transparent hover:text-white;
   }
 
-  .btn-outline {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      border border-primary bg-transparent px-6 py-3 text-[13px] font-bold
-      tracking-[0.15em] text-primary uppercase transition-colors duration-200
-      hover:bg-primary hover:text-white sm:text-sm;
-  }
-
-  .btn-outline-light {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      border border-white bg-transparent px-6 py-3 text-sm font-semibold
-      text-white transition-colors duration-200 hover:bg-white
-      hover:text-primary;
-  }
-
+  /* Payment buttons follow the template accent button exactly. */
   .btn-mpesa {
     @apply inline-flex min-h-12 w-full items-center justify-center gap-2
-      rounded-full bg-cta-alt px-6 py-3 text-sm font-bold tracking-[0.12em]
-      text-white uppercase shadow-sm transition-colors duration-200
-      hover:bg-cta-alt-deep disabled:cursor-not-allowed disabled:opacity-60
-      sm:text-base;
+      rounded-full border border-accent bg-accent px-6 py-3 text-sm font-bold
+      tracking-[1.5px] text-white uppercase transition-colors duration-500
+      hover:bg-white hover:text-accent disabled:cursor-not-allowed
+      disabled:opacity-60 sm:text-base;
   }
 
   .field-label {
     @apply mb-1.5 block text-sm font-semibold text-primary;
   }
 
-  /* Kindle template contact inputs: 20px radius, 45px height. */
+  /* Template contact inputs: transparent, 1px grey border, 20px radius. */
   .field-input {
     @apply min-h-12 w-full rounded-[20px] border border-[#cccccc] bg-transparent
-      px-5 py-2.5 text-base text-ink placeholder:text-ink-soft/70;
+      px-5 py-2.5 text-base text-[#333333] placeholder:text-[#888888];
   }
 
   .field-input:focus {
@@ -155,20 +173,32 @@
     @apply border border-line bg-card;
   }
 
-  /* Kindle template overview and pricing cards: flat white, sharp corners. */
   .card-template {
     @apply border border-line bg-white text-center;
   }
 
+  /* Template mu-book-overview-icon-box: bordered accent icon. */
   .icon-box {
-    @apply inline-block border border-accent px-3 py-1.5 text-accent-deep;
+    @apply inline-block border border-accent px-3 py-1.5 text-accent;
     font-size: 25px;
     line-height: 1.4;
     margin-bottom: 30px;
   }
+
+  /* Template mu-author-social square buttons. */
+  .social-square {
+    @apply inline-flex h-9 w-9 items-center justify-center bg-accent text-white
+      transition-colors duration-500 hover:bg-primary;
+  }
+
+  /* Template mu-social-media circles, used in the footer. */
+  .social-circle {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-full border
+      border-accent text-accent transition-colors duration-500
+      hover:border-accent hover:bg-accent hover:text-white;
+  }
 }
 
-/* Subtle entrance animation used by the Reveal component. */
 .reveal {
   opacity: 0;
   transform: translateY(18px);
@@ -194,7 +224,6 @@
   }
 }
 
-/* Loading spinner in template colors. */
 .spinner {
   width: 44px;
   height: 44px;
@@ -210,10 +239,9 @@
   }
 }
 
-/* Book cover depth. Solid shadow only. */
 .book-shadow {
   box-shadow:
-    0 1px 2px rgb(15 29 58 / 0.18),
-    0 12px 32px rgb(15 29 58 / 0.28),
-    18px 24px 48px rgb(15 29 58 / 0.18);
+    0 1px 2px rgb(0 0 0 / 0.18),
+    0 12px 32px rgb(0 0 0 / 0.28),
+    18px 24px 48px rgb(0 0 0 / 0.18);
 }

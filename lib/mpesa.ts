@@ -123,3 +123,53 @@ export async function stkPush(input: StkPushInput): Promise<{
     merchantRequestId: data.MerchantRequestID ?? "",
   };
 }
+
+export interface StkQueryResult {
+  resultCode: string;
+  resultDesc: string;
+}
+
+export async function stkPushQuery(
+  checkoutRequestId: string,
+): Promise<StkQueryResult> {
+  const config = getMpesaConfig();
+  if (!config) {
+    throw new Error("MPESA_NOT_CONFIGURED");
+  }
+  const token = await getAccessToken(config);
+  const timestamp = eatTimestamp(new Date());
+  const password = Buffer.from(
+    `${config.shortcode}${config.passkey}${timestamp}`,
+  ).toString("base64");
+
+  const res = await fetch(
+    `${DARAJA_BASE}/mpesa/stkpushquery/v1/query`,
+    {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        BusinessShortCode: config.shortcode,
+        Password: password,
+        Timestamp: timestamp,
+        CheckoutRequestID: checkoutRequestId,
+      }),
+      cache: "no-store",
+    },
+  );
+  if (!res.ok) {
+    throw new Error("Daraja query failed");
+  }
+  const data = (await res.json()) as {
+    ResultCode?: string;
+    ResponseCode?: string;
+    ResultDesc?: string;
+    ResponseDescription?: string;
+  };
+  return {
+    resultCode: data.ResultCode ?? data.ResponseCode ?? "",
+    resultDesc: data.ResultDesc ?? data.ResponseDescription ?? "",
+  };
+}

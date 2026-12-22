@@ -3,12 +3,14 @@ import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { CONTACT_EMAIL, whatsappLink } from "@/lib/site";
+import { getBooks, getFeaturedBook } from "@/lib/books";
 import {
+  authorGraphSchema,
   breadcrumbSchema,
   faqSchema,
-  graphSchema,
   pageMetadata,
 } from "@/lib/seo";
+import { BookCard } from "@/components/BookCard";
 import { BookMockup } from "@/components/BookMockup";
 import { OrderSection } from "@/components/OrderSection";
 import { InquirySection } from "@/components/InquirySection";
@@ -27,50 +29,57 @@ export async function generateMetadata({
 }
 
 function faqItems(t: (key: string) => string) {
-  return [1, 2, 3, 4, 5, 6].map((n) => ({
+  return [1, 2, 3, 4, 5, 6, 7].map((n) => ({
     question: t(`q${n}`),
     answer: t(`a${n}`),
   }));
 }
 
-const iconProps = {
-  width: 26,
-  height: 26,
+const roleIconProps = {
+  width: 38,
+  height: 38,
   viewBox: "0 0 24 24",
   fill: "none",
   stroke: "currentColor",
-  strokeWidth: 1.8,
+  strokeWidth: 1.6,
   strokeLinecap: "round" as const,
   strokeLinejoin: "round" as const,
   "aria-hidden": true,
 };
 
-function SunriseIcon() {
+function UsersIcon() {
   return (
-    <svg {...iconProps}>
-      <path d="M12 9a4 4 0 0 1 4 4H8a4 4 0 0 1 4-4Z" />
-      <path d="M2 18h20" />
-      <path d="M5 21h14" />
-      <path d="M12 3v2" />
-      <path d="m5.6 5.6 1.4 1.4" />
-      <path d="m18.4 5.6-1.4 1.4" />
+    <svg {...roleIconProps}>
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.9" />
+      <path d="M16 3.1a4 4 0 0 1 0 7.8" />
     </svg>
   );
 }
 
-function HeartIcon() {
+function OpenBookIcon() {
   return (
-    <svg {...iconProps}>
-      <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" />
+    <svg {...roleIconProps}>
+      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+      <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
     </svg>
   );
 }
 
 function CompassIcon() {
   return (
-    <svg {...iconProps}>
+    <svg {...roleIconProps}>
       <circle cx="12" cy="12" r="9" />
       <polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" />
+    </svg>
+  );
+}
+
+function MessagesIcon() {
+  return (
+    <svg {...roleIconProps}>
+      <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z" />
     </svg>
   );
 }
@@ -83,33 +92,28 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const tHero = await getTranslations({ locale, namespace: "hero" });
+  const [books, featuredBook] = await Promise.all([getBooks(), getFeaturedBook()]);
+  const tAuthor = await getTranslations({ locale, namespace: "author" });
+  const tBooks = await getTranslations({ locale, namespace: "books" });
   const tBook = await getTranslations({ locale, namespace: "book" });
   const tQuote = await getTranslations({ locale, namespace: "quote" });
-  const tAuthor = await getTranslations({ locale, namespace: "author" });
   const tFaq = await getTranslations({ locale, namespace: "faq" });
-  const tMeta = await getTranslations({ locale, namespace: "meta" });
   const tNav = await getTranslations({ locale, namespace: "nav" });
-  const tImages = await getTranslations({ locale, namespace: "images" });
 
   const faqs = faqItems((key: string) => tFaq(key));
 
-  const cards = [
-    { title: tBook("c1t"), text: tBook("c1x"), Icon: SunriseIcon },
-    { title: tBook("c2t"), text: tBook("c2x"), Icon: HeartIcon },
-    { title: tBook("c3t"), text: tBook("c3x"), Icon: CompassIcon },
+  const roles = [
+    { label: tAuthor("roleFather"), Icon: UsersIcon },
+    { label: tAuthor("roleChaplain"), Icon: OpenBookIcon },
+    { label: tAuthor("roleYouth"), Icon: CompassIcon },
+    { label: tAuthor("roleParents"), Icon: MessagesIcon },
   ];
 
-  const roles = [
-    tAuthor("roleFather"),
-    tAuthor("roleChaplain"),
-    tAuthor("roleYouth"),
-    tAuthor("roleParents"),
-  ];
+  const authorRoles = roles.map((role) => role.label);
 
   return (
     <>
-      <JsonLd data={graphSchema(locale, tMeta("homeDescription"))} />
+      <JsonLd data={authorGraphSchema(locale, books)} />
       <JsonLd data={{ "@context": "https://schema.org", ...faqSchema(faqs) }} />
       <JsonLd
         data={{
@@ -118,23 +122,23 @@ export default async function HomePage({
         }}
       />
 
-      {/* Hero: Kindle template solid band with ebook on the right */}
-      <section className="bg-primary">
-        <div className="container-site grid items-center gap-12 py-20 lg:grid-cols-2 lg:py-28">
+      {/* Template hero: orange band, white heading, featured book on the right. */}
+      <section className="bg-accent">
+        <div className="container-site grid items-center gap-12 pt-20 pb-24 lg:grid-cols-2 lg:pt-28 lg:pb-28">
           <Reveal>
             <div>
-              <p className="text-xs font-bold tracking-[0.22em] text-accent uppercase">
-                {tHero("eyebrow")}
+              <p className="text-xs font-bold tracking-[0.22em] text-[#f8f8f8] uppercase">
+                {tAuthor("heroEyebrow")}
               </p>
-              <h1 className="mt-3 font-serif text-4xl leading-tight font-bold text-white sm:text-5xl">
-                {tHero("title")}
+              <h1 className="mt-3 font-serif text-5xl leading-tight font-bold text-white">
+                {tAuthor("heroTitle")}
               </h1>
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">
-                {tHero("subtitle")}
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-white">
+                {tAuthor("heroText")}
               </p>
-              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                <a href="#order" className="btn-accent">
-                  {tHero("ctaOrder")}
+              <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
+                <a href="#books" className="btn-hero">
+                  {tAuthor("heroCtaBooks")}
                 </a>
                 <a
                   href={whatsappLink()}
@@ -142,71 +146,76 @@ export default async function HomePage({
                   rel="noopener noreferrer"
                   className="btn-outline-light"
                 >
-                  {tHero("ctaWhatsApp")}
+                  WhatsApp
                 </a>
               </div>
-              <span className="mt-4 block text-sm text-white/75">
-                {tHero("note")}
-              </span>
+              <span className="mt-2.5 block text-sm text-[#f8f8f8]">{tAuthor("heroNote")}</span>
             </div>
           </Reveal>
 
           <Reveal>
             <div className="mx-auto w-full max-w-[290px] sm:max-w-[320px]">
-              <BookMockup locale={locale} />
+              <Link href={`/books/${featuredBook.slug}`} aria-label={featuredBook.title}>
+                <BookMockup
+                  locale={locale}
+                  slug={featuredBook.slug}
+                  title={featuredBook.title}
+                  subtitle={featuredBook.subtitle}
+                  authorName={featuredBook.authorName}
+                />
+              </Link>
             </div>
           </Reveal>
         </div>
       </section>
 
-      {/* Book overview: Kindle template heading area and icon cards */}
-      <section id="about-book" className="scroll-mt-20 bg-bg-alt">
-        <div className="container-site py-20 lg:py-24">
+      {/* Template counter block pattern, using the author roles without invented numbers. */}
+      <section className="bg-white">
+        <div className="container-site pt-[70px] pb-[50px]">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-10 lg:grid-cols-4">
+            {roles.map((role) => (
+              <Reveal key={role.label}>
+                <div className="mx-auto w-full max-w-[220px] border border-line px-3 pb-5 text-center">
+                  <span className="-mt-7 inline-block bg-white px-3 text-accent">
+                    <role.Icon />
+                  </span>
+                  <h2 className="mt-3 text-lg leading-snug font-bold text-[#333333]">
+                    {role.label}
+                  </h2>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Template book overview section, now presenting all books by the author. */}
+      <section id="books" className="scroll-mt-20 bg-bg-alt">
+        <div className="container-site py-[100px]">
           <Reveal>
             <div className="section-heading">
-              <h2>{tBook("heading")}</h2>
+              <p className="eyebrow">{tBooks("eyebrow")}</p>
+              <h2>{tBooks("heading")}</h2>
               <span className="section-dot" aria-hidden="true" />
-              <p className="text-base leading-relaxed text-ink">{tBook("intro1")}</p>
-              <p className="mt-4 leading-relaxed text-ink-soft">{tBook("intro2")}</p>
+              <p className="leading-relaxed text-ink-soft">{tBooks("intro")}</p>
             </div>
           </Reveal>
 
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {cards.map((card) => (
-              <Reveal key={card.title}>
-                <article className="card-template h-full px-5 py-8">
-                  <span className="icon-box">
-                    <card.Icon />
-                  </span>
-                  <h3 className="font-serif text-[22px] font-bold text-primary">
-                    {card.title}
-                  </h3>
-                  <p className="mt-4 leading-relaxed text-ink-soft">{card.text}</p>
-                </article>
-              </Reveal>
+          <div className="mt-[70px] grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {books.map((book) => (
+              <BookCard key={book.slug} book={book} locale={locale} />
             ))}
           </div>
 
           <Reveal>
-            <figure className="mx-auto mt-14 max-w-2xl">
-              <div className="relative aspect-[16/10] overflow-hidden">
-                <Image
-                  src="/images/woman-carrying-water.jpg"
-                  alt={tBook("imageAlt")}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 672px"
-                  className="object-cover"
-                />
-              </div>
-              <figcaption className="mt-3 text-center text-sm text-ink-soft italic">
-                {tBook("imageCaption")}
-              </figcaption>
-            </figure>
+            <p className="mt-10 text-center font-semibold text-ink-soft">
+              {tBooks("newBooksNote")}
+            </p>
           </Reveal>
         </div>
       </section>
 
-      {/* Quote: Kindle template fixed image band with solid overlay */}
+      {/* Template video review band pattern with the featured book quote. */}
       <section className="relative overflow-hidden">
         <Image
           src="/images/savanna-sunset-kenya.jpg"
@@ -216,23 +225,29 @@ export default async function HomePage({
           className="object-cover"
           aria-hidden="true"
         />
-        <div className="absolute inset-0 bg-primary/85" aria-hidden="true" />
-        <div className="container-site relative py-24 text-center lg:py-[150px]">
+        <div className="absolute inset-0 bg-accent opacity-[0.84]" aria-hidden="true" />
+        <div className="container-site relative py-[150px] text-center">
           <Reveal>
-            <span className="section-dot" aria-hidden="true" />
-            <blockquote className="mx-auto max-w-3xl font-serif text-2xl leading-relaxed font-bold text-white italic sm:text-[2rem]">
+            <p className="text-xs font-bold tracking-[0.24em] text-white uppercase">
+              {featuredBook.title}
+            </p>
+            <h2 className="mt-3 font-serif text-3xl font-bold text-white sm:text-[2rem]">
+              {tBook("heading")}
+            </h2>
+            <span className="section-dot bg-[#f8f8f8]" aria-hidden="true" />
+            <blockquote className="mx-auto max-w-3xl font-serif text-2xl leading-relaxed font-bold text-white sm:text-[2rem]">
               {tQuote("text")}
             </blockquote>
-            <p className="mt-6 text-xs font-bold tracking-[0.24em] text-accent uppercase">
+            <p className="mt-6 text-xs font-bold tracking-[0.24em] text-[#f8f8f8] uppercase">
               {tQuote("attribution")}
             </p>
           </Reveal>
         </div>
       </section>
 
-      {/* Author: Kindle template author block */}
+      {/* Template author section. */}
       <section id="author" className="scroll-mt-20 bg-white">
-        <div className="container-site py-20 lg:py-24">
+        <div className="container-site py-[100px]">
           <Reveal>
             <div className="section-heading">
               <h2>{tAuthor("heading")}</h2>
@@ -240,7 +255,7 @@ export default async function HomePage({
             </div>
           </Reveal>
 
-          <div className="mt-12 grid items-start gap-10 lg:grid-cols-2">
+          <div className="mt-[50px] grid items-start gap-10 lg:grid-cols-2">
             <Reveal>
               <div className="relative aspect-[4/3] w-full overflow-hidden lg:aspect-[4/5] xl:aspect-[4/3]">
                 <Image
@@ -253,69 +268,67 @@ export default async function HomePage({
               </div>
             </Reveal>
             <Reveal>
-              <div>
+              <div className="mt-5">
                 <h3 className="border-b border-line pb-2.5 font-serif text-[26px] font-bold text-primary">
                   Amos Kenja
                 </h3>
                 <p className="mt-5 leading-relaxed text-ink-soft">{tAuthor("bio1")}</p>
                 <p className="mt-4 leading-relaxed text-ink-soft">{tAuthor("bio2")}</p>
                 <ul className="mt-5 space-y-2">
-                  {roles.map((role) => (
-                    <li key={role} className="flex items-start gap-3 font-semibold text-primary">
-                      <span aria-hidden="true" className="mt-2 h-2 w-2 shrink-0 bg-accent" />
-                      <span>{role}</span>
+                  {authorRoles.map((role) => (
+                    <li key={role} className="list-none font-semibold text-primary">
+                      {role}
                     </li>
                   ))}
                 </ul>
-                <div className="mt-7 flex items-center gap-2">
-                  <a
-                    href={whatsappLink()}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="WhatsApp"
-                    className="inline-flex h-9 w-9 items-center justify-center bg-accent text-white transition-colors hover:bg-primary"
-                  >
+                <div className="mt-6 flex items-center gap-2.5">
+                  <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="social-square">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                       <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.1Z" />
                     </svg>
                   </a>
-                  <a
-                    href={`mailto:${CONTACT_EMAIL}`}
-                    aria-label={CONTACT_EMAIL}
-                    className="inline-flex h-9 w-9 items-center justify-center bg-accent text-white transition-colors hover:bg-primary"
-                  >
+                  <a href={`mailto:${CONTACT_EMAIL}`} aria-label={CONTACT_EMAIL} className="social-square">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <rect x="3" y="5" width="18" height="14" rx="2" />
                       <path d="m3 7 9 6 9-6" />
                     </svg>
                   </a>
                 </div>
-                <Link href="/about" className="btn-outline mt-8">
-                  {tAuthor("ctaAbout")}
-                </Link>
+                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <Link href="/about" className="btn-outline">
+                    {tAuthor("ctaAbout")}
+                  </Link>
+                  <Link href={`/books/${featuredBook.slug}`} className="btn-primary">
+                    {tBooks("viewBook")}: {featuredBook.title}
+                  </Link>
+                </div>
               </div>
             </Reveal>
           </div>
         </div>
       </section>
 
-      {/* Order: Kindle template pricing section */}
+      {/* Template pricing section with the featured book order form. */}
       <section id="order" className="scroll-mt-20 bg-bg-alt">
-        <div className="container-site py-20 lg:py-24">
-          <OrderSection />
+        <div className="container-site py-[100px]">
+          <OrderSection
+            slug={featuredBook.slug}
+            title={featuredBook.title}
+            priceKes={featuredBook.priceKes}
+            ebookAvailable={featuredBook.ebookAvailable}
+          />
         </div>
       </section>
 
-      {/* Inquiry: Kindle template contact section */}
+      {/* Template contact section. */}
       <section id="inquire" className="scroll-mt-20 bg-white">
-        <div className="container-site py-20 lg:py-24">
+        <div className="container-site py-[100px]">
           <InquirySection locale={locale} />
         </div>
       </section>
 
-      {/* FAQ */}
       <section id="faq" className="scroll-mt-20 bg-bg-alt">
-        <div className="container-site max-w-3xl py-20 lg:py-24">
+        <div className="container-site max-w-3xl py-[100px]">
           <Reveal>
             <div className="section-heading">
               <h2>{tFaq("heading")}</h2>
@@ -327,17 +340,6 @@ export default async function HomePage({
             <FaqAccordion items={faqs} />
           </div>
         </div>
-      </section>
-
-      {/* Closing landscape strip */}
-      <section className="relative h-52 overflow-hidden sm:h-72">
-        <Image
-          src="/images/wilderness-dirt-road.jpg"
-          alt={tImages("altWildernessRoad")}
-          fill
-          sizes="100vw"
-          className="object-cover"
-        />
       </section>
     </>
   );

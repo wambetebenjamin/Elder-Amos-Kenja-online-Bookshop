@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Amos Kenja Books",
     "tagline": "Okukulisa abaana mu lujjalo lw'omulimu, omukono gumu mu gwa Katonda.",
-    "homeTitle": "Hold the Little Hands eya Amos Kenja | Okukulisa mu butereevu mu lujjalo lw'omulimu",
-    "homeDescription": "Hold the Little Hands eya Amos Kenja eva ku kika kya Hagali ne Isimaeri okuyigiriza abazadde okukwata omukono gwa Katonda olusooka, balyoke bakwate emikono gy'abaana baabwe mu bwesigwa. Order kopi yo ne M-Pesa, oba wandikire Amos ku WhatsApp.",
+    "homeTitle": "Amos Kenja | Author of Hold the Little Hands",
+    "homeDescription": "Amos Kenja is a Kenyan author, father of three, school chaplain and youth minister. Explore his books, start with Hold the Little Hands, order with M-Pesa or send an inquiry.",
     "aboutTitle": "Ku Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Tukwanagane Amos Kenja, kitaawe wa Kenya ow'abaana basatu, omusumba w'okusoma, omujje wa bayizi b'ekkanisa era omubaka w'abazadde mu somero bbiri ez'ekibiina 1 e Kenya. Soma omutima oguli emabegga ya Hold the Little Hands.",
     "orderTitle": "Order Hold the Little Hands | Sasula ne M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Obusaziro bw'Obutuufu | Hold the Little Hands",
     "privacyDescription": "Ensa eyita Hold the Little Hands bw'estawula ebyamanyisa byo, ennamba z'okukakasa okusasula n'ebyo w'esaliddeko ku cookies.",
     "termsTitle": "Ampinga G'okozesa | Hold the Little Hands",
-    "termsDescription": "Ampinga aga govera okukozesa omutimbagano guno, ebifo by'ebitabo, okusasula n'amawulire g'okutuusa."
+    "termsDescription": "Ampinga aga govera okukozesa omutimbagano guno, ebifo by'ebitabo, okusasula n'amawulire g'okutuusa.",
+    "booksTitle": "Books by Amos Kenja | Paperback and ebook downloads",
+    "booksDescription": "Explore the books written by Amos Kenja. Start with Hold the Little Hands, view prices, order a paperback with M-Pesa, or get the ebook through a private link after payment is confirmed."
   },
   "nav": {
     "home": "Awaka",
@@ -25,7 +27,8 @@
     "resources": "Ebyetaago",
     "contact": "Tukwatagane",
     "inquire": "Buuza",
-    "faq": "Ebibuuzo"
+    "faq": "Ebibuuzo",
+    "books": "Books"
   },
   "hero": {
     "eyebrow": "Ekitabo kya Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "Omusumba w'okusoma",
     "roleYouth": "Omujje w'abaana b'ekkanisa",
     "roleParents": "Omubaka w'abazadde, amassomero ga Cluster 1",
-    "ctaAbout": "Soma olugendo olujjuvu"
+    "ctaAbout": "Soma olugendo olujjuvu",
+    "heroEyebrow": "Author, school chaplain and youth minister",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
+    "heroCtaBooks": "Explore his books",
+    "heroCtaAbout": "Meet the author",
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
   },
   "order": {
     "eyebrow": "Order kopi yo",
@@ -100,12 +109,17 @@
     "codeError": "Tukusaba yingizamu kode y'okukakasa okuva mu bubaka bwo obw'ekifo kya M-Pesa.",
     "submitCode": "Tuma kode y'okukakasa",
     "codeSuccess": "Webale nnyo. Tufunye kode yo ey'okukakasa era tujja kukwatagana naawe okutegeka okutuusa.",
-    "disclaimer": "Okusasula kukolebwa M-Pesa. Ebiseera by'okutuusa ekitabo byeyawula okusinziira ku kyokulonda. Tukwatagane ku WhatsApp bw'owulira obuzibu bwonna."
+    "disclaimer": "Okusasula kukolebwa M-Pesa. Ebiseera by'okutuusa ekitabo byeyawula okusinziira ku kyokulonda. Tukwatagane ku WhatsApp bw'owulira obuzibu bwonna.",
+    "formatLabel": "Choose format",
+    "formatPaperback": "Paperback copy",
+    "formatEbook": "Ebook copy",
+    "ebookNote": "For the ebook, no delivery option is needed. After payment is confirmed, you will get a private download link for the ebook file.",
+    "downloadHint": "Ebook download"
   },
   "inquiry": {
     "eyebrow": "Ebibuuzo n'okuyita okwogera",
     "heading": "Yogera ne Amos",
-    "intro": "Ebibuuzo ku kitabo, ebifo bya bungi eri ekkanisa yo oba essomero lyo, emirimu gy'obusumba oba okuyita okwogera byonna birakilerwa.",
+    "intro": "Questions about the books, bulk orders for your church or school, chaplaincy engagements or a speaking invitation are all welcome.",
     "directTitle": "Tukwatagane Amos bulungi",
     "directText": "Enjogero ey'omulembe ey'okukwatagana Amos ye WhatsApp. Osobola era okumwandikira email, era agenda kukuddamu ng'asaliddwamu.",
     "whatsappButton": "Yogera ku WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "Nnyita Amos ntya ayogere oba aweereze ng'omusumba?",
     "a5": "Amos ye musumba w'essomero era omujje w'abaana b'ekkanisa. Tuma okuyita okwogera oba obusumba oyita mu lupapula lw'ebibuuzo, era agenda kukuddamu wekka okukwataganira ku nnaku n'entegeka.",
     "q6": "Kiyinza kuba ki oba nasasula naye saina kwataganwa?",
-    "a6": "Tukusaba otume kode yo ey'okukakasa eya M-Pesa oyita mu lupapula mu kitundu ekya 'Order', olwo owandikire Amos ku WhatsApp n'ekyo kye kimu bw'otawummulwa mu kiseera ekigambo. Kunga SMS yo eya M-Pesa okutuusa ekitabo kyo kitusiddwa."
+    "a6": "Tukusaba otume kode yo ey'okukakasa eya M-Pesa oyita mu lupapula mu kitundu ekya 'Order', olwo owandikire Amos ku WhatsApp n'ekyo kye kimu bw'otawummulwa mu kiseera ekigambo. Kunga SMS yo eya M-Pesa okutuusa ekitabo kyo kitusiddwa.",
+    "q7": "How do I get the ebook after paying?",
+    "a7": "Choose the ebook format when you order, then complete payment with M-Pesa. The ebook file is not offered through a public download link. After payment is confirmed, use the ebook download section on the book page with your checkout details or confirmation code to receive a private link that expires after sixty minutes."
   },
   "footer": {
-    "closing": "Omukono ogumu ku gwa Katonda, ogulala gukkwata omukono gw'omwana wo. Tambula mu buwombeefu, era genda mu maaso noonya Omuwa.",
+    "closing": "Amos Kenja writes honest books for families, schools and churches. One hand in God's, the other holding your child's.",
     "isbn": "ISBN: erindirwanira",
     "rights": "Eddembe lyonna likuumiddwa.",
     "madeIn": "Kyayandikibwa era nekifumbibwa e Kenya."
@@ -193,7 +209,7 @@
       "p1t": "What we collect",
       "p1": "When you send an inquiry or submit an M-Pesa confirmation code, we receive the details you choose to share, such as your name, phone number, inquiry type and message. Payment itself is processed by M-Pesa, and we do not receive or store your M-Pesa PIN.",
       "p2t": "How we use it",
-      "p2": "We use your details only to respond to your inquiry, arrange your order and delivery, and send information you asked for about the book, bulk orders, speaking or chaplaincy. We do not sell your personal information.",
+      "p2": "We use your details only to respond to your inquiry, arrange your order and delivery, and send information you asked for about the books, bulk orders, speaking or chaplaincy. If you buy an ebook, we also use your payment reference only to confirm payment and issue your private download link. We do not sell your personal information.",
       "p3t": "Cookies",
       "p3": "We use a small number of necessary cookies, including your language preference and your cookie consent choice. The cookie banner appears only until you make a choice, and your choice is remembered on this device.",
       "p4t": "Your choices",
@@ -203,9 +219,9 @@
       "title": "Terms of Use",
       "updated": "Last updated: December 2026",
       "p1t": "Using this website",
-      "p1": "This website presents the book Hold the Little Hands by Amos Kenja and provides ways to order copies, send inquiries and request speaking or chaplaincy engagements. By using this site you agree to these terms.",
+      "p1": "This website is the home of Amos Kenja and presents his books. It provides ways to order copies, download a purchased ebook through a private link after payment is confirmed, send inquiries and request speaking or chaplaincy engagements. By using this site you agree to these terms.",
       "p2t": "Orders and payment",
-      "p2": "Book prices, Paybill or Till numbers and delivery options are confirmed on this website and may be updated from time to time. Payments are processed through M-Pesa. Please keep your confirmation SMS until your order is complete.",
+      "p2": "Book prices, Paybill or Till numbers and delivery options are confirmed on this website and may be updated from time to time. Payments are processed through M-Pesa. Please keep your confirmation SMS until your order is complete. Ebook files are delivered through a private download link issued after payment confirmation and should not be shared publicly.",
       "p3t": "Delivery",
       "p3": "Delivery timelines vary by the option you choose, Nairobi delivery, upcountry courier or pickup. Amos will confirm the arrangements with you after payment, and pickup details are shared personally.",
       "p4t": "Content and contact",
@@ -216,10 +232,10 @@
     "buttonLabel": "Wumiririza olugendo olukyukufuulibwa",
     "stopLabel": "Yimiriza olugendo",
     "playing": "Olugendo olukyukufuulibwa lwaakebera",
-    "line1": "Karibu. Kino kye Hold the Little Hands, ekitabo kya Amos Kenja ku kukulisa abaana mu lujjalo lw'obulamu ng'emikono gyaffe gikutte ku Katonda.",
-    "line2": "Ekitabo kiddamu olugendo lwa Hagali ne Isimaeri era kiyigiriza abazadde okunoonya Omuwa, si kya kuwera kyokka, n'okukwata omukono gwa Katonda olusooka balyoke bakwate emikono gy'abaana baabwe mu bwesigwa.",
-    "line3": "Osobola okugula kopi yo mu mutende ne M-Pesa ku lupapula luno, olondamu okutuusa e Nairobi, okutumya mu mawanga oba okuggya wekka. Osobola era okutuma ekibuuzo oba okuyita okwogera oyita mu lupapula.",
-    "line4": "Webale okutuusa olugendo. Kozesa akaseera ka WhatsApp mu kiseera kyonna, era twansanyukira okumanya okuva gy'oli."
+    "line1": "Welcome to the home of Amos Kenja, a Kenyan author, father of three, school chaplain and church youth minister.",
+    "line2": "Explore his books on this page. Hold the Little Hands walks with Hagar and Ishmael and teaches parents to hold God's hand first so they can faithfully hold their children's hands.",
+    "line3": "You can order a paperback with M-Pesa or choose the ebook format. The ebook download link is given only after payment is confirmed.",
+    "line4": "Thank you for visiting. Use the WhatsApp button at any time, and we would love to hear from you."
   },
   "cookie": {
     "title": "Akagezi akatono ku cookies",
@@ -250,5 +266,51 @@
     "altAuthor": "Eshusho y'omusajja wa Kenya anyumiriza mu bwamanyi",
     "altMauNarok": "Oluguudo lw'obuganda wakati w'ebisaawe ebibisi n'ebya zaabu e Mau Narok, Kenya",
     "altCoverArt": "Taata akkwata omukono gw'omuwala we ng'ebatambula akawungezi"
+  },
+  "books": {
+    "eyebrow": "The bookshelf",
+    "heading": "Books by Amos Kenja",
+    "intro": "Every book on this shelf is written to encourage families and strengthen faith at home, at school and in church. Choose a book to read more, see its price and order your copy.",
+    "viewBook": "View book",
+    "orderBook": "Order this book",
+    "featured": "Featured book",
+    "availableNow": "Available now",
+    "comingSoon": "Coming soon",
+    "ebookAfterPayment": "Ebook after payment",
+    "paperbackFormat": "Paperback",
+    "priceLabel": "Price",
+    "byAuthor": "by {author}",
+    "emptyText": "Books will appear here as Amos adds them.",
+    "newBooksNote": "New books by Amos Kenja will be added here as they are published."
+  },
+  "bookDetail": {
+    "aboutHeading": "About this book",
+    "formatsHeading": "Formats",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Author",
+    "statusLabel": "Status",
+    "backToBooks": "Back to all books",
+    "orderHeading": "Order this book",
+    "otherBooksHeading": "More books by Amos",
+    "whatsappAbout": "Ask about this book on WhatsApp"
+  },
+  "ebook": {
+    "title": "Ebook download after payment",
+    "intro": "The ebook file is never posted as a public link. Pay for the book first, then use your M-Pesa checkout details or your confirmation code here. When payment is confirmed, this page gives you a private download link that expires after sixty minutes.",
+    "chooseMethod": "How did you pay?",
+    "methodCheckout": "STK Push payment",
+    "methodCode": "Paybill or Till payment",
+    "checkoutLabel": "M-Pesa checkout request ID",
+    "checkoutHelp": "This ID was returned when you paid with STK Push. Keep it from your payment step.",
+    "codeLabel": "M-Pesa confirmation code",
+    "codeHelp": "Paste the code from your M-Pesa SMS if you paid by Paybill or Till.",
+    "getButton": "Get my ebook",
+    "sending": "Checking payment",
+    "readyText": "Payment confirmed. Your private download link is ready.",
+    "downloadButton": "Download ebook",
+    "pending": "Payment is not confirmed yet. If you paid by Paybill or Till, Amos confirms your code in the orders sheet first, and then this link will work. You can also message Amos on WhatsApp for help.",
+    "notConfigured": "Ebook download is being connected. Please message Amos on WhatsApp after payment and the ebook file will be sent to you safely.",
+    "error": "We could not check that payment just now. Please try again or message Amos on WhatsApp.",
+    "expiresNote": "Keep this link private. It stops working after sixty minutes."
   }
 }
