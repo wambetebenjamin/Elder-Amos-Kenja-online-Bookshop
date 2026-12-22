@@ -38,7 +38,7 @@
     "ctaWhatsApp": "استفسر عبر واتساب",
     "note": "طلبات الكتب الورقية مع التوصيل داخل نيروبي أو الشحن إلى الأقاليم أو الاستلام. الطلبات الجماعية للكنائس والمدارس مرحب بها.",
     "imageAltLandscape": "الشمس تغيب خلف شجرة أكاسيا في السافانا الكينية",
-    "imageAltCoverArt": "أب يمسك بيد ابنته أثناء المشي عند غروب الشمس"
+    "imageAltCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "book": {
     "eyebrow": "عن الكتاب",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
     "heroCtaBooks": "Explore his books",
     "heroCtaAbout": "Meet the author",
-    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready.",
+    "heroSlidesLabel": "Choose a photograph"
   },
   "order": {
     "eyebrow": "اطلب نسختك",
@@ -265,7 +266,7 @@
     "altAcacia": "شجرة أكاسيا في ظل أمام غروب برتقالي زاه",
     "altAuthor": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "altMauNarok": "طريق ريفي بين حقول خضراء وذهبية في ماو ناروك، كينيا",
-    "altCoverArt": "أب يمسك بيد ابنته أثناء المشي عند غروب الشمس"
+    "altCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "books": {
     "eyebrow": "The bookshelf",

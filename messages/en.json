@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Inquire on WhatsApp",
     "note": "Paperback orders with Nairobi delivery, upcountry courier or pickup. Bulk orders for churches and schools welcome.",
     "imageAltLandscape": "Sun setting behind an acacia tree on the Kenyan savanna",
-    "imageAltCoverArt": "A father holding his daughter's hand while walking at sunset"
+    "imageAltCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "book": {
     "eyebrow": "About the book",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
     "heroCtaBooks": "Explore his books",
     "heroCtaAbout": "Meet the author",
-    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready.",
+    "heroSlidesLabel": "Choose a photograph"
   },
   "order": {
     "eyebrow": "Order your copy",
@@ -265,7 +266,7 @@
     "altAcacia": "An acacia tree silhouetted against a bright orange sunset",
     "altAuthor": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "altMauNarok": "A rural road between green and golden fields in Mau Narok, Kenya",
-    "altCoverArt": "A father holding his daughter's hand while walking at sunset"
+    "altCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "books": {
     "eyebrow": "The bookshelf",

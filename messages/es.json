@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Consultar por WhatsApp",
     "note": "Pedidos de libros en tapa blanda con entrega en Nairobi, envío al interior o recogida. Pedidos por mayor para iglesias y escuelas bienvenidos.",
     "imageAltLandscape": "El sol se pone detrás de una acacia en la sabana keniana",
-    "imageAltCoverArt": "Un padre sosteniendo la mano de su hija mientras caminan al atardecer"
+    "imageAltCoverArt": "Portada del libro Hold the Little Hands de Amos Kenja"
   },
   "book": {
     "eyebrow": "Sobre el libro",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja escribe para padres, familias, escuelas e iglesias. Padre keniano de tres hijos, capellán escolar y ministro de jóvenes, comparte lecciones honestas para criar a los hijos con fe en cada etapa difícil de la vida.",
     "heroCtaBooks": "Explorar sus libros",
     "heroCtaAbout": "Conocer al autor",
-    "heroNote": "Comienza con Hold the Little Hands, el primer libro presentado aquí. Los nuevos libros de Amos se agregarán a esta estantería cuando estén listos."
+    "heroNote": "Comienza con Hold the Little Hands, el primer libro presentado aquí. Los nuevos libros de Amos se agregarán a esta estantería cuando estén listos.",
+    "heroSlidesLabel": "Elegir una fotografía"
   },
   "order": {
     "eyebrow": "Pide tu copia",
@@ -265,7 +266,7 @@
     "altAcacia": "Una acacia en silueta contra una puesta de sol naranja brillante",
     "altAuthor": "Amos Kenja sonriendo con traje azul sosteniendo Hold the Little Hands en el lanzamiento del libro",
     "altMauNarok": "Una carretera rural entre campos verdes y dorados en Mau Narok, Kenia",
-    "altCoverArt": "Un padre sosteniendo la mano de su hija mientras caminan al atardecer"
+    "altCoverArt": "Portada del libro Hold the Little Hands de Amos Kenja"
   },
   "books": {
     "eyebrow": "La estantería",

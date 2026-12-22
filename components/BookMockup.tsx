@@ -22,8 +22,26 @@ export async function BookMockup({
 }: BookMockupProps) {
   const t = await getTranslations({ locale, namespace: "hero" });
   const tm = await getTranslations({ locale, namespace: "meta" });
+
+  if (slug === FEATURED_BOOK_SLUG) {
+    return (
+      <div
+        className={`book-shadow relative aspect-[738/1109] w-full overflow-hidden bg-black ${className}`}
+        role="img"
+        aria-label={`${title}, ${authorName}`}
+      >
+        <Image
+          src="/images/book-cover.jpg"
+          alt={t("imageAltCoverArt")}
+          fill
+          sizes="(max-width: 640px) 240px, 340px"
+          className="object-cover"
+        />
+      </div>
+    );
+  }
+
   const displaySubtitle = subtitle || tm("tagline");
-  const isFeatured = slug === FEATURED_BOOK_SLUG;
 
   return (
     <div
@@ -32,21 +50,9 @@ export async function BookMockup({
       aria-label={`${title}, ${authorName}`}
     >
       <div className="absolute inset-y-0 left-0 w-2.5 bg-black/40" aria-hidden="true" />
-      {isFeatured ? (
-        <div className="relative h-[46%] w-full">
-          <Image
-            src="/images/father-daughter-sunset.jpg"
-            alt={t("imageAltCoverArt")}
-            fill
-            sizes="(max-width: 640px) 240px, 300px"
-            className="object-cover"
-          />
-        </div>
-      ) : (
-        <div className="flex h-[46%] items-center justify-center bg-[#f8f8f8] px-6">
-          <span className="section-dot" aria-hidden="true" />
-        </div>
-      )}
+      <div className="flex h-[46%] items-center justify-center bg-[#f8f8f8] px-6">
+        <span className="section-dot" aria-hidden="true" />
+      </div>
       <div className="flex h-[54%] flex-col px-6 pt-5 pb-6 pl-8">
         <p className="text-[11px] font-bold tracking-[0.28em] text-accent uppercase">
           {authorName}

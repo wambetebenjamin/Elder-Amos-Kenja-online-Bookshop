@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Écrire sur WhatsApp",
     "note": "Commandes de livres brochés avec livraison à Nairobi, expédition en province ou retrait. Commandes groupées pour églises et écoles bienvenues.",
     "imageAltLandscape": "Le soleil se couche derrière un acacia dans la savane kenyane",
-    "imageAltCoverArt": "Un père tenant la main de sa fille lors d'une promenade au coucher du soleil"
+    "imageAltCoverArt": "Couverture du livre Hold the Little Hands par Amos Kenja"
   },
   "book": {
     "eyebrow": "À propos du livre",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja écrit pour les parents, les familles, les écoles et les églises. Père kenyan de trois enfants, chapelain scolaire et ministre des jeunes, il partage des leçons honnêtes pour élever les enfants dans la foi à travers chaque saison de désert de la vie.",
     "heroCtaBooks": "Découvrir ses livres",
     "heroCtaAbout": "Rencontrer l auteur",
-    "heroNote": "Commencez par Hold the Little Hands, le premier livre présenté ici. Les nouveaux livres de Amos seront ajoutés à cette étagère quand ils seront prêts."
+    "heroNote": "Commencez par Hold the Little Hands, le premier livre présenté ici. Les nouveaux livres de Amos seront ajoutés à cette étagère quand ils seront prêts.",
+    "heroSlidesLabel": "Choisir une photographie"
   },
   "order": {
     "eyebrow": "Commandez votre exemplaire",
@@ -265,7 +266,7 @@
     "altAcacia": "Un acacia en silhouette devant un coucher de soleil orange vif",
     "altAuthor": "Amos Kenja souriant en costume bleu tenant Hold the Little Hands au lancement du livre",
     "altMauNarok": "Une route rurale entre des champs verts et dorés à Mau Narok, au Kenya",
-    "altCoverArt": "Un père tenant la main de sa fille lors d'une promenade au coucher du soleil"
+    "altCoverArt": "Couverture du livre Hold the Little Hands par Amos Kenja"
   },
   "books": {
     "eyebrow": "L étagère",

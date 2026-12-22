@@ -11,7 +11,7 @@ import {
   pageMetadata,
 } from "@/lib/seo";
 import { BookCard } from "@/components/BookCard";
-import { BookMockup } from "@/components/BookMockup";
+import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { OrderSection } from "@/components/OrderSection";
 import { InquirySection } from "@/components/InquirySection";
 import { LaunchGallery } from "@/components/LaunchGallery";
@@ -155,16 +155,8 @@ export default async function HomePage({
           </Reveal>
 
           <Reveal>
-            <div className="mx-auto w-full max-w-[290px] sm:max-w-[320px]">
-              <Link href={`/books/${featuredBook.slug}`} aria-label={featuredBook.title}>
-                <BookMockup
-                  locale={locale}
-                  slug={featuredBook.slug}
-                  title={featuredBook.title}
-                  subtitle={featuredBook.subtitle}
-                  authorName={featuredBook.authorName}
-                />
-              </Link>
+            <div className="mx-auto w-full max-w-[300px] sm:max-w-[340px]">
+              <HeroSlideshow />
             </div>
           </Reveal>
         </div>
@@ -258,13 +250,13 @@ export default async function HomePage({
 
           <div className="mt-[50px] grid items-start gap-10 lg:grid-cols-2">
             <Reveal>
-              <div className="relative aspect-[4/3] w-full overflow-hidden lg:aspect-[4/5] xl:aspect-[4/3]">
+              <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <Image
                   src="/images/author-portrait.jpg"
                   alt={tAuthor("imageAlt")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 540px"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
             </Reveal>

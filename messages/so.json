@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Ku weydii WhatsApp",
     "note": "Dalabyada buugaagta jilicsan oo ay la jiraan gaarsiinta Nairobi, rarinta gobollada ama qaadashada. Dalabyada tirada badan ee kaniisadaha iyo dugsiyada waa la soo dhaweynayaa.",
     "imageAltLandscape": "Qorraxdu waxay ka dhacaysaa gadaasha geed akasiya ah oo ku yaal savanna Kenya",
-    "imageAltCoverArt": "Aabbe oo gacanta gabadhiisa ku haya isaga oo socda qorrax dhaca"
+    "imageAltCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "book": {
     "eyebrow": "Ku saabsan buugga",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
     "heroCtaBooks": "Explore his books",
     "heroCtaAbout": "Meet the author",
-    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready.",
+    "heroSlidesLabel": "Choose a photograph"
   },
   "order": {
     "eyebrow": "Dalbo nuqulkaaga",
@@ -265,7 +266,7 @@
     "altAcacia": "Geed akasiya ah oo madow ah oo ka horreeya qorrax dhaca casaanka ah",
     "altAuthor": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "altMauNarok": "Jid miyi oo u dhexeeya beeraha cagaarka ah iyo kuwa dahabiga ah ee Mau Narok, Kenya",
-    "altCoverArt": "Aabbe oo gacanta gabadhiisa ku haya isaga oo socda qorrax dhaca"
+    "altCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "books": {
     "eyebrow": "The bookshelf",
