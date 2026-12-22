@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Uliza kwa WhatsApp",
     "note": "Maagizo ya vitabu vya karatasi kwa uwasilishaji wa Nairobi, usafirishaji wa mikoani au kuchukua mwenyewe. Maagizo ya wingi kwa makanisa na shule yanakaribishwa.",
     "imageAltLandscape": "Jua likitua nyuma ya mti wa mgunga katika savanna ya Kenya",
-    "imageAltCoverArt": "Baba akimshikilia binti yake mkono wakati wanatembea jioni"
+    "imageAltCoverArt": "Jalada la kitabu Hold the Little Hands na Amos Kenja"
   },
   "book": {
     "eyebrow": "Kuhusu kitabu",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja anaandika kwa wazazi, familia, shule na makanisa. Ni baba wa watoto watatu, mchungaji wa shule na mhudumu wa vijana kanisani. Anashiriki masomo ya kweli kuhusu kulea watoto kwa imani katika kila msimu mgumu wa maisha.",
     "heroCtaBooks": "Chunguza vitabu vyake",
     "heroCtaAbout": "Kutana na mwandishi",
-    "heroNote": "Anza na Hold the Little Hands, kitabu cha kwanza kilichowasilishwa hapa. Vitabu vipya vya Amos vitaongezwa kwenye rafu hii vitakapokuwa tayari."
+    "heroNote": "Anza na Hold the Little Hands, kitabu cha kwanza kilichowasilishwa hapa. Vitabu vipya vya Amos vitaongezwa kwenye rafu hii vitakapokuwa tayari.",
+    "heroSlidesLabel": "Chagua picha"
   },
   "order": {
     "eyebrow": "Agiza nakala yako",
@@ -265,7 +266,7 @@
     "altAcacia": "Mti wa mgunga ukiwa na kivuli dhidi ya machweo ya machungwa angavu",
     "altAuthor": "Amos Kenja akitabasamu akiwa amevaa suti ya bluu huku akishikilia Hold the Little Hands wakati wa uzinduzi wa kitabu",
     "altMauNarok": "Barabara vijijini kati ya mashamba ya kijani na dhahabu huko Mau Narok, Kenya",
-    "altCoverArt": "Baba akimshikilia binti yake mkono wakati wanatembea jioni"
+    "altCoverArt": "Jalada la kitabu Hold the Little Hands na Amos Kenja"
   },
   "books": {
     "eyebrow": "Rafu ya vitabu",

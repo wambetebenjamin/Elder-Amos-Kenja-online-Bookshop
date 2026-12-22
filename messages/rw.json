@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Baza kuri WhatsApp",
     "note": "Amabwiriza y'igitabo cya papye hamwe n'iherezo rya Nairobi, kohereza mu ntara cyangwa gufata ku giti cyawe. Amabwiriza y'umugende wele amatorero n'amashuri arakirwa.",
     "imageAltLandscape": "Izuba ririmo kurenga inyuma y'umuti wa akasiya muri savana ya Kenya",
-    "imageAltCoverArt": "Umubyeyi afate ukuboko kw'umukobwa we mu gihe bazenguruka ku mugoroba"
+    "imageAltCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "book": {
     "eyebrow": "Ibyerekeye igitabo",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
     "heroCtaBooks": "Reba ibitabo bye",
     "heroCtaAbout": "Menya umwanditsi",
-    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready.",
+    "heroSlidesLabel": "Choose a photograph"
   },
   "order": {
     "eyebrow": "Tangiza kopi yawe",
@@ -265,7 +266,7 @@
     "altAcacia": "Umuti wa akasiya urabagiriye imbere y'izuba ry'umuhondo ry'umutekano",
     "altAuthor": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "altMauNarok": "Umuhanda wo mu cyaro hagati y'umurima w'icyatsi na zahabu muri Mau Narok, Kenya",
-    "altCoverArt": "Umubyeyi afate ukuboko kw'umukobwa we mu gihe bazenguruka ku mugoroba"
+    "altCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "books": {
     "eyebrow": "Agaciro k ibitabo",

@@ -10,7 +10,8 @@ Files are stored in `public/images/` and optimized copies for social sharing liv
 | File | Where it is used | Alt text (English master) | Photographer | Pexels page |
 | --- | --- | --- | --- | --- |
 | `savanna-sunset-kenya.jpg` | Home hero landscape, OG home image | Sun setting behind an acacia tree on the Kenyan savanna | Njamba Nene | https://www.pexels.com/photo/scenic-sunset-over-african-savanna-kenya-39740998/ |
-| `father-daughter-sunset.jpg` | Book cover artwork in the CSS book mockup, OG book image | A father holding his daughter's hand while walking at sunset | Maximus Mazar | https://www.pexels.com/photo/yellow-sky-over-father-walking-with-daughter-at-sunset-20060044/ |
+| `father-daughter-sunset.jpg` | Retained in the project library | A father holding his daughter's hand while walking at sunset | Maximus Mazar | https://www.pexels.com/photo/yellow-sky-over-father-walking-with-daughter-at-sunset-20060044/ |
+| `book-cover.jpg` | Real Hold the Little Hands cover on the bookshelf card, book page and hero slideshow. Cropped from the cover image supplied by Amos Kenja on 22 December 2026 with the phone screenshot bars removed | Hold the Little Hands book cover by Amos Kenja | Supplied by Amos Kenja | Supplied cover image uploaded 22 December 2026 |
 | `wilderness-dirt-road.jpg` | Home closing strip, resources page, OG order image | A red dirt road stretching through dry savanna land | Listed on the Pexels photo page | https://www.pexels.com/photo/landscape-photography-of-a-dirt-road-5852344/ |
 | `woman-carrying-water.jpg` | Retained in the project library | A woman carrying a yellow water container at a rural Kenyan home | Listed on the Pexels photo page | https://www.pexels.com/photo/rural-life-woman-carrying-water-in-african-village-30441483/ |
 | `acacia-sunrise.jpg` | About page closing strip | An acacia tree silhouetted against a bright orange sunset | Sam Kim | https://www.pexels.com/photo/a-silhouette-of-a-tree-during-the-golden-hour-11811982/ |
@@ -22,7 +23,7 @@ Derived social images (crops of the same photographs, no new imagery):
 | File | Source |
 | --- | --- |
 | `public/og/home.jpg` | Copy of `savanna-sunset-kenya.jpg` |
-| `public/og/book.jpg` | Copy of `father-daughter-sunset.jpg` |
+| `public/og/book.jpg` | Full `book-cover.jpg` centred on black with nothing cropped away |
 | `public/og/order.jpg` | Copy of `wilderness-dirt-road.jpg` |
 
 Book launch photographs supplied by Amos Kenja (cropped from phone screenshots by removing the
@@ -40,6 +41,7 @@ gallery bars and icons, then cropped to the subjects and optimised for the web):
 ## Author portrait note
 
 `author-portrait.jpg` is now a real cropped photograph of Amos Kenja from the book launch on
-20 December 2026, supplied through the launch photographs zip. The book cover mockup remains a
-CSS mockup built with the site fonts and the `father-daughter-sunset.jpg` photograph above. It
-is not a photograph of the printed book.
+20 December 2026, supplied through the launch photographs zip. The crop keeps clear space above
+his head and the page frames anchor to the top of the photograph, so his face is never cut off.
+The featured book now uses the real supplied cover in `book-cover.jpg`. The CSS text cover still
+appears only as the fallback for future books that have no cover image yet.

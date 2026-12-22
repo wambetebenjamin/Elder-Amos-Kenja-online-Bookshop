@@ -112,14 +112,14 @@ export default async function AboutPage({
 
           <div className="mt-12 grid items-start gap-10 lg:grid-cols-2">
             <Reveal>
-              <div className="relative aspect-[4/3] w-full overflow-hidden lg:aspect-[4/5] xl:aspect-[4/3]">
+              <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <Image
                   src="/images/author-portrait.jpg"
                   alt={timg("altAuthor")}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 540px"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
             </Reveal>

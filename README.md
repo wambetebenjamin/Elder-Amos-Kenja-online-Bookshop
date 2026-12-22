@@ -49,7 +49,8 @@ npm audit --audit-level=high
 
 ## Pages
 
-- `/` Author first homepage: orange template hero about Amos Kenja, role cards, the bookshelf,
+- `/` Author first homepage: orange template hero about Amos Kenja with slowly crossfading launch
+  photographs of the author and the real book cover, role cards, the bookshelf,
   featured book quote band, full author section, featured book order form, contact and FAQ.
 - `/books` All books by Amos Kenja from the catalogue described below.
 - `/books/<slug>` One page per book with cover, description, price, ISBN, formats, order form
@@ -288,7 +289,8 @@ referrer policy, HSTS and a restrictive permissions policy).
 - [ ] Supply Daraja production credentials and the public callback URL
 - [ ] Connect `BOOKS_SHEET_CSV_URL` and confirm the bookshelf shows the sheet rows
 - [ ] Set `EBOOK_DOWNLOAD_SECRET` and the private ebook file address, then test a paid download
-- [x] Real author portrait supplied and cropped from the 20 December 2026 launch photographs into `public/images/author-portrait.jpg`
+- [x] Real author portrait supplied and cropped from the 20 December 2026 launch photographs into `public/images/author-portrait.jpg`, with headroom kept above the face
+- [x] Real Hold the Little Hands cover supplied, cropped from the phone screenshot into `public/images/book-cover.jpg` and used on the bookshelf, book page and hero slideshow
 - [ ] Add the ISBN when assigned (sheet `isbn` column or `NEXT_PUBLIC_BOOK_ISBN`)
 - [ ] Add reCAPTCHA v3 and v2 keys
 - [ ] Supply a sample chapter excerpt for `/resources` when ready (page currently shows a

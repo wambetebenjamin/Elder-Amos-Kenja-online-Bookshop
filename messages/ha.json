@@ -38,7 +38,7 @@
     "ctaWhatsApp": "Tambaya a WhatsApp",
     "note": "Odar littattafai masu laushi tare da isarwar Nairobi, jigilar ƙauye ko ɗauka kai tsaye. Ana maraba da odar jama'a don cocuna da makarantu.",
     "imageAltLandscape": "Rana tana faɗuwa a bayan itacen akasiya a filin Kenya",
-    "imageAltCoverArt": "Uba riƙe hannun diyarsa yayin da suke yawo a lokacin faɗuwar rana"
+    "imageAltCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "book": {
     "eyebrow": "Game da littafin",
@@ -74,7 +74,8 @@
     "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
     "heroCtaBooks": "Explore his books",
     "heroCtaAbout": "Meet the author",
-    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready.",
+    "heroSlidesLabel": "Choose a photograph"
   },
   "order": {
     "eyebrow": "Yi oda na kwafin ka",
@@ -265,7 +266,7 @@
     "altAcacia": "Itacen akasiya da ke bayyana a kan faɗuwar rana mai haske",
     "altAuthor": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "altMauNarok": "Hanyar ƙauye tsakanin filayen kore da na zinare a Mau Narok, Kenya",
-    "altCoverArt": "Uba riƙe hannun diyarsa yayin da suke yawo a lokacin faɗuwar rana"
+    "altCoverArt": "Hold the Little Hands book cover by Amos Kenja"
   },
   "books": {
     "eyebrow": "The bookshelf",
