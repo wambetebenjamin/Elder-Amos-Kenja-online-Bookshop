@@ -179,21 +179,26 @@ export function OrderSection() {
   return (
     <Reveal>
       <div className="card-soft overflow-hidden">
-        <div className="border-b border-line bg-bg-alt px-5 py-6 sm:px-8">
+        <div className="border-b border-line px-5 py-10 text-center sm:px-8">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h2 className="mt-2 font-serif text-3xl font-black text-primary">
+          <h2 className="mt-2 font-serif text-3xl font-bold text-primary sm:text-[2rem]">
             {t("heading")}
           </h2>
-          <p className="mt-2 max-w-2xl text-base text-ink-soft">
+          <span className="section-dot" aria-hidden="true" />
+          <p className="mx-auto max-w-2xl leading-relaxed text-ink-soft">
             {t("subtitle")}
           </p>
-          <p className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-bold text-primary shadow-sm">
-            {t("priceLabel")}: {formatPrice(BOOK_PRICE_KES)}
-            <span aria-hidden="true" className="text-accent-deep">
-              ·
-            </span>
-            {t("totalLabel")}: {formatTotal(quantity)}
-          </p>
+          <div className="mt-5">
+            <p className="text-sm font-bold tracking-[0.15em] text-ink-soft uppercase">
+              {t("priceLabel")}
+            </p>
+            <p className="font-serif text-5xl font-bold text-primary">
+              {formatPrice(BOOK_PRICE_KES)}
+            </p>
+            <p className="mt-1 font-bold text-accent-deep">
+              {t("totalLabel")}: {formatTotal(quantity)}
+            </p>
+          </div>
         </div>
 
         <div className="grid lg:grid-cols-5">
@@ -340,7 +345,7 @@ export function OrderSection() {
             )}
           </form>
 
-          <div className="border-t border-line bg-bg px-5 py-6 sm:px-8 lg:col-span-2 lg:border-t-0 lg:border-l">
+          <div className="border-t border-line bg-bg-alt px-5 py-6 sm:px-8 lg:col-span-2 lg:border-t-0 lg:border-l">
             <h3 className="font-serif text-xl font-bold text-primary">
               {t("manualTitle")}
             </h3>
@@ -354,7 +359,7 @@ export function OrderSection() {
                   {t("paybillLabel")}
                 </p>
                 <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xl font-black tracking-wide text-primary">
+                  <span className="text-xl font-bold tracking-wide text-primary">
                     {MPESA_PAYBILL}
                   </span>
                   <CopyButton
@@ -370,7 +375,7 @@ export function OrderSection() {
                   {t("tillLabel")}
                 </p>
                 <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xl font-black tracking-wide text-primary">
+                  <span className="text-xl font-bold tracking-wide text-primary">
                     {MPESA_TILL}
                   </span>
                   <CopyButton

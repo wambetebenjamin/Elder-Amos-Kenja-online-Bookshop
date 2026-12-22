@@ -40,15 +40,15 @@ export default async function OrderPage({
         }}
       />
 
-      <section className="bg-white">
-        <div className="container-site py-14 lg:py-20">
+      <section className="bg-bg-alt">
+        <div className="container-site py-20 lg:py-24">
           <h1 className="sr-only">{tm("orderTitle")}</h1>
           <OrderSection />
         </div>
       </section>
 
-      <section className="bg-bg-alt">
-        <div className="container-site py-14 lg:py-20">
+      <section className="bg-white">
+        <div className="container-site py-20 lg:py-24">
           <InquirySection locale={locale} />
         </div>
       </section>

@@ -1,28 +1,38 @@
-@import "@fontsource-variable/inter/index.css";
-@import "@fontsource/merriweather/400.css";
-@import "@fontsource/merriweather/700.css";
-@import "@fontsource/merriweather/900.css";
-@import "@fontsource/merriweather/400-italic.css";
-@import "@fontsource/merriweather/700-italic.css";
-@import "@fontsource/merriweather/900-italic.css";
+@import "@fontsource/open-sans/300.css";
+@import "@fontsource/open-sans/400.css";
+@import "@fontsource/open-sans/400-italic.css";
+@import "@fontsource/open-sans/600.css";
+@import "@fontsource/open-sans/700.css";
+@import "@fontsource/open-sans/800.css";
+@import "@fontsource/lato/400.css";
+@import "@fontsource/lato/700.css";
+@import "@fontsource/lato/900.css";
+@import "@fontsource/lato/700-italic.css";
 @import "tailwindcss";
 
+/*
+ * Design tokens mapped from the Kindle template (kindle-master.zip)
+ * onto the Hold the Little Hands brand palette.
+ * Template roles: hero band and headings, white sections, #f8f8f8 alt
+ * sections, accent #ff871c replaced by brand amber, Lato headings,
+ * Open Sans body. No tokens outside this variable system.
+ */
 @theme {
   --color-primary: #0f1d3a;
   --color-primary-deep: #0a152c;
   --color-accent: #e5a93b;
-  --color-accent-deep: #c98a1f;
+  --color-accent-deep: #b97e14;
   --color-bg: #fdf8f0;
-  --color-bg-alt: #ebf4fc;
+  --color-bg-alt: #f8f8f8;
   --color-cta-alt: #43b02a;
   --color-cta-alt-deep: #358c20;
-  --color-ink: #22304d;
+  --color-ink: #1c1b1b;
   --color-ink-soft: #55617a;
-  --color-line: #e7dcc8;
-  --color-card: #fffdf8;
+  --color-line: #e3ddd2;
+  --color-card: #ffffff;
 
-  --font-serif: "Merriweather", "Georgia", "Times New Roman", serif;
-  --font-sans: "Inter Variable", "Inter", ui-sans-system, system-ui, -apple-system,
+  --font-serif: "Lato", "Open Sans", ui-sans-system, system-ui, sans-serif;
+  --font-sans: "Open Sans", ui-sans-system, system-ui, -apple-system,
     "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -34,6 +44,9 @@
 
   body {
     @apply bg-bg font-sans text-ink antialiased;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
     overflow-x: hidden;
   }
 
@@ -58,47 +71,100 @@
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
+  /* Kindle template: centered heading area with 100x3 accent dot bar. */
+  .section-heading {
+    @apply mx-auto max-w-2xl px-2 text-center;
+  }
+
+  .section-heading h2,
+  .section-heading h1 {
+    @apply font-serif text-3xl font-bold text-primary sm:text-[2rem];
+    line-height: 1.13;
+  }
+
+  .section-dot {
+    display: inline-block;
+    width: 100px;
+    height: 3px;
+    border-radius: 0;
+    background-color: var(--color-accent);
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+
+  .section-dot-left {
+    display: block;
+  }
+
   .eyebrow {
     @apply text-xs font-bold tracking-[0.22em] uppercase text-accent-deep;
   }
 
+  /* Kindle template buttons: pill radius, uppercase, wide tracking. */
   .btn-primary {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      bg-primary px-6 py-3 text-sm font-bold text-white shadow-sm
-      transition-colors duration-200 hover:bg-primary-deep sm:text-base;
+      bg-accent px-6 py-3 text-[13px] font-bold tracking-[0.15em] text-white
+      uppercase shadow-sm transition-colors duration-200 hover:bg-primary
+      sm:text-sm;
   }
 
   .btn-accent {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      bg-accent px-6 py-3 text-sm font-bold text-primary shadow-sm
-      transition-colors duration-200 hover:bg-accent-deep hover:text-white sm:text-base;
+      bg-white px-6 py-3 text-sm font-bold tracking-[0.05em] text-primary
+      shadow-sm transition-colors duration-200 hover:bg-bg sm:text-base;
   }
 
   .btn-outline {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
-      border-2 border-primary/70 bg-transparent px-6 py-3 text-sm font-bold
-      text-primary transition-colors duration-200 hover:border-primary
-      hover:bg-primary hover:text-white sm:text-base;
+      border border-primary bg-transparent px-6 py-3 text-[13px] font-bold
+      tracking-[0.15em] text-primary uppercase transition-colors duration-200
+      hover:bg-primary hover:text-white sm:text-sm;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      border border-white bg-transparent px-6 py-3 text-sm font-semibold
+      text-white transition-colors duration-200 hover:bg-white
+      hover:text-primary;
   }
 
   .btn-mpesa {
     @apply inline-flex min-h-12 w-full items-center justify-center gap-2
-      rounded-full bg-cta-alt px-6 py-3 text-base font-bold text-white
-      shadow-sm transition-colors duration-200 hover:bg-cta-alt-deep
-      disabled:cursor-not-allowed disabled:opacity-60;
+      rounded-full bg-cta-alt px-6 py-3 text-sm font-bold tracking-[0.12em]
+      text-white uppercase shadow-sm transition-colors duration-200
+      hover:bg-cta-alt-deep disabled:cursor-not-allowed disabled:opacity-60
+      sm:text-base;
   }
 
   .field-label {
     @apply mb-1.5 block text-sm font-semibold text-primary;
   }
 
+  /* Kindle template contact inputs: 20px radius, 45px height. */
   .field-input {
-    @apply min-h-11 w-full rounded-xl border border-line bg-white px-4 py-2.5
-      text-base text-ink placeholder:text-ink-soft/70;
+    @apply min-h-12 w-full rounded-[20px] border border-[#cccccc] bg-transparent
+      px-5 py-2.5 text-base text-ink placeholder:text-ink-soft/70;
+  }
+
+  .field-input:focus {
+    border-color: var(--color-accent);
+    background-color: #ffffff;
   }
 
   .card-soft {
-    @apply rounded-3xl border border-line bg-card shadow-sm;
+    @apply border border-line bg-card;
+  }
+
+  /* Kindle template overview and pricing cards: flat white, sharp corners. */
+  .card-template {
+    @apply border border-line bg-white text-center;
+  }
+
+  .icon-box {
+    @apply inline-block border border-accent px-3 py-1.5 text-accent-deep;
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 30px;
   }
 }
 
@@ -144,7 +210,7 @@
   }
 }
 
-/* Book cover spine depth. Solid shadow only, no decorative gradients. */
+/* Book cover depth. Solid shadow only. */
 .book-shadow {
   box-shadow:
     0 1px 2px rgb(15 29 58 / 0.18),

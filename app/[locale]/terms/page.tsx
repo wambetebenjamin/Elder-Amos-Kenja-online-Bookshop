@@ -44,9 +44,10 @@ export default async function TermsPage({
       <section className="bg-white">
         <div className="container-site max-w-3xl py-14 lg:py-20">
           <Reveal>
-            <h1 className="font-serif text-4xl font-black text-primary">
+            <h1 className="font-serif text-4xl font-bold text-primary">
               {t("title")}
             </h1>
+            <span className="section-dot section-dot-left" aria-hidden="true" />
             <p className="mt-3 font-semibold text-ink-soft">{t("updated")}</p>
           </Reveal>
           <div className="mt-10 space-y-8">
