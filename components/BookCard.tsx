@@ -15,7 +15,7 @@ export async function BookCard({ book, locale }: BookCardProps) {
 
   return (
     <Reveal>
-      <article className="flex h-full flex-col bg-white text-center text-[#555555] shadow-sm">
+      <article className="flex h-full flex-col bg-white text-center text-[#555555] shadow-sm transition-transform duration-500 hover:-translate-y-1 motion-reduce:transform-none motion-reduce:transition-none">
         <div className="border-b border-[#eeeeee] px-5 pt-7 pb-4">
           <h3 className="font-serif text-[22px] leading-snug font-bold text-primary">
             {book.title}

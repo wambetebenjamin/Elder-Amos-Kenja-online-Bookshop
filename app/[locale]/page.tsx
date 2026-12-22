@@ -122,52 +122,56 @@ export default async function HomePage({
         }}
       />
 
-      {/* Full bleed hero: the supplied poster artwork covers the entire hero background. */}
+      {/* Full bleed hero: wide poster artwork covers the entire hero background. */}
       <section className="relative overflow-hidden bg-[#ededed]">
         <Image
-          src="/images/hero-poster.jpg"
+          src="/images/hero-background.jpg"
           alt={tAuthor("heroPosterAlt")}
           fill
           priority
           sizes="100vw"
-          className="object-contain object-[50%_36%] sm:object-cover sm:object-[48%_10%] lg:object-[50%_8%]"
+          className="hero-kenburns object-cover object-[72%_50%] sm:object-[64%_50%] lg:object-[50%_50%]"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 to-black/5"
+          className={`absolute inset-0 ${
+            locale === "ar"
+              ? "bg-gradient-to-l from-black/70 via-black/40 to-transparent"
+              : "bg-gradient-to-r from-black/70 via-black/40 to-transparent"
+          }`}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"
+          className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"
           aria-hidden="true"
         />
-        <div className="container-site relative flex min-h-[620px] items-end pt-36 pb-16 lg:min-h-[700px] lg:pb-24">
-          <Reveal>
-            <div className="max-w-2xl">
-              <p className="text-xs font-bold tracking-[0.22em] text-[#f8f8f8] uppercase">
-                {tAuthor("heroEyebrow")}
-              </p>
-              <h1 className="mt-3 font-serif text-5xl leading-tight font-bold text-white">
-                {tAuthor("heroTitle")}
-              </h1>
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-white">
-                {tAuthor("heroText")}
-              </p>
-              <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
-                <a href="#books" className="btn-hero">
-                  {tAuthor("heroCtaBooks")}
-                </a>
-                <a
-                  href={whatsappLink()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-outline-light"
-                >
-                  WhatsApp
-                </a>
-              </div>
-              <span className="mt-2.5 block text-sm text-[#f8f8f8]">{tAuthor("heroNote")}</span>
+        <div className="container-site relative flex min-h-[640px] items-center pt-32 pb-24 lg:min-h-[720px]">
+          <div className="max-w-2xl">
+            <p className="animate-rise text-xs font-bold tracking-[0.22em] text-[#f8f8f8] uppercase">
+              {tAuthor("heroEyebrow")}
+            </p>
+            <h1 className="animate-rise animate-rise-delay-1 mt-3 font-serif text-5xl leading-tight font-bold text-white">
+              {tAuthor("heroTitle")}
+            </h1>
+            <p className="animate-rise animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed text-white">
+              {tAuthor("heroText")}
+            </p>
+            <div className="animate-rise animate-rise-delay-3 mt-5 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
+              <a href="#books" className="btn-hero">
+                {tAuthor("heroCtaBooks")}
+              </a>
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-outline-light"
+              >
+                WhatsApp
+              </a>
             </div>
-          </Reveal>
+            <span className="animate-rise animate-rise-delay-4 mt-2.5 block text-sm text-[#f8f8f8]">
+              {tAuthor("heroNote")}
+            </span>
+          </div>
         </div>
       </section>
 
@@ -175,8 +179,8 @@ export default async function HomePage({
       <section className="bg-white">
         <div className="container-site pt-[70px] pb-[50px]">
           <div className="grid grid-cols-2 gap-x-4 gap-y-10 lg:grid-cols-4">
-            {roles.map((role) => (
-              <Reveal key={role.label}>
+            {roles.map((role, index) => (
+              <Reveal key={role.label} delay={index * 90}>
                 <div className="mx-auto w-full max-w-[220px] border border-line px-3 pb-5 text-center">
                   <span className="-mt-7 inline-block bg-white px-3 text-accent">
                     <role.Icon />

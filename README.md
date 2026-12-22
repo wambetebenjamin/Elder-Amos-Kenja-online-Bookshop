@@ -292,6 +292,8 @@ referrer policy, HSTS and a restrictive permissions policy).
 - [x] Real author portrait supplied and cropped from the 20 December 2026 launch photographs into `public/images/author-portrait.jpg`, with headroom kept above the face
 - [x] Real Hold the Little Hands cover supplied, cropped from the phone screenshot into `public/images/book-cover.jpg` and used on the bookshelf, book page and hero slideshow
 - [x] Supplied poster artwork cropped into `public/images/hero-poster.jpg` without launch dates and used as the full bleed homepage hero background
+- [x] Wide `public/images/hero-background.jpg` composed from the poster artwork so the hero background is positioned with clean heading space on the left
+- [x] Calm page transitions, staggered hero entrance, smoother scroll reveals and button hover movement, all disabled for reduced motion preferences
 - [ ] Add the ISBN when assigned (sheet `isbn` column or `NEXT_PUBLIC_BOOK_ISBN`)
 - [ ] Add reCAPTCHA v3 and v2 keys
 - [ ] Supply a sample chapter excerpt for `/resources` when ready (page currently shows a
