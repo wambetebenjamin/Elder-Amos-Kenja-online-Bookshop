@@ -63,7 +63,7 @@
     "heading": "Menya Amos Kenja",
     "bio1": "Amos Kenja ni umubyeyi wo muri Kenya ufite abana batatu, umushumba w'ishuri, ukora mu muryango wa urubyiruko rw'itorero n'uhagarariye ababyeyi mu ishuri ebyiri za Cluster 1 muri Kenya.",
     "bio2": "Iyandika rye rivugwa n'uburambe bwawe bwa nyabyo mu buzima bw'umuryango n'iterambere ry'umwuka ry'urubyiruko. Ayandika nk'umubyeyi hagati y'ababyeyi, n'ukuri n'urukundo, asiga umwanya w'ibibazo, isengesho no gukura.",
-    "imageAlt": "Ishusho y'umugabo wo muri Kenya aseka neza",
+    "imageAlt": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "roleFather": "Umubyeyi w'abana batatu",
     "roleChaplain": "Umushumba w'ishuri",
     "roleYouth": "Ukora mu muryango wa urubyiruko rw'itorero",
@@ -263,7 +263,7 @@
     "altWildernessRoad": "Inzira itukura y'ubutaka iyambukiranya ubutayu bw'umvuno",
     "altWomanWater": "Umugore utwaye igikombe cy'amazi cy'umuhondo mu rugo rwo mu cyaro Kenya",
     "altAcacia": "Umuti wa akasiya urabagiriye imbere y'izuba ry'umuhondo ry'umutekano",
-    "altAuthor": "Ishusho y'umugabo wo muri Kenya aseka neza",
+    "altAuthor": "Amos Kenja smiling in a blue suit while holding Hold the Little Hands at the book launch",
     "altMauNarok": "Umuhanda wo mu cyaro hagati y'umurima w'icyatsi na zahabu muri Mau Narok, Kenya",
     "altCoverArt": "Umubyeyi afate ukuboko kw'umukobwa we mu gihe bazenguruka ku mugoroba"
   },
@@ -312,5 +312,22 @@
     "notConfigured": "Ebook download is being connected. Please message Amos on WhatsApp after payment and the ebook file will be sent to you safely.",
     "error": "We could not check that payment just now. Please try again or message Amos on WhatsApp.",
     "expiresNote": "Keep this link private. It stops working after sixty minutes."
+  },
+  "launch": {
+    "eyebrow": "Book launch",
+    "heading": "Launch day highlights",
+    "intro": "Moments from the launch of Hold the Little Hands on 20 December 2026, shared with gratitude to everyone who came.",
+    "caption1": "Prayer and thanksgiving during the launch",
+    "caption2": "Amos Kenja at the launch table with early copies",
+    "caption3": "Handing a copy of the book to a guest",
+    "caption4": "Presenting the book during the celebration",
+    "caption5": "Sharing the book with guests",
+    "caption6": "Holding the new book together after the launch",
+    "alt1": "Amos Kenja raising a copy of the book in prayer at a podium during the launch",
+    "alt2": "Amos Kenja seated beside a table with copies of Hold the Little Hands and a small flower arrangement",
+    "alt3": "Amos Kenja handing a copy of Hold the Little Hands to a guest in a beige suit",
+    "alt4": "Amos Kenja presenting a copy of Hold the Little Hands to a couple on a red stage",
+    "alt5": "Amos Kenja handing a copy of Hold the Little Hands to two guests",
+    "alt6": "Amos Kenja holding Hold the Little Hands with a guest in front of a large red cross"
   }
 }

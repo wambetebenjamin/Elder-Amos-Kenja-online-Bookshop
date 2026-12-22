@@ -63,7 +63,7 @@
     "heading": "Conheça Amos Kenja",
     "bio1": "Amos Kenja é um pai queniano de três filhos, capelão escolar, ministro de jovens da igreja e representante dos pais em duas escolas Cluster 1 no Quénia.",
     "bio2": "A sua escrita nasce da experiência prática na vida familiar e no desenvolvimento espiritual dos jovens. Escreve como pai entre pais, com honestidade e calor, deixando espaço para perguntas, oração e crescimento.",
-    "imageAlt": "Retrato de um homem queniano a sorrir com calor",
+    "imageAlt": "Amos Kenja sorrindo de fato azul segurando Hold the Little Hands no lançamento do livro",
     "roleFather": "Pai de três filhos",
     "roleChaplain": "Capelão escolar",
     "roleYouth": "Ministro de jovens da igreja",
@@ -263,7 +263,7 @@
     "altWildernessRoad": "Uma estrada de terra vermelha a estender-se pela savana seca",
     "altWomanWater": "Uma mulher a carregar um recipiente amarelo de água num lar rural queniano",
     "altAcacia": "Uma acácia em silhueta contra um pôr do sol laranja vibrante",
-    "altAuthor": "Retrato de um homem queniano a sorrir com calor",
+    "altAuthor": "Amos Kenja sorrindo de fato azul segurando Hold the Little Hands no lançamento do livro",
     "altMauNarok": "Uma estrada rural entre campos verdes e dourados em Mau Narok, Quénia",
     "altCoverArt": "Um pai a segurar a mão da filha enquanto caminham ao pôr do sol"
   },
@@ -312,5 +312,22 @@
     "notConfigured": "A transferência do ebook está a ser ligada. Escreva a Amos no WhatsApp após o pagamento e o ficheiro do ebook será enviado com segurança.",
     "error": "Não conseguimos verificar esse pagamento agora. Tente outra vez ou escreva a Amos no WhatsApp.",
     "expiresNote": "Guarde esta ligação em privado. Ela deixa de funcionar após sessenta minutos."
+  },
+  "launch": {
+    "eyebrow": "Lançamento do livro",
+    "heading": "Momentos do dia do lançamento",
+    "intro": "Momentos do lançamento de Hold the Little Hands a 20 de dezembro de 2026, partilhados com gratidão para com todos os que vieram.",
+    "caption1": "Oração e gratidão durante o lançamento",
+    "caption2": "Amos Kenja na mesa do lançamento com as primeiras cópias",
+    "caption3": "Entregando uma cópia do livro a um convidado",
+    "caption4": "Apresentando o livro durante a celebração",
+    "caption5": "Partilhando o livro com os convidados",
+    "caption6": "Segurando o livro novo junto a um convidado depois do lançamento",
+    "alt1": "Amos Kenja levantando uma cópia do livro em oração num púlpito durante o lançamento",
+    "alt2": "Amos Kenja sentado junto a uma mesa com cópias de Hold the Little Hands e um pequeno arranjo floral",
+    "alt3": "Amos Kenja entregando uma cópia de Hold the Little Hands a um convidado de fato bege",
+    "alt4": "Amos Kenja apresentando uma cópia de Hold the Little Hands a um casal num palco vermelho",
+    "alt5": "Amos Kenja entregando uma cópia de Hold the Little Hands a dois convidados",
+    "alt6": "Amos Kenja segurando Hold the Little Hands com um convidado em frente a uma grande cruz vermelha"
   }
 }

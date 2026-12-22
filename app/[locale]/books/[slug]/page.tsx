@@ -101,6 +101,7 @@ export default async function BookDetailPage({ params }: PageProps) {
   const tn = await getTranslations({ locale, namespace: "nav" });
   const tBook = await getTranslations({ locale, namespace: "book" });
   const tImages = await getTranslations({ locale, namespace: "images" });
+  const tLaunch = await getTranslations({ locale, namespace: "launch" });
 
   const isFeaturedSeed = book.slug === FEATURED_BOOK_SLUG;
   const descriptionLocal = isFeaturedSeed
@@ -255,17 +256,17 @@ export default async function BookDetailPage({ params }: PageProps) {
             </div>
             <Reveal>
               <figure className="mx-auto mt-14 max-w-2xl">
-                <div className="relative aspect-[16/10] overflow-hidden">
+                <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
-                    src="/images/woman-carrying-water.jpg"
-                    alt={tBook("imageAlt")}
+                    src="/images/launch/launch-06-book-in-hand.jpg"
+                    alt={tLaunch("alt6")}
                     fill
                     sizes="(max-width: 1024px) 100vw, 672px"
                     className="object-cover"
                   />
                 </div>
                 <figcaption className="mt-3 text-center text-sm text-ink-soft italic">
-                  {tBook("imageCaption")}
+                  {tLaunch("caption6")}. {tLaunch("intro")}
                 </figcaption>
               </figure>
             </Reveal>

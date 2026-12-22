@@ -63,7 +63,7 @@
     "heading": "Conoce a Amos Kenja",
     "bio1": "Amos Kenja es un padre keniano de tres hijos, capellán escolar, ministro de jóvenes de la iglesia y representante de padres en dos escuelas Cluster 1 en Kenia.",
     "bio2": "Su escritura nace de la experiencia práctica en la vida familiar y el desarrollo espiritual de los jóvenes. Escribe como un padre entre padres, con honestidad y calidez, dejando espacio para las preguntas, la oración y el crecimiento.",
-    "imageAlt": "Retrato de un hombre keniano sonriendo con calidez",
+    "imageAlt": "Amos Kenja sonriendo con traje azul sosteniendo Hold the Little Hands en el lanzamiento del libro",
     "roleFather": "Padre de tres hijos",
     "roleChaplain": "Capellán escolar",
     "roleYouth": "Ministro de jóvenes de la iglesia",
@@ -263,7 +263,7 @@
     "altWildernessRoad": "Un camino de tierra roja que se extiende por la sabana seca",
     "altWomanWater": "Una mujer llevando un recipiente amarillo de agua en un hogar rural keniano",
     "altAcacia": "Una acacia en silueta contra una puesta de sol naranja brillante",
-    "altAuthor": "Retrato de un hombre keniano sonriendo con calidez",
+    "altAuthor": "Amos Kenja sonriendo con traje azul sosteniendo Hold the Little Hands en el lanzamiento del libro",
     "altMauNarok": "Una carretera rural entre campos verdes y dorados en Mau Narok, Kenia",
     "altCoverArt": "Un padre sosteniendo la mano de su hija mientras caminan al atardecer"
   },
@@ -312,5 +312,22 @@
     "notConfigured": "La descarga del ebook se está conectando. Escribe a Amos por WhatsApp después del pago y el archivo ebook se te enviará de forma segura.",
     "error": "No pudimos comprobar ese pago ahora mismo. Inténtalo otra vez o escribe a Amos por WhatsApp.",
     "expiresNote": "Guarda este enlace en privado. Deja de funcionar después de sesenta minutos."
+  },
+  "launch": {
+    "eyebrow": "Lanzamiento del libro",
+    "heading": "Momentos del día del lanzamiento",
+    "intro": "Momentos del lanzamiento de Hold the Little Hands el 20 de diciembre de 2026, compartidos con gratitud hacia todos los que vinieron.",
+    "caption1": "Oración y gratitud durante el lanzamiento",
+    "caption2": "Amos Kenja en la mesa del lanzamiento con las primeras copias",
+    "caption3": "Entregando una copia del libro a un invitado",
+    "caption4": "Presentando el libro durante la celebración",
+    "caption5": "Compartiendo el libro con los invitados",
+    "caption6": "Sosteniendo el libro nuevo junto a un invitado después del lanzamiento",
+    "alt1": "Amos Kenja levantando una copia del libro en oración en un atril durante el lanzamiento",
+    "alt2": "Amos Kenja sentado junto a una mesa con copias de Hold the Little Hands y un pequeño arreglo floral",
+    "alt3": "Amos Kenja entregando una copia de Hold the Little Hands a un invitado con traje beige",
+    "alt4": "Amos Kenja presentando una copia de Hold the Little Hands a una pareja en un escenario rojo",
+    "alt5": "Amos Kenja entregando una copia de Hold the Little Hands a dos invitados",
+    "alt6": "Amos Kenja sosteniendo Hold the Little Hands con un invitado frente a una gran cruz roja"
   }
 }

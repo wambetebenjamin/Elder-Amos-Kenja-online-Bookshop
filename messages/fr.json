@@ -63,7 +63,7 @@
     "heading": "Rencontrez Amos Kenja",
     "bio1": "Amos Kenja est un père kenyan de trois enfants, un aumônier d'école, un ministre des jeunes à l'église et un représentant des parents dans deux écoles Cluster 1 au Kenya.",
     "bio2": "Son écriture puise dans une expérience concrète de la vie de famille et du développement spirituel des jeunes. Il écrit comme un parent parmi les parents, avec honnêteté et chaleur, en laissant de la place aux questions, à la prière et à la croissance.",
-    "imageAlt": "Portrait d'un homme kenyan souriant chaleureusement",
+    "imageAlt": "Amos Kenja souriant en costume bleu tenant Hold the Little Hands au lancement du livre",
     "roleFather": "Père de trois enfants",
     "roleChaplain": "Aumônier d'école",
     "roleYouth": "Ministre des jeunes à l'église",
@@ -263,7 +263,7 @@
     "altWildernessRoad": "Une route de terre rouge s'étendant à travers la savane sèche",
     "altWomanWater": "Une femme portant un bidon d'eau jaune dans un foyer rural kenyan",
     "altAcacia": "Un acacia en silhouette devant un coucher de soleil orange vif",
-    "altAuthor": "Portrait d'un homme kenyan souriant chaleureusement",
+    "altAuthor": "Amos Kenja souriant en costume bleu tenant Hold the Little Hands au lancement du livre",
     "altMauNarok": "Une route rurale entre des champs verts et dorés à Mau Narok, au Kenya",
     "altCoverArt": "Un père tenant la main de sa fille lors d'une promenade au coucher du soleil"
   },
@@ -312,5 +312,22 @@
     "notConfigured": "Le téléchargement du ebook est en connexion. Veuillez écrire à Amos sur WhatsApp après le paiement et le fichier ebook vous sera envoyé en sécurité.",
     "error": "Nous ne pouvons pas vérifier ce paiement pour le moment. Veuillez réessayer ou écrire à Amos sur WhatsApp.",
     "expiresNote": "Gardez ce lien en privé. Il cesse de fonctionner après soixante minutes."
+  },
+  "launch": {
+    "eyebrow": "Lancement du livre",
+    "heading": "Moments forts du lancement",
+    "intro": "Moments du lancement de Hold the Little Hands le 20 décembre 2026, partagés avec gratitude envers tous ceux qui sont venus.",
+    "caption1": "Prière et action de grâce pendant le lancement",
+    "caption2": "Amos Kenja à la table du lancement avec les premiers exemplaires",
+    "caption3": "Remise d un exemplaire du livre à un invité",
+    "caption4": "Présentation du livre pendant la célébration",
+    "caption5": "Partage du livre avec les invités",
+    "caption6": "Tenant le nouveau livre ensemble après le lancement",
+    "alt1": "Amos Kenja levant un exemplaire du livre en prière à un pupitre pendant le lancement",
+    "alt2": "Amos Kenja assis près d une table avec des exemplaires de Hold the Little Hands et un petit arrangement floral",
+    "alt3": "Amos Kenja remettant un exemplaire de Hold the Little Hands à un invité en costume beige",
+    "alt4": "Amos Kenja présentant un exemplaire de Hold the Little Hands à un couple sur une scène rouge",
+    "alt5": "Amos Kenja remettant un exemplaire de Hold the Little Hands à deux invités",
+    "alt6": "Amos Kenja tenant Hold the Little Hands avec un invité devant une grande croix rouge"
   }
 }

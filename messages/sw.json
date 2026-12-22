@@ -63,7 +63,7 @@
     "heading": "Mtambue Amos Kenja",
     "bio1": "Amos Kenja ni baba wa Kenya wa watoto watatu, mchungaji wa shule, mtumishi wa vijana wa kanisa na mwakilishi wa wazazi katika shule mbili za Cluster 1 nchini Kenya.",
     "bio2": "Uandishi wake hutoka kwenye uzoefu wa moja kwa moja katika maisha ya familia na maendeleo ya kiroho ya vijana. Anaandika kama mzazi kati ya wazazi, kwa uaminifu na upendo, ukiwa na nafasi ya maswali, maombi na kukua.",
-    "imageAlt": "Picha ya mwanaume wa Kenya akitabasamu kwa upendo",
+    "imageAlt": "Amos Kenja akitabasamu akiwa amevaa suti ya bluu huku akishikilia Hold the Little Hands wakati wa uzinduzi wa kitabu",
     "roleFather": "Baba wa watoto watatu",
     "roleChaplain": "Mchungaji wa shule",
     "roleYouth": "Mtumishi wa vijana wa kanisa",
@@ -263,7 +263,7 @@
     "altWildernessRoad": "Njia nyekundu ya udongo inayonyoosha katika ardhi kavu ya savanna",
     "altWomanWater": "Mwanamke akibeba chombo cha maji cha manjano nyumbani Kenya vijijini",
     "altAcacia": "Mti wa mgunga ukiwa na kivuli dhidi ya machweo ya machungwa angavu",
-    "altAuthor": "Picha ya mwanaume wa Kenya akitabasamu kwa upendo",
+    "altAuthor": "Amos Kenja akitabasamu akiwa amevaa suti ya bluu huku akishikilia Hold the Little Hands wakati wa uzinduzi wa kitabu",
     "altMauNarok": "Barabara vijijini kati ya mashamba ya kijani na dhahabu huko Mau Narok, Kenya",
     "altCoverArt": "Baba akimshikilia binti yake mkono wakati wanatembea jioni"
   },
@@ -312,5 +312,22 @@
     "notConfigured": "Upakuaji wa kitabu pepe unaunganishwa. Tafadhali mtumie Amos ujumbe kwa WhatsApp baada ya kulipa na faili ya kitabu pepe itatumwa kwako kwa usalama.",
     "error": "Tukushindwa kuangalia malipo hayo sasa hivi. Tafadhali jaribu tena au mtumie Amos ujumbe kwa WhatsApp.",
     "expiresNote": "Hifadhi kiungo hiki faragha. Kinaacha kufanya kazi baada ya dakika sitini."
+  },
+  "launch": {
+    "eyebrow": "Uzinduzi wa kitabu",
+    "heading": "Mambo muhimu ya siku ya uzinduzi",
+    "intro": "Picha kutoka uzinduzi wa Hold the Little Hands tarehe 20 Desemba 2026, kwa shukrani kwa kila mtu aliyehudhuria.",
+    "caption1": "Maombi na shukrani wakati wa uzinduzi",
+    "caption2": "Amos Kenja mezani pa uzinduzi na nakala za kwanza",
+    "caption3": "Akikabidhi nakala ya kitabu kwa mgeni",
+    "caption4": "Akiwasilisha kitabu wakati wa sherehe",
+    "caption5": "Akishiriki kitabu na wageni",
+    "caption6": "Akishikilia kitabu kipya pamoja na mgeni baada ya uzinduzi",
+    "alt1": "Amos Kenja akiinua kitabu kwa maombi jukwaani wakati wa uzinduzi",
+    "alt2": "Amos Kenja ameketi karibu na meza yenye nakala za Hold the Little Hands na maua madogo",
+    "alt3": "Amos Kenja akikabidhi nakala ya Hold the Little Hands kwa mgeni aliyevaa suti ya rangi ya beige",
+    "alt4": "Amos Kenja akiwasilisha nakala ya Hold the Little Hands kwa wanandoa jukwaani nyekundu",
+    "alt5": "Amos Kenja akikabidhi nakala ya Hold the Little Hands kwa wageni wawili",
+    "alt6": "Amos Kenja akishikilia Hold the Little Hands pamoja na mgeni mbele ya msalaba mkubwa mwekundu"
   }
 }

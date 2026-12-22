@@ -14,6 +14,7 @@ import { BookCard } from "@/components/BookCard";
 import { BookMockup } from "@/components/BookMockup";
 import { OrderSection } from "@/components/OrderSection";
 import { InquirySection } from "@/components/InquirySection";
+import { LaunchGallery } from "@/components/LaunchGallery";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/Reveal";
@@ -307,6 +308,8 @@ export default async function HomePage({
           </div>
         </div>
       </section>
+
+      <LaunchGallery locale={locale} />
 
       {/* Template pricing section with the featured book order form. */}
       <section id="order" className="scroll-mt-20 bg-bg-alt">
