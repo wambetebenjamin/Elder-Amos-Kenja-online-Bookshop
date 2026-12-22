@@ -122,26 +122,34 @@ export default async function HomePage({
         }}
       />
 
-      {/* Full bleed hero: wide poster artwork covers the entire hero background. */}
-      <section className="relative overflow-hidden bg-[#ededed]">
-        <Image
-          src="/images/hero-background.jpg"
-          alt={tAuthor("heroPosterAlt")}
-          fill
-          priority
-          sizes="100vw"
-          className="hero-kenburns object-cover object-[72%_50%] sm:object-[64%_50%] lg:object-[50%_50%]"
-        />
+      {/* Hero: author and book cutout on the site orange, matching the accent sections below. */}
+      <section className="relative overflow-hidden bg-[linear-gradient(115deg,#ffa245_0%,#ff871c_45%,#f26d00_100%)]">
+        <div
+          className={`absolute inset-y-0 flex items-end ${
+            locale === "ar" ? "left-0" : "right-0"
+          }`}
+          aria-hidden="true"
+        >
+          <Image
+            src="/images/hero-cutout.png"
+            alt={tAuthor("heroPosterAlt")}
+            width={1076}
+            height={853}
+            priority
+            sizes="(max-width: 768px) 120vw, 62vw"
+            className="hero-kenburns h-auto w-[80vw] max-w-none object-contain sm:h-[84%] sm:w-auto lg:h-[96%]"
+          />
+        </div>
         <div
           className={`absolute inset-0 ${
             locale === "ar"
-              ? "bg-gradient-to-l from-black/70 via-black/40 to-transparent"
-              : "bg-gradient-to-r from-black/70 via-black/40 to-transparent"
+              ? "bg-gradient-to-l from-black/45 via-black/20 to-transparent"
+              : "bg-gradient-to-r from-black/45 via-black/20 to-transparent"
           }`}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"
+          className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"
           aria-hidden="true"
         />
         <div className="container-site relative flex min-h-[640px] items-center pt-32 pb-24 lg:min-h-[720px]">
