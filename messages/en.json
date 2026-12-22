@@ -280,6 +280,7 @@
     "comingSoon": "Coming soon",
     "ebookAfterPayment": "Ebook after payment",
     "paperbackFormat": "Paperback",
+    "softcopyPrice": "Softcopy (ebook): {price}",
     "priceLabel": "Price",
     "byAuthor": "by {author}",
     "emptyText": "Books will appear here as Amos adds them.",

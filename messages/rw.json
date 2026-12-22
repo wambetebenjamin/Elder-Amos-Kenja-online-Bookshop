@@ -280,6 +280,7 @@
     "comingSoon": "Kizaza vuba",
     "ebookAfterPayment": "Igitabo cya electronike nyuma yo kwishyura",
     "paperbackFormat": "Igitabo cy impapuro",
+    "softcopyPrice": "Softcopy (ebook): {price}",
     "priceLabel": "Igiciro",
     "byAuthor": "cyanditswe na {author}",
     "emptyText": "Ibitabo bizagaragara hano Amos azabyongeraho.",

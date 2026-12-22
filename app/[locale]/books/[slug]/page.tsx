@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { FEATURED_BOOK_SLUG, SEED_BOOKS, getBook, getBooks } from "@/lib/books";
-import { formatPrice, whatsappLink } from "@/lib/site";
+import { EBOOK_PRICE_KES, formatPrice, whatsappLink } from "@/lib/site";
 import {
   bookSchemaForBook,
   breadcrumbSchema,
@@ -210,6 +210,13 @@ export default async function BookDetailPage({ params }: PageProps) {
                 <p className="mt-6 font-serif text-5xl font-bold text-primary lg:text-[55px]">
                   {formatPrice(book.priceKes)}
                 </p>
+                {book.ebookAvailable && (
+                  <p className="mt-2 text-sm font-bold tracking-[0.08em] text-ink-soft uppercase">
+                    {tb("softcopyPrice", {
+                      price: formatPrice(EBOOK_PRICE_KES),
+                    })}
+                  </p>
+                )}
 
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                   {book.status !== "coming-soon" && (

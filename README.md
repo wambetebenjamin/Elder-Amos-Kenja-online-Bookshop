@@ -283,7 +283,7 @@ referrer policy, HSTS and a restrictive permissions policy).
 
 ## Launch checklist (needs Amos Kenja input)
 
-- [x] Book price confirmed at Ksh 500. The code fallback and sheet template row use 500. Sheet prices take over once the sheet is connected.
+- [x] Book prices confirmed: Ksh 700 hardcopy (paperback) and Ksh 350 softcopy (ebook). The code fallbacks and Vercel env vars use 700/350. Sheet prices take over once the sheet is connected.
 - [ ] Supply the real Paybill or Till number (`NEXT_PUBLIC_MPESA_PAYBILL` / `_TILL`)
 - [x] WhatsApp and contact number confirmed as +254722381436 (`NEXT_PUBLIC_WHATSAPP_NUMBER=254722381436`)
 - [ ] Supply Daraja production credentials and the public callback URL

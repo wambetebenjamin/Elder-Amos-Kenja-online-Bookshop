@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getBook } from "@/lib/books";
+import { EBOOK_PRICE_KES } from "@/lib/site";
 import { verifyRecaptcha } from "@/lib/recaptcha";
 import { logOrderToSheet } from "@/lib/sheetOrders";
 import { isValidMpesaCode } from "@/lib/validation";
@@ -63,6 +64,7 @@ export async function POST(request: Request) {
     ? (body.delivery as string)
     : "pickup";
   const reference = `HLH-${code}`;
+  const unitPrice = format === "ebook" ? EBOOK_PRICE_KES : book.priceKes;
 
   void logOrderToSheet({
     type: "manual-code",
@@ -72,7 +74,7 @@ export async function POST(request: Request) {
     delivery: format === "ebook" ? "ebook" : delivery,
     format,
     code,
-    amount: book.priceKes === null ? null : book.priceKes * quantity,
+    amount: unitPrice === null ? null : unitPrice * quantity,
     status: "received",
   });
 

@@ -280,6 +280,7 @@
     "comingSoon": "قادم قريبا",
     "ebookAfterPayment": "الكتاب الإلكتروني بعد الدفع",
     "paperbackFormat": "ورقي",
+    "softcopyPrice": "النسخة الإلكترونية (ebook): {price}",
     "priceLabel": "السعر",
     "byAuthor": "بقلم {author}",
     "emptyText": "ستظهر الكتب هنا عندما يضيفها آموس.",

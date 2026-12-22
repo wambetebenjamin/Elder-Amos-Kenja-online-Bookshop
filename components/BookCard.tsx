@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Book } from "@/lib/books";
-import { formatPrice } from "@/lib/site";
+import { EBOOK_PRICE_KES, formatPrice } from "@/lib/site";
 import { BookMockup } from "@/components/BookMockup";
 import { Reveal } from "@/components/Reveal";
 
@@ -31,6 +31,11 @@ export async function BookCard({ book, locale }: BookCardProps) {
           <p className="mt-4 font-serif text-4xl leading-none font-bold text-primary lg:text-[55px]">
             {formatPrice(book.priceKes)}
           </p>
+          {book.ebookAvailable && (
+            <p className="mt-2 text-sm font-bold tracking-[0.08em] text-ink-soft uppercase">
+              {t("softcopyPrice", { price: formatPrice(EBOOK_PRICE_KES) })}
+            </p>
+          )}
         </div>
 
         <div className="flex flex-1 flex-col px-5 py-5">

@@ -15,12 +15,28 @@ export const CONTACT_EMAIL =
 export const DEFAULT_WHATSAPP_MESSAGE =
   "Hello Amos, I would like to inquire about Hold the Little Hands";
 
-const rawPrice = process.env.NEXT_PUBLIC_BOOK_PRICE_KES ?? "500";
-const parsedPrice = Number.parseInt(rawPrice, 10);
-export const BOOK_PRICE_KES: number | null =
-  rawPrice.trim() !== "" && Number.isFinite(parsedPrice) && parsedPrice > 0
-    ? parsedPrice
+function parsePriceEnv(
+  value: string | undefined,
+  fallback: string,
+): number | null {
+  const raw = value ?? fallback;
+  const parsed = Number.parseInt(raw, 10);
+  return raw.trim() !== "" && Number.isFinite(parsed) && parsed > 0
+    ? parsed
     : null;
+}
+
+/** Hardcopy (paperback) price in KES. */
+export const BOOK_PRICE_KES: number | null = parsePriceEnv(
+  process.env.NEXT_PUBLIC_BOOK_PRICE_KES,
+  "700",
+);
+
+/** Softcopy (ebook) price in KES. */
+export const EBOOK_PRICE_KES: number | null = parsePriceEnv(
+  process.env.NEXT_PUBLIC_EBOOK_PRICE_KES,
+  "350",
+);
 
 export const MPESA_PAYBILL = process.env.NEXT_PUBLIC_MPESA_PAYBILL ?? "XXXXXXX";
 export const MPESA_TILL = process.env.NEXT_PUBLIC_MPESA_TILL ?? "XXXXXXX";
