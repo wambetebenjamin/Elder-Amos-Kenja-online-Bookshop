@@ -280,6 +280,7 @@
     "comingSoon": "Muy pronto",
     "ebookAfterPayment": "Ebook después del pago",
     "paperbackFormat": "Libro en papel",
+    "softcopyPrice": "Versión electrónica (ebook): {price}",
     "priceLabel": "Precio",
     "byAuthor": "por {author}",
     "emptyText": "Los libros aparecerán aquí cuando Amos los agregue.",

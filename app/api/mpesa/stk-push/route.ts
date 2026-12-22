@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { BOOK_PRICE_KES } from "@/lib/site";
+import { BOOK_PRICE_KES, EBOOK_PRICE_KES } from "@/lib/site";
 import { getBook } from "@/lib/books";
 import { getMpesaConfig, stkPush } from "@/lib/mpesa";
 import { verifyRecaptcha } from "@/lib/recaptcha";
@@ -67,7 +67,8 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, code: "FORMAT_NOT_AVAILABLE" }, { status: 422 });
   }
 
-  const price = book.priceKes ?? BOOK_PRICE_KES;
+  const price =
+    format === "ebook" ? EBOOK_PRICE_KES : (book.priceKes ?? BOOK_PRICE_KES);
   if (price === null) {
     return NextResponse.json({ ok: false, code: "PRICE_NOT_CONFIGURED" }, { status: 503 });
   }

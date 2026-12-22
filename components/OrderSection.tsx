@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import {
   BOOK_PRICE_KES,
+  EBOOK_PRICE_KES,
   MPESA_PAYBILL,
   MPESA_TILL,
   formatPrice,
@@ -99,6 +100,8 @@ export function OrderSection({
 
   const effectiveFormat: BookFormat = ebookAvailable ? format : "paperback";
   const showEbookHelp = ebookAvailable && effectiveFormat === "ebook";
+  const effectivePrice =
+    effectiveFormat === "ebook" ? EBOOK_PRICE_KES : priceKes;
 
   async function payWithMpesa(event: React.FormEvent) {
     event.preventDefault();
@@ -215,10 +218,10 @@ export function OrderSection({
               {t("priceLabel")}
             </p>
             <p className="font-serif text-5xl font-bold text-primary lg:text-[55px]">
-              {formatPrice(priceKes)}
+              {formatPrice(effectivePrice)}
             </p>
             <p className="mt-1 font-bold text-accent">
-              {t("totalLabel")}: {formatPriceFor(priceKes, quantity)}
+              {t("totalLabel")}: {formatPriceFor(effectivePrice, quantity)}
             </p>
           </div>
         </div>
@@ -410,7 +413,7 @@ export function OrderSection({
                 </div>
               </div>
               <p className="text-sm font-bold text-primary">
-                {t("amountDue")}: {formatPriceFor(priceKes, quantity)}
+                {t("amountDue")}: {formatPriceFor(effectivePrice, quantity)}
               </p>
             </div>
 

@@ -280,6 +280,7 @@
     "comingSoon": "Dhawaan",
     "ebookAfterPayment": "Ebook ka dib lacag bixinta",
     "paperbackFormat": "Warqad",
+    "softcopyPrice": "Softcopy (ebook): {price}",
     "priceLabel": "Qiimaha",
     "byAuthor": "ee {author}",
     "emptyText": "Buugaagtu waxay halkaan ka soo muuqan doonaan marka Amos ku daro.",

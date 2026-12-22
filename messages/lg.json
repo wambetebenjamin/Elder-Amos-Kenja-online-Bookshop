@@ -280,6 +280,7 @@
     "comingSoon": "Kinaajja amangu",
     "ebookAfterPayment": "Ekitabo kya talafaayi ennyuma y'okusasula",
     "paperbackFormat": "Ekipande",
+    "softcopyPrice": "Softcopy (ebook): {price}",
     "priceLabel": "Ensimbi",
     "byAuthor": "ekyandikibwa {author}",
     "emptyText": "Ebitabo binaalabikira wano Amos bwanaabyongera.",

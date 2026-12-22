@@ -280,6 +280,7 @@
     "comingSoon": "Kinakuja hivi karibuni",
     "ebookAfterPayment": "Kitabu pepe baada ya malipo",
     "paperbackFormat": "Nakala ya karatasi",
+    "softcopyPrice": "Softcopy (ebook): {price}",
     "priceLabel": "Bei",
     "byAuthor": "na {author}",
     "emptyText": "Vitabu vitaonekana hapa Amos atakapoiongeza.",

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { EBOOK_PRICE_KES, formatPrice } from "@/lib/site";
 import { isValidMpesaCode } from "@/lib/validation";
 
 type Method = "checkout" | "code";
@@ -13,6 +14,7 @@ interface EbookDownloadProps {
 
 export function EbookDownload({ slug }: EbookDownloadProps) {
   const t = useTranslations("ebook");
+  const tb = useTranslations("books");
   const [method, setMethod] = useState<Method>("checkout");
   const [value, setValue] = useState("");
   const [status, setStatus] = useState<Status>("idle");
@@ -94,6 +96,9 @@ export function EbookDownload({ slug }: EbookDownloadProps) {
       </span>
       <h3 className="font-serif text-2xl font-bold text-primary">{t("title")}</h3>
       <p className="mx-auto mt-3 max-w-xl leading-relaxed text-ink-soft">{t("intro")}</p>
+      <p className="mt-3 font-serif text-2xl font-bold text-primary">
+        {tb("softcopyPrice", { price: formatPrice(EBOOK_PRICE_KES) })}
+      </p>
 
       <form onSubmit={submit} className="mx-auto mt-7 max-w-md text-left" noValidate>
         <fieldset>

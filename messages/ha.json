@@ -280,6 +280,7 @@
     "comingSoon": "Zai zo nan ba da jimawa ba",
     "ebookAfterPayment": "Littafin lantarki bayan biyan kuɗi",
     "paperbackFormat": "Mai murfi",
+    "softcopyPrice": "Softcopy (ebook): {price}",
     "priceLabel": "Farashi",
     "byAuthor": "na {author}",
     "emptyText": "Littattafai za su bayyana a nan yayin da Amos ya ƙara su.",
