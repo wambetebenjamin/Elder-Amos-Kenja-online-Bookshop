@@ -155,7 +155,7 @@ export default async function HomePage({
           </Reveal>
 
           <Reveal>
-            <div className="mx-auto w-full max-w-[300px] sm:max-w-[340px]">
+            <div className="mx-auto w-full max-w-[340px] sm:max-w-[400px] lg:max-w-[460px]">
               <HeroSlideshow />
             </div>
           </Reveal>
