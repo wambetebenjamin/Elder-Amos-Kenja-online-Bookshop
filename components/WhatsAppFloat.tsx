@@ -12,7 +12,7 @@ export function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={tc("whatsappAria")}
-      className="fixed right-4 bottom-4 z-[9998] inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25d366] text-white shadow-lg transition-colors hover:bg-[#1eb857]"
+      className="fixed right-4 bottom-4 z-[9998] inline-flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-lg transition-colors duration-500 hover:bg-primary"
       style={{ marginBottom: "env(safe-area-inset-bottom)" }}
     >
       <svg

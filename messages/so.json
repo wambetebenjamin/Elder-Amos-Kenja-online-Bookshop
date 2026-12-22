@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Amos Kenja Books",
     "tagline": "Carruurta oo laga korinayo lamadagaanka nolosha, hal gacan oo midda Ilaahay.",
-    "homeTitle": "Hold the Little Hands oo uu qoray Amos Kenja | Korinta Kiristaanka ee lamadagaanka nolosha",
-    "homeDescription": "Hold the Little Hands oo uu qoray Amos Kenja waxa uu ka soo qaataa sheekada Haajar iyo Ismaaciil si uu u baro waalidiinta inay marka hore qabtaan gacanta Ilaahay, si ay si daacad ah u qabtan gacmaha carruurtooda. Dalbo nuqulkaaga adigoo isticmaalaya M-Pesa, ama farriin u dir Amos WhatsApp.",
+    "homeTitle": "Amos Kenja | Author of Hold the Little Hands",
+    "homeDescription": "Amos Kenja is a Kenyan author, father of three, school chaplain and youth minister. Explore his books, start with Hold the Little Hands, order with M-Pesa or send an inquiry.",
     "aboutTitle": "Ku saabsan Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Baro Amos Kenja, aabbe Kenyan ah oo leh saddex carruur ah, chaplain dugsi, wasiirka dhalinyarada kaniisadda iyo wakiilka waalidiinta laba dugsi oo Cluster 1 ah oo Kenya ah. Akhriso wadnaha ka dambeeya Hold the Little Hands.",
     "orderTitle": "Dalbo Hold the Little Hands | Ku bixi M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Siyaasadda Qarsoodiga | Hold the Little Hands",
     "privacyDescription": "Sida Hold the Little Hands u maareeyo macluumaadkaaga xidhiidhka, tixraacyada xaqiijinta bixinta iyo doorashooyinkaaga cookies.",
     "termsTitle": "Shuruudaha Isticmaalka | Hold the Little Hands",
-    "termsDescription": "Shuruudaha maamula isticmaalka bogggan, dalabyada buugaagta, bixinta iyo macluumaadka gaarsiinta."
+    "termsDescription": "Shuruudaha maamula isticmaalka bogggan, dalabyada buugaagta, bixinta iyo macluumaadka gaarsiinta.",
+    "booksTitle": "Books by Amos Kenja | Paperback and ebook downloads",
+    "booksDescription": "Explore the books written by Amos Kenja. Start with Hold the Little Hands, view prices, order a paperback with M-Pesa, or get the ebook through a private link after payment is confirmed."
   },
   "nav": {
     "home": "Hoyga",
@@ -25,7 +27,8 @@
     "resources": "Kheyraadka",
     "contact": "Nala soo xidhiidh",
     "inquire": "Weydii",
-    "faq": "Su'aalaha"
+    "faq": "Su'aalaha",
+    "books": "Books"
   },
   "hero": {
     "eyebrow": "Buug uu qoray Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "Chaplain dugsi",
     "roleYouth": "Wasiirka dhalinyarada kaniisadda",
     "roleParents": "Wakiilka waalidiinta, dugsiyada Cluster 1",
-    "ctaAbout": "Akhriso sheekada oo buuxda"
+    "ctaAbout": "Akhriso sheekada oo buuxda",
+    "heroEyebrow": "Author, school chaplain and youth minister",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
+    "heroCtaBooks": "Explore his books",
+    "heroCtaAbout": "Meet the author",
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
   },
   "order": {
     "eyebrow": "Dalbo nuqulkaaga",
@@ -100,12 +109,17 @@
     "codeError": "Fadlan geli code-ka xaqiijinta ee fariintaada M-Pesa.",
     "submitCode": "Soo dir code-ka xaqiijinta",
     "codeSuccess": "Waad ku mahadsan tahay. Waxaan helnay code-kaaga xaqiijinta waxaanan kula soo xidhiidhi doonnaa si aan u diyaarino gaarsiinta.",
-    "disclaimer": "Bixinta waxaa maamula M-Pesa. Waqtiga gaarsiinta buugga wuu kala duwan yahay iyadoo loo eegayo ikhtiyaarka. Nala soo xidhiidh WhatsApp haddii aad la kulantay dhibaato."
+    "disclaimer": "Bixinta waxaa maamula M-Pesa. Waqtiga gaarsiinta buugga wuu kala duwan yahay iyadoo loo eegayo ikhtiyaarka. Nala soo xidhiidh WhatsApp haddii aad la kulantay dhibaato.",
+    "formatLabel": "Choose format",
+    "formatPaperback": "Paperback copy",
+    "formatEbook": "Ebook copy",
+    "ebookNote": "For the ebook, no delivery option is needed. After payment is confirmed, you will get a private download link for the ebook file.",
+    "downloadHint": "Ebook download"
   },
   "inquiry": {
     "eyebrow": "Su'aalaha iyo martiqaadyada hadalka",
     "heading": "La hadal Amos",
-    "intro": "Su'aalaha buugga ku saabsan, dalabyada tirada badan ee kaniisaddaada ama dugsiigaaga, waajibaadka chaplainka ama martiqaadka hadalka dhammaan waa la soo dhaweynayaa.",
+    "intro": "Questions about the books, bulk orders for your church or school, chaplaincy engagements or a speaking invitation are all welcome.",
     "directTitle": "Si toos ah ula xidhiidh Amos",
     "directText": "Habka ugu dhakhsaha badan ee aad ula xidhiidhi karto Amos waa WhatsApp. Waxaad sidoo kale qori kartaa iimayl, isaguna wuu kuugu jawaabi doonaa marka uu awoodo.",
     "whatsappButton": "Ku sheekayso WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "Sideen Amos ugu martiqaadi karaa inuu hadlo ama u adeego chaplain ahaan?",
     "a5": "Amos waa chaplain dugsi iyo wasiirka dhalinyarada kaniisadda. Soo dir martiqaadka hadalka ama chaplainka foomka su'aalaha, isaguna shaqsi ahaan buu kuu soo jawaabi doonaa si aad ugala hadashaan taariikhaha iyo diyaarinta.",
     "q6": "Maxaa dhici doona haddii aan bixiyay laakiin aanan lala soo xidhiidhin?",
-    "a6": "Fadlan soo dir code-kaaga xaqiijinta M-Pesa adigoo isticmaalaya foomka qaybta dalabka, markaa u dir Amos farriin WhatsApp isagoo isla code-kaas haddii aadan maqal wax muddo macquul ah gudahood. Hayso SMS-kaaga M-Pesa ilaa buuggaagu gaadho."
+    "a6": "Fadlan soo dir code-kaaga xaqiijinta M-Pesa adigoo isticmaalaya foomka qaybta dalabka, markaa u dir Amos farriin WhatsApp isagoo isla code-kaas haddii aadan maqal wax muddo macquul ah gudahood. Hayso SMS-kaaga M-Pesa ilaa buuggaagu gaadho.",
+    "q7": "How do I get the ebook after paying?",
+    "a7": "Choose the ebook format when you order, then complete payment with M-Pesa. The ebook file is not offered through a public download link. After payment is confirmed, use the ebook download section on the book page with your checkout details or confirmation code to receive a private link that expires after sixty minutes."
   },
   "footer": {
-    "closing": "Hal gacan oo Ilaahay, tan kalena waxay qabatay gacanta ilmahaaga. Si tartiib ah u soco, oo sii wad raadinta Bixiyaha.",
+    "closing": "Amos Kenja writes honest books for families, schools and churches. One hand in God's, the other holding your child's.",
     "isbn": "ISBN: lama sugayo",
     "rights": "Dhammaan xuquuqda way xafidan yihiin.",
     "madeIn": "Waxa uu ku qoran yahay oo lagu daabacay Kenya."
@@ -193,7 +209,7 @@
       "p1t": "What we collect",
       "p1": "When you send an inquiry or submit an M-Pesa confirmation code, we receive the details you choose to share, such as your name, phone number, inquiry type and message. Payment itself is processed by M-Pesa, and we do not receive or store your M-Pesa PIN.",
       "p2t": "How we use it",
-      "p2": "We use your details only to respond to your inquiry, arrange your order and delivery, and send information you asked for about the book, bulk orders, speaking or chaplaincy. We do not sell your personal information.",
+      "p2": "We use your details only to respond to your inquiry, arrange your order and delivery, and send information you asked for about the books, bulk orders, speaking or chaplaincy. If you buy an ebook, we also use your payment reference only to confirm payment and issue your private download link. We do not sell your personal information.",
       "p3t": "Cookies",
       "p3": "We use a small number of necessary cookies, including your language preference and your cookie consent choice. The cookie banner appears only until you make a choice, and your choice is remembered on this device.",
       "p4t": "Your choices",
@@ -203,9 +219,9 @@
       "title": "Terms of Use",
       "updated": "Last updated: December 2026",
       "p1t": "Using this website",
-      "p1": "This website presents the book Hold the Little Hands by Amos Kenja and provides ways to order copies, send inquiries and request speaking or chaplaincy engagements. By using this site you agree to these terms.",
+      "p1": "This website is the home of Amos Kenja and presents his books. It provides ways to order copies, download a purchased ebook through a private link after payment is confirmed, send inquiries and request speaking or chaplaincy engagements. By using this site you agree to these terms.",
       "p2t": "Orders and payment",
-      "p2": "Book prices, Paybill or Till numbers and delivery options are confirmed on this website and may be updated from time to time. Payments are processed through M-Pesa. Please keep your confirmation SMS until your order is complete.",
+      "p2": "Book prices, Paybill or Till numbers and delivery options are confirmed on this website and may be updated from time to time. Payments are processed through M-Pesa. Please keep your confirmation SMS until your order is complete. Ebook files are delivered through a private download link issued after payment confirmation and should not be shared publicly.",
       "p3t": "Delivery",
       "p3": "Delivery timelines vary by the option you choose, Nairobi delivery, upcountry courier or pickup. Amos will confirm the arrangements with you after payment, and pickup details are shared personally.",
       "p4t": "Content and contact",
@@ -216,10 +232,10 @@
     "buttonLabel": "Dhageyso safarka la hagayo",
     "stopLabel": "Jooji safarka",
     "playing": "Safarka la hagayo oo socda",
-    "line1": "Ku soo dhawoow. Kani waa Hold the Little Hands, buug uu qoray Amos Kenja oo ku saabsan carruurta oo lagu korinayo lamadagaanka nolosha iyadoo gacmaheenna ay si adag ugu sugan yihiin Ilaahay.",
-    "line2": "Buuggu wuxuu la socdaa Haajar iyo Ismaaciil wuxuuna baraa waalidiinta inay raadiyaan Bixiyaha, ma aha oo keliya hadiyadda, oo ay marka hore qabtaan gacanta Ilaahay si ay si daacad ah u qabtaan gacmaha carruurtooda.",
-    "line3": "Waxaad si ammaan ah nuqulkaaga ugu dalban kartaa M-Pesa boggan, adigoo dooranaya gaarsiinta Nairobi, rarinta gobollada ama qaadashada. Waxaad sidoo kale soo diri kartaa su'aal ama martiqaad hadal foomka.",
-    "line4": "Waad ku mahadsan tahay booqashadaada. Isticmaal badhanka WhatsApp wakhti kasta, waxaanna jeclaan lahayn inaad nala soo xidhiidho."
+    "line1": "Welcome to the home of Amos Kenja, a Kenyan author, father of three, school chaplain and church youth minister.",
+    "line2": "Explore his books on this page. Hold the Little Hands walks with Hagar and Ishmael and teaches parents to hold God's hand first so they can faithfully hold their children's hands.",
+    "line3": "You can order a paperback with M-Pesa or choose the ebook format. The ebook download link is given only after payment is confirmed.",
+    "line4": "Thank you for visiting. Use the WhatsApp button at any time, and we would love to hear from you."
   },
   "cookie": {
     "title": "Xusuusin degdeg ah oo ku saabsan cookies",
@@ -250,5 +266,51 @@
     "altAuthor": "Sawirka nin Kenyan ah oo si diirran u dhoolla cadaynaya",
     "altMauNarok": "Jid miyi oo u dhexeeya beeraha cagaarka ah iyo kuwa dahabiga ah ee Mau Narok, Kenya",
     "altCoverArt": "Aabbe oo gacanta gabadhiisa ku haya isaga oo socda qorrax dhaca"
+  },
+  "books": {
+    "eyebrow": "The bookshelf",
+    "heading": "Books by Amos Kenja",
+    "intro": "Every book on this shelf is written to encourage families and strengthen faith at home, at school and in church. Choose a book to read more, see its price and order your copy.",
+    "viewBook": "View book",
+    "orderBook": "Order this book",
+    "featured": "Featured book",
+    "availableNow": "Available now",
+    "comingSoon": "Coming soon",
+    "ebookAfterPayment": "Ebook after payment",
+    "paperbackFormat": "Paperback",
+    "priceLabel": "Price",
+    "byAuthor": "by {author}",
+    "emptyText": "Books will appear here as Amos adds them.",
+    "newBooksNote": "New books by Amos Kenja will be added here as they are published."
+  },
+  "bookDetail": {
+    "aboutHeading": "About this book",
+    "formatsHeading": "Formats",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Author",
+    "statusLabel": "Status",
+    "backToBooks": "Back to all books",
+    "orderHeading": "Order this book",
+    "otherBooksHeading": "More books by Amos",
+    "whatsappAbout": "Ask about this book on WhatsApp"
+  },
+  "ebook": {
+    "title": "Ebook download after payment",
+    "intro": "The ebook file is never posted as a public link. Pay for the book first, then use your M-Pesa checkout details or your confirmation code here. When payment is confirmed, this page gives you a private download link that expires after sixty minutes.",
+    "chooseMethod": "How did you pay?",
+    "methodCheckout": "STK Push payment",
+    "methodCode": "Paybill or Till payment",
+    "checkoutLabel": "M-Pesa checkout request ID",
+    "checkoutHelp": "This ID was returned when you paid with STK Push. Keep it from your payment step.",
+    "codeLabel": "M-Pesa confirmation code",
+    "codeHelp": "Paste the code from your M-Pesa SMS if you paid by Paybill or Till.",
+    "getButton": "Get my ebook",
+    "sending": "Checking payment",
+    "readyText": "Payment confirmed. Your private download link is ready.",
+    "downloadButton": "Download ebook",
+    "pending": "Payment is not confirmed yet. If you paid by Paybill or Till, Amos confirms your code in the orders sheet first, and then this link will work. You can also message Amos on WhatsApp for help.",
+    "notConfigured": "Ebook download is being connected. Please message Amos on WhatsApp after payment and the ebook file will be sent to you safely.",
+    "error": "We could not check that payment just now. Please try again or message Amos on WhatsApp.",
+    "expiresNote": "Keep this link private. It stops working after sixty minutes."
   }
 }

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
+import type { Book } from "./books";
 import {
   AUTHOR_NAME,
   BOOK_ISBN,
-  BOOK_PRICE_KES,
   SITE_NAME,
   SITE_URL,
   absoluteUrl,
@@ -55,10 +55,12 @@ export function pageMetadata(
   };
 }
 
-export function personSchema() {
+export function personSchema(locale = "en") {
   return {
     "@type": "Person",
     name: AUTHOR_NAME,
+    url: absoluteUrl(locale, ""),
+    image: `${SITE_URL}/images/author-portrait.jpg`,
     jobTitle: "Author, school chaplain and youth minister",
     nationality: "Kenyan",
     address: {
@@ -75,29 +77,59 @@ export function personSchema() {
 }
 
 export function bookSchema(locale: string, description: string) {
-  const offers: Record<string, unknown> = {
-    "@type": "Offer",
-    url: absoluteUrl(locale, "/order"),
-    priceCurrency: "KES",
-    availability: "https://schema.org/InStock",
-    seller: {
-      "@type": "Person",
-      name: AUTHOR_NAME,
-    },
-  };
-  if (BOOK_PRICE_KES !== null) {
-    offers.price = BOOK_PRICE_KES.toFixed(2);
-  }
-
   return {
     "@type": "Book",
-    name: SITE_NAME,
-    author: personSchema(),
+    name: "Hold the Little Hands",
+    author: personSchema(locale),
     inLanguage: locale,
     isbn: BOOK_ISBN,
     description,
     image: `${SITE_URL}/og/book.jpg`,
+  };
+}
+
+export function bookSchemaForBook(locale: string, book: Book) {
+  const offers: Record<string, unknown> = {
+    "@type": "Offer",
+    url: absoluteUrl(locale, `/books/${book.slug}`),
+    priceCurrency: "KES",
+    availability:
+      book.status === "coming-soon"
+        ? "https://schema.org/PreOrder"
+        : "https://schema.org/InStock",
+    seller: {
+      "@type": "Person",
+      name: book.authorName,
+    },
+  };
+  if (book.priceKes !== null) {
+    offers.price = book.priceKes.toFixed(2);
+  }
+
+  return {
+    "@type": "Book",
+    name: book.title,
+    author: {
+      "@type": "Person",
+      name: book.authorName,
+    },
+    inLanguage: locale,
+    isbn: book.isbn,
+    description: book.description,
+    image: book.coverUrl ?? `${SITE_URL}/og/book.jpg`,
     offers,
+  };
+}
+
+export function booksItemListSchema(locale: string, books: Book[]) {
+  return {
+    "@type": "ItemList",
+    itemListElement: books.map((book, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      url: absoluteUrl(locale, `/books/${book.slug}`),
+      name: book.title,
+    })),
   };
 }
 
@@ -131,8 +163,21 @@ export function faqSchema(items: { question: string; answer: string }[]) {
 }
 
 export function graphSchema(locale: string, description: string) {
+  void description;
   return {
     "@context": "https://schema.org",
-    "@graph": [bookSchema(locale, description), personSchema()],
+    "@graph": [personSchema(locale)],
+  };
+}
+
+export function authorGraphSchema(locale: string, books: Book[]) {
+  const featured = books.find((book) => book.featured) ?? books[0];
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      personSchema(locale),
+      booksItemListSchema(locale, books),
+      ...(featured ? [bookSchemaForBook(locale, featured)] : []),
+    ],
   };
 }

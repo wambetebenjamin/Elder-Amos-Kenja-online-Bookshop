@@ -1,9 +1,9 @@
 {
   "meta": {
-    "siteName": "Hold the Little Hands",
+    "siteName": "Amos Kenja Books",
     "tagline": "Raising children through the wilderness, one hand in God's.",
-    "homeTitle": "Hold the Little Hands by Amos Kenja | Christian parenting through life's wilderness",
-    "homeDescription": "Hold the Little Hands by Amos Kenja draws on the story of Hagar and Ishmael to teach parents how to hold God's hand first, so they can faithfully hold their children's. Order your copy with M-Pesa, or reach Amos on WhatsApp.",
+    "homeTitle": "Amos Kenja | Author of Hold the Little Hands",
+    "homeDescription": "Amos Kenja is a Kenyan author, father of three, school chaplain and youth minister. Explore his books, start with Hold the Little Hands, order with M-Pesa or send an inquiry.",
     "aboutTitle": "About Amos Kenja | Hold the Little Hands",
     "aboutDescription": "Meet Amos Kenja, a Kenyan father of three, school chaplain, church youth minister and parents association representative. Read the heart behind Hold the Little Hands.",
     "orderTitle": "Order Hold the Little Hands | Pay with M-Pesa",
@@ -15,7 +15,9 @@
     "privacyTitle": "Privacy Policy | Hold the Little Hands",
     "privacyDescription": "How Hold the Little Hands handles your contact details, payment confirmation references and cookie preferences.",
     "termsTitle": "Terms of Use | Hold the Little Hands",
-    "termsDescription": "The terms that govern use of this website, book orders, payments and delivery information."
+    "termsDescription": "The terms that govern use of this website, book orders, payments and delivery information.",
+    "booksTitle": "Books by Amos Kenja | Paperback and ebook downloads",
+    "booksDescription": "Explore the books written by Amos Kenja. Start with Hold the Little Hands, view prices, order a paperback with M-Pesa, or get the ebook through a private link after payment is confirmed."
   },
   "nav": {
     "home": "Home",
@@ -25,7 +27,8 @@
     "resources": "Resources",
     "contact": "Contact",
     "inquire": "Inquire",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "books": "Books"
   },
   "hero": {
     "eyebrow": "A book by Amos Kenja",
@@ -65,7 +68,13 @@
     "roleChaplain": "School chaplain",
     "roleYouth": "Church youth minister",
     "roleParents": "Parents association representative, Cluster 1 schools",
-    "ctaAbout": "Read the fuller story"
+    "ctaAbout": "Read the fuller story",
+    "heroEyebrow": "Author, school chaplain and youth minister",
+    "heroTitle": "Amos Kenja",
+    "heroText": "Amos Kenja writes for parents, families, schools and churches. A Kenyan father of three, school chaplain and church youth minister, he shares honest lessons for raising children with faith through every wilderness season of life.",
+    "heroCtaBooks": "Explore his books",
+    "heroCtaAbout": "Meet the author",
+    "heroNote": "Start with Hold the Little Hands, the first book presented here. New books by Amos will be added to this shelf as they are ready."
   },
   "order": {
     "eyebrow": "Order your copy",
@@ -100,12 +109,17 @@
     "codeError": "Please enter the confirmation code from your M-Pesa message.",
     "submitCode": "Submit confirmation code",
     "codeSuccess": "Thank you. We have received your confirmation code and will contact you to arrange delivery.",
-    "disclaimer": "Payment processing is handled via M-Pesa. Book delivery timelines vary by option. Contact us on WhatsApp if you experience any issue."
+    "disclaimer": "Payment processing is handled via M-Pesa. Book delivery timelines vary by option. Contact us on WhatsApp if you experience any issue.",
+    "formatLabel": "Choose format",
+    "formatPaperback": "Paperback copy",
+    "formatEbook": "Ebook copy",
+    "ebookNote": "For the ebook, no delivery option is needed. After payment is confirmed, you will get a private download link for the ebook file.",
+    "downloadHint": "Ebook download"
   },
   "inquiry": {
     "eyebrow": "Inquire and speaking requests",
     "heading": "Talk with Amos",
-    "intro": "Questions about the book, bulk orders for your church or school, chaplaincy engagements or a speaking invitation are all welcome.",
+    "intro": "Questions about the books, bulk orders for your church or school, chaplaincy engagements or a speaking invitation are all welcome.",
     "directTitle": "Reach Amos directly",
     "directText": "The fastest way to reach Amos is WhatsApp. You can also write an email, and he will reply as soon as he is able.",
     "whatsappButton": "Chat on WhatsApp",
@@ -144,10 +158,12 @@
     "q5": "How do I invite Amos to speak or serve as chaplain?",
     "a5": "Amos is a school chaplain and church youth minister. Send a speaking or chaplaincy invitation through the inquiry form, and he will reply personally to discuss dates and arrangements.",
     "q6": "What if my payment was sent but I have not been contacted?",
-    "a6": "Please submit your M-Pesa confirmation code using the form in the order section, then message Amos on WhatsApp with the same code if you do not hear back within a reasonable time. Keep your M-Pesa SMS until your book is delivered."
+    "a6": "Please submit your M-Pesa confirmation code using the form in the order section, then message Amos on WhatsApp with the same code if you do not hear back within a reasonable time. Keep your M-Pesa SMS until your book is delivered.",
+    "q7": "How do I get the ebook after paying?",
+    "a7": "Choose the ebook format when you order, then complete payment with M-Pesa. The ebook file is not offered through a public download link. After payment is confirmed, use the ebook download section on the book page with your checkout details or confirmation code to receive a private link that expires after sixty minutes."
   },
   "footer": {
-    "closing": "One hand in God's, the other holding your child's. Walk gently, and keep seeking the Giver.",
+    "closing": "Amos Kenja writes honest books for families, schools and churches. One hand in God's, the other holding your child's.",
     "isbn": "ISBN: pending",
     "rights": "All rights reserved.",
     "madeIn": "Written and published in Kenya."
@@ -193,7 +209,7 @@
       "p1t": "What we collect",
       "p1": "When you send an inquiry or submit an M-Pesa confirmation code, we receive the details you choose to share, such as your name, phone number, inquiry type and message. Payment itself is processed by M-Pesa, and we do not receive or store your M-Pesa PIN.",
       "p2t": "How we use it",
-      "p2": "We use your details only to respond to your inquiry, arrange your order and delivery, and send information you asked for about the book, bulk orders, speaking or chaplaincy. We do not sell your personal information.",
+      "p2": "We use your details only to respond to your inquiry, arrange your order and delivery, and send information you asked for about the books, bulk orders, speaking or chaplaincy. If you buy an ebook, we also use your payment reference only to confirm payment and issue your private download link. We do not sell your personal information.",
       "p3t": "Cookies",
       "p3": "We use a small number of necessary cookies, including your language preference and your cookie consent choice. The cookie banner appears only until you make a choice, and your choice is remembered on this device.",
       "p4t": "Your choices",
@@ -203,9 +219,9 @@
       "title": "Terms of Use",
       "updated": "Last updated: December 2026",
       "p1t": "Using this website",
-      "p1": "This website presents the book Hold the Little Hands by Amos Kenja and provides ways to order copies, send inquiries and request speaking or chaplaincy engagements. By using this site you agree to these terms.",
+      "p1": "This website is the home of Amos Kenja and presents his books. It provides ways to order copies, download a purchased ebook through a private link after payment is confirmed, send inquiries and request speaking or chaplaincy engagements. By using this site you agree to these terms.",
       "p2t": "Orders and payment",
-      "p2": "Book prices, Paybill or Till numbers and delivery options are confirmed on this website and may be updated from time to time. Payments are processed through M-Pesa. Please keep your confirmation SMS until your order is complete.",
+      "p2": "Book prices, Paybill or Till numbers and delivery options are confirmed on this website and may be updated from time to time. Payments are processed through M-Pesa. Please keep your confirmation SMS until your order is complete. Ebook files are delivered through a private download link issued after payment confirmation and should not be shared publicly.",
       "p3t": "Delivery",
       "p3": "Delivery timelines vary by the option you choose, Nairobi delivery, upcountry courier or pickup. Amos will confirm the arrangements with you after payment, and pickup details are shared personally.",
       "p4t": "Content and contact",
@@ -216,9 +232,9 @@
     "buttonLabel": "Listen to the guided tour",
     "stopLabel": "Stop the tour",
     "playing": "Guided tour playing",
-    "line1": "Welcome. This is Hold the Little Hands, a book by Amos Kenja about raising children through the wilderness of life while keeping our own hands firmly in God's.",
-    "line2": "The book walks with Hagar and Ishmael and teaches parents to seek the Giver, not only the gift, and to hold God's hand first so they can faithfully hold their children's hands.",
-    "line3": "You can order your copy securely with M-Pesa on this page, choosing Nairobi delivery, upcountry courier or pickup. You can also send an inquiry or a speaking invitation through the form.",
+    "line1": "Welcome to the home of Amos Kenja, a Kenyan author, father of three, school chaplain and church youth minister.",
+    "line2": "Explore his books on this page. Hold the Little Hands walks with Hagar and Ishmael and teaches parents to hold God's hand first so they can faithfully hold their children's hands.",
+    "line3": "You can order a paperback with M-Pesa or choose the ebook format. The ebook download link is given only after payment is confirmed.",
     "line4": "Thank you for visiting. Use the WhatsApp button at any time, and we would love to hear from you."
   },
   "cookie": {
@@ -250,5 +266,51 @@
     "altAuthor": "Portrait of a Kenyan man smiling warmly",
     "altMauNarok": "A rural road between green and golden fields in Mau Narok, Kenya",
     "altCoverArt": "A father holding his daughter's hand while walking at sunset"
+  },
+  "books": {
+    "eyebrow": "The bookshelf",
+    "heading": "Books by Amos Kenja",
+    "intro": "Every book on this shelf is written to encourage families and strengthen faith at home, at school and in church. Choose a book to read more, see its price and order your copy.",
+    "viewBook": "View book",
+    "orderBook": "Order this book",
+    "featured": "Featured book",
+    "availableNow": "Available now",
+    "comingSoon": "Coming soon",
+    "ebookAfterPayment": "Ebook after payment",
+    "paperbackFormat": "Paperback",
+    "priceLabel": "Price",
+    "byAuthor": "by {author}",
+    "emptyText": "Books will appear here as Amos adds them.",
+    "newBooksNote": "New books by Amos Kenja will be added here as they are published."
+  },
+  "bookDetail": {
+    "aboutHeading": "About this book",
+    "formatsHeading": "Formats",
+    "isbnLabel": "ISBN",
+    "authorLabel": "Author",
+    "statusLabel": "Status",
+    "backToBooks": "Back to all books",
+    "orderHeading": "Order this book",
+    "otherBooksHeading": "More books by Amos",
+    "whatsappAbout": "Ask about this book on WhatsApp"
+  },
+  "ebook": {
+    "title": "Ebook download after payment",
+    "intro": "The ebook file is never posted as a public link. Pay for the book first, then use your M-Pesa checkout details or your confirmation code here. When payment is confirmed, this page gives you a private download link that expires after sixty minutes.",
+    "chooseMethod": "How did you pay?",
+    "methodCheckout": "STK Push payment",
+    "methodCode": "Paybill or Till payment",
+    "checkoutLabel": "M-Pesa checkout request ID",
+    "checkoutHelp": "This ID was returned when you paid with STK Push. Keep it from your payment step.",
+    "codeLabel": "M-Pesa confirmation code",
+    "codeHelp": "Paste the code from your M-Pesa SMS if you paid by Paybill or Till.",
+    "getButton": "Get my ebook",
+    "sending": "Checking payment",
+    "readyText": "Payment confirmed. Your private download link is ready.",
+    "downloadButton": "Download ebook",
+    "pending": "Payment is not confirmed yet. If you paid by Paybill or Till, Amos confirms your code in the orders sheet first, and then this link will work. You can also message Amos on WhatsApp for help.",
+    "notConfigured": "Ebook download is being connected. Please message Amos on WhatsApp after payment and the ebook file will be sent to you safely.",
+    "error": "We could not check that payment just now. Please try again or message Amos on WhatsApp.",
+    "expiresNote": "Keep this link private. It stops working after sixty minutes."
   }
 }

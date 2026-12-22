@@ -1,9 +1,9 @@
 import { routing } from "@/i18n/routing";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://holdthelittlehands.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://hold-the-little-hands.vercel.app";
 
-export const SITE_NAME = "Hold the Little Hands";
+export const SITE_NAME = "Amos Kenja Books";
 export const AUTHOR_NAME = "Amos Kenja";
 
 export const WHATSAPP_NUMBER =
@@ -41,12 +41,17 @@ export function formatPrice(price: number | null): string {
 }
 
 export function formatTotal(quantity: number): string {
-  if (BOOK_PRICE_KES === null) return "KES XXX";
-  return formatPrice(BOOK_PRICE_KES * quantity);
+  return formatPriceFor(BOOK_PRICE_KES, quantity);
+}
+
+export function formatPriceFor(price: number | null, quantity: number): string {
+  if (price === null) return "KES XXX";
+  return formatPrice(price * quantity);
 }
 
 export const PAGE_PATHS = [
   "",
+  "/books",
   "/about",
   "/order",
   "/resources",

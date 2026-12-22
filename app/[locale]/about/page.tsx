@@ -192,15 +192,6 @@ export default async function AboutPage({
         </div>
       </section>
 
-      <section className="relative h-52 overflow-hidden sm:h-72">
-        <Image
-          src="/images/acacia-sunrise.jpg"
-          alt={timg("altAcacia")}
-          fill
-          sizes="100vw"
-          className="object-cover"
-        />
-      </section>
     </>
   );
 }
