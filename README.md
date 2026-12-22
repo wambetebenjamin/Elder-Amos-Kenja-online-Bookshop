@@ -23,7 +23,7 @@ Tagline for Hold the Little Hands: Raising children through the wilderness, one 
 - next-intl 4 for ten locales with locale prefixed URLs, hreflang and RTL support for Arabic
 - Lenis smooth scrolling, js-cookie for consent and locale preferences
 - Fonts served locally from Fontsource packages: Lato (headings) and Open Sans (body)
-- Real Pexels photography only, see `image-credits.md`. No AI generated images.
+- Real Pexels landscape photography and supplied Hold the Little Hands launch photographs, see `image-credits.md`. No AI generated images.
 
 ## Run locally
 
@@ -282,14 +282,13 @@ referrer policy, HSTS and a restrictive permissions policy).
 
 ## Launch checklist (needs Amos Kenja input)
 
-- [ ] Confirm the book price and set it in the sheet `price` column (or `NEXT_PUBLIC_BOOK_PRICE_KES`)
+- [x] Book price confirmed at Ksh 500. The code fallback and sheet template row use 500. Sheet prices take over once the sheet is connected.
 - [ ] Supply the real Paybill or Till number (`NEXT_PUBLIC_MPESA_PAYBILL` / `_TILL`)
-- [ ] Replace `NEXT_PUBLIC_WHATSAPP_NUMBER=254000000000` with the real WhatsApp number
+- [x] WhatsApp and contact number confirmed as +254722381436 (`NEXT_PUBLIC_WHATSAPP_NUMBER=254722381436`)
 - [ ] Supply Daraja production credentials and the public callback URL
 - [ ] Connect `BOOKS_SHEET_CSV_URL` and confirm the bookshelf shows the sheet rows
 - [ ] Set `EBOOK_DOWNLOAD_SECRET` and the private ebook file address, then test a paid download
-- [ ] Replace the placeholder author portrait in `public/images/author-portrait.jpg` with a real
-      photo of Amos Kenja, and update `image-credits.md`
+- [x] Real author portrait supplied and cropped from the 20 December 2026 launch photographs into `public/images/author-portrait.jpg`
 - [ ] Add the ISBN when assigned (sheet `isbn` column or `NEXT_PUBLIC_BOOK_ISBN`)
 - [ ] Add reCAPTCHA v3 and v2 keys
 - [ ] Supply a sample chapter excerpt for `/resources` when ready (page currently shows a

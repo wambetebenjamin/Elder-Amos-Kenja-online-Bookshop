@@ -7,7 +7,7 @@ export const SITE_NAME = "Amos Kenja Books";
 export const AUTHOR_NAME = "Amos Kenja";
 
 export const WHATSAPP_NUMBER =
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "254000000000";
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "254722381436";
 
 export const CONTACT_EMAIL =
   process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@holdthelittlehands.co.ke";
@@ -15,7 +15,7 @@ export const CONTACT_EMAIL =
 export const DEFAULT_WHATSAPP_MESSAGE =
   "Hello Amos, I would like to inquire about Hold the Little Hands";
 
-const rawPrice = process.env.NEXT_PUBLIC_BOOK_PRICE_KES ?? "";
+const rawPrice = process.env.NEXT_PUBLIC_BOOK_PRICE_KES ?? "500";
 const parsedPrice = Number.parseInt(rawPrice, 10);
 export const BOOK_PRICE_KES: number | null =
   rawPrice.trim() !== "" && Number.isFinite(parsedPrice) && parsedPrice > 0

@@ -6,6 +6,7 @@ import { CONTACT_EMAIL, whatsappLink } from "@/lib/site";
 import { breadcrumbSchema, pageMetadata, personSchema } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/Reveal";
+import { LaunchGallery } from "@/components/LaunchGallery";
 
 export async function generateMetadata({
   params,
@@ -192,6 +193,7 @@ export default async function AboutPage({
         </div>
       </section>
 
+      <LaunchGallery locale={locale} />
     </>
   );
 }
