@@ -1,0 +1,153 @@
+@import "@fontsource-variable/inter/index.css";
+@import "@fontsource/merriweather/400.css";
+@import "@fontsource/merriweather/700.css";
+@import "@fontsource/merriweather/900.css";
+@import "@fontsource/merriweather/400-italic.css";
+@import "@fontsource/merriweather/700-italic.css";
+@import "@fontsource/merriweather/900-italic.css";
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f1d3a;
+  --color-primary-deep: #0a152c;
+  --color-accent: #e5a93b;
+  --color-accent-deep: #c98a1f;
+  --color-bg: #fdf8f0;
+  --color-bg-alt: #ebf4fc;
+  --color-cta-alt: #43b02a;
+  --color-cta-alt-deep: #358c20;
+  --color-ink: #22304d;
+  --color-ink-soft: #55617a;
+  --color-line: #e7dcc8;
+  --color-card: #fffdf8;
+
+  --font-serif: "Merriweather", "Georgia", "Times New Roman", serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-system, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold tracking-[0.22em] uppercase text-accent-deep;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      bg-primary px-6 py-3 text-sm font-bold text-white shadow-sm
+      transition-colors duration-200 hover:bg-primary-deep sm:text-base;
+  }
+
+  .btn-accent {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      bg-accent px-6 py-3 text-sm font-bold text-primary shadow-sm
+      transition-colors duration-200 hover:bg-accent-deep hover:text-white sm:text-base;
+  }
+
+  .btn-outline {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full
+      border-2 border-primary/70 bg-transparent px-6 py-3 text-sm font-bold
+      text-primary transition-colors duration-200 hover:border-primary
+      hover:bg-primary hover:text-white sm:text-base;
+  }
+
+  .btn-mpesa {
+    @apply inline-flex min-h-12 w-full items-center justify-center gap-2
+      rounded-full bg-cta-alt px-6 py-3 text-base font-bold text-white
+      shadow-sm transition-colors duration-200 hover:bg-cta-alt-deep
+      disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-primary;
+  }
+
+  .field-input {
+    @apply min-h-11 w-full rounded-xl border border-line bg-white px-4 py-2.5
+      text-base text-ink placeholder:text-ink-soft/70;
+  }
+
+  .card-soft {
+    @apply rounded-3xl border border-line bg-card shadow-sm;
+  }
+}
+
+/* Subtle entrance animation used by the Reveal component. */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Loading spinner in template colors. */
+.spinner {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 4px solid var(--color-line);
+  border-top-color: var(--color-accent);
+  animation: spinner-rotate 0.8s linear infinite;
+}
+
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Book cover spine depth. Solid shadow only, no decorative gradients. */
+.book-shadow {
+  box-shadow:
+    0 1px 2px rgb(15 29 58 / 0.18),
+    0 12px 32px rgb(15 29 58 / 0.28),
+    18px 24px 48px rgb(15 29 58 / 0.18);
+}
