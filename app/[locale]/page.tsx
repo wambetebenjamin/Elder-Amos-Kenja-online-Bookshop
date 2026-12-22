@@ -122,16 +122,26 @@ export default async function HomePage({
         }}
       />
 
-      {/* Full bleed hero: wide poster artwork covers the entire hero background. */}
+      {/* Full bleed hero: wide poster artwork covers the entire hero background.
+          Phones get a portrait version of the same artwork so nothing is cropped away. */}
       <section className="relative overflow-hidden bg-[#fdf3e7]">
+        <Image
+          src="/images/hero-mobile.jpg"
+          alt={tAuthor("heroPosterAlt")}
+          fill
+          priority
+          quality={90}
+          sizes="(max-width: 639px) 100vw, 0vw"
+          className="hero-kenburns object-cover object-center sm:hidden"
+        />
         <Image
           src="/images/hero-background.jpg"
           alt={tAuthor("heroPosterAlt")}
           fill
           priority
           quality={90}
-          sizes="100vw"
-          className="hero-kenburns object-cover object-[72%_50%] sm:object-[64%_50%] lg:object-[50%_50%]"
+          sizes="(max-width: 639px) 0vw, 100vw"
+          className="hero-kenburns hidden object-cover object-[72%_50%] sm:block sm:object-[64%_50%] lg:object-[50%_50%]"
         />
         <div
           className={`absolute inset-0 ${
@@ -143,6 +153,10 @@ export default async function HomePage({
         />
         <div
           className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"
+          aria-hidden="true"
+        />
+        <div
+          className="absolute inset-x-0 top-0 h-[62%] bg-gradient-to-b from-black/60 via-black/25 to-transparent sm:hidden"
           aria-hidden="true"
         />
         <div className="container-site relative flex min-h-[640px] items-center pt-32 pb-24 lg:min-h-[720px]">
