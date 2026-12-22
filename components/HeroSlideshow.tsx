@@ -28,6 +28,11 @@ export function HeroSlideshow() {
 
   const slides: HeroSlide[] = [
     {
+      src: "/images/hero-poster.jpg",
+      alt: tAuthor("heroPosterAlt"),
+      className: "object-cover object-center",
+    },
+    {
       src: "/images/author-portrait.jpg",
       alt: tAuthor("imageAlt"),
       className: "object-cover object-top",
@@ -61,7 +66,7 @@ export function HeroSlideshow() {
 
   return (
     <figure
-      className="book-shadow relative aspect-[4/5] w-full overflow-hidden bg-black"
+      className="book-shadow relative aspect-[780/765] w-full overflow-hidden bg-[#ececec]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -82,7 +87,7 @@ export function HeroSlideshow() {
               alt={active ? slide.alt : ""}
               fill
               priority={slideIndex === 0}
-              sizes="(max-width: 640px) 300px, 360px"
+              sizes="(max-width: 640px) 340px, 440px"
               className={slide.className}
             />
           </div>
@@ -102,7 +107,7 @@ export function HeroSlideshow() {
             <span
               aria-hidden="true"
               className={`block h-2.5 w-2.5 rounded-full transition-colors ${
-                slideIndex === index ? "bg-accent" : "bg-white/70"
+                slideIndex === index ? "bg-accent ring-1 ring-black/25" : "bg-white/85 ring-1 ring-black/35"
               }`}
             />
           </button>
