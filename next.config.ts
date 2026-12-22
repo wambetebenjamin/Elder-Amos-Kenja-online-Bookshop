@@ -21,6 +21,11 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/api/books/*/ebook-file": [
+      "private/ebooks/Hold-the-Little-Hands.pdf",
+    ],
+  },
   async headers() {
     return [
       {
