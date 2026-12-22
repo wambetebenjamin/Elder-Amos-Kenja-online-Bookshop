@@ -129,6 +129,7 @@ export default async function HomePage({
           alt={tAuthor("heroPosterAlt")}
           fill
           priority
+          quality={90}
           sizes="100vw"
           className="hero-kenburns object-cover object-[72%_50%] sm:object-[64%_50%] lg:object-[50%_50%]"
         />
