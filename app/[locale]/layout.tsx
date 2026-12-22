@@ -11,6 +11,7 @@ import { VoiceTour } from "@/components/VoiceTour";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { CookieBanner } from "@/components/CookieBanner";
 import { LenisProvider } from "@/components/LenisProvider";
+import { PageTransition } from "@/components/PageTransition";
 import "../globals.css";
 
 export const viewport: Viewport = {
@@ -63,7 +64,9 @@ export default async function LocaleLayout({
         <NextIntlClientProvider locale={locale as Locale} messages={messages}>
           <LenisProvider>
             <Header />
-            <main>{children}</main>
+            <main>
+              <PageTransition>{children}</PageTransition>
+            </main>
             <Footer locale={locale} />
             <VoiceTour locale={locale as Locale} />
             <WhatsAppFloat />
